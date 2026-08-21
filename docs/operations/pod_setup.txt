@@ -1,0 +1,4 @@
+navigate to https://console.runpod.io/pods
+start pod, copy into terminal SSH over exposed TCP
+pip install numpy pandas pyarrow scipy matplotlib rdata (gets cleared every time you stop pod)
+

@@ -1,0 +1,13 @@
+# Output layout
+
+- `models/<model-id>/`: navigable model views split into `plots`, `logs`,
+  `metrics`, `metadata`, `posteriors`, `predictions`, `checkpoints`,
+  `simulations`, `data`, and `other`.
+- `comparison/`: consolidated model tables, metric definitions, and plots.
+- `artifact_index.csv`: map from every model view back to its preserved source.
+- `legacy_cuda/`: preserved outputs originally produced in the CUDA tree.
+- Flat `phase*` files/directories: immutable historical source artifacts.
+
+Category entries are relative symlinks, not copies. New portable runners write
+actual files to `models/<model-id>/raw`, then refresh the model view. Re-run
+`python scripts/organize_outputs.py` after importing old pod results.

@@ -1,0 +1,8 @@
+{
+  "bytes": 7688517378,
+  "created_utc": "2026-08-21T15:20:38.850613+00:00",
+  "files": 5130,
+  "hash_algorithm": "sha256",
+  "manifest": "artifacts/manifest.csv",
+  "schema_version": 1
+}

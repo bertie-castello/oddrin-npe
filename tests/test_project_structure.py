@@ -1,0 +1,52 @@
+"""Regression tests for the reorganized public project layer."""
+
+from __future__ import annotations
+
+import csv
+import unittest
+from pathlib import Path
+
+import numpy as np
+
+from shared.config import DATA_DIR, PROJECT_ROOT
+from shared.evaluation import METRIC_DEFINITIONS, crps_ensemble
+from shared.model_registry import load_registry, model_output_dir
+
+
+class ProjectStructureTests(unittest.TestCase):
+    def test_registry_ids_and_scopes_are_valid(self):
+        registry = load_registry()
+        self.assertGreaterEqual(len(registry["models"]), 48)
+        self.assertEqual(len(registry["models"]), len(registry["by_id"]))
+        self.assertEqual(registry["by_id"]["student_t_npe"]["status"], "selected")
+
+    def test_compatibility_import_and_new_paths_resolve_together(self):
+        import npe_oddrin.config as legacy
+        import shared.config as current
+
+        self.assertEqual(legacy.DATA_DIR, current.DATA_DIR)
+        self.assertEqual(DATA_DIR, PROJECT_ROOT / "data" / "processed" / "oddrin")
+        self.assertEqual(
+            model_output_dir("student_t_npe"),
+            PROJECT_ROOT / "outputs" / "models" / "student_t_npe")
+
+    def test_crps_known_two_draw_case(self):
+        observed = np.array([1.0])
+        prediction = np.array([[0.0], [2.0]])
+        self.assertAlmostEqual(float(crps_ensemble(observed, prediction)[0]), 0.5)
+
+    def test_metric_definitions_cover_headline_scores(self):
+        names = {row["metric"] for row in METRIC_DEFINITIONS}
+        self.assertTrue({"CRPS", "C", "T", "Z", "S", "twCRPS@100"} <= names)
+
+    def test_comparison_has_one_row_per_registered_model(self):
+        path = PROJECT_ROOT / "outputs" / "comparison" / "all_models.csv"
+        with path.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual(
+            {row["model_id"] for row in rows}, set(load_registry()["by_id"]))
+        self.assertFalse(any(row["metric_source"] == "not available" for row in rows))
+
+
+if __name__ == "__main__":
+    unittest.main()

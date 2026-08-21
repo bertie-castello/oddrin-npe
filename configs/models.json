@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "abc_smc_budget": 2500000,
+  "models": [
+    {
+      "id": "abc_smc",
+      "label": "ABC-SMC reference",
+      "scope": "reference",
+      "family": "ABC-SMC",
+      "status": "reference",
+      "n_parameters": 19,
+      "simulation_budget": 2500000,
+      "artifact_aliases": ["ABC-SMC", "abcsmc", "phase0_baseline"],
+      "notes": "Scoring-rule ABC-SMC reference from the ODDRIN thesis."
+    },
+    {
+      "id": "gaussian_npe",
+      "label": "Gaussian mortality NPE",
+      "scope": "univariate",
+      "family": "ordinary NPE",
+      "status": "baseline",
+      "n_parameters": 12,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_subnat", "npe_gaussian_clean"],
+      "implementation": "scripts/phase2_train.py",
+      "prediction": {
+        "total": "outputs/phase2_npe_subnat_predictive_total.parquet",
+        "polygon": "outputs/phase2_npe_subnat_predictive_poly.parquet"
+      },
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "scripts/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "scripts/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]]
+      }
+    },
+    {
+      "id": "total_only_npe",
+      "label": "Total-impact Gaussian NPE",
+      "scope": "univariate",
+      "family": "ordinary NPE",
+      "status": "diagnostic",
+      "n_parameters": 12,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_total"],
+      "implementation": "scripts/phase2_train.py",
+      "commands": {
+        "train": [["{python}", "scripts/phase2_train.py", "--target", "total", "--name", "npe_total"]]
+      }
+    },
+    {
+      "id": "student_t_npe",
+      "label": "Student-t mortality NPE",
+      "scope": "univariate",
+      "family": "heavy-tailed latent-error NPE",
+      "status": "selected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_student", "student_reference"],
+      "implementation": "scripts/phase2_student.py",
+      "prediction": {
+        "counts_glob": "outputs/phase17_student_reference_s*_predictive_counts.pt",
+        "total": "outputs/phase2_npe_student_predictive_total.parquet",
+        "polygon": "outputs/phase2_npe_student_predictive_poly.parquet"
+      },
+      "commands": {
+        "all": [["{python}", "scripts/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]],
+        "train": [["{python}", "scripts/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]]
+      },
+      "notes": "Primary retained mortality model; report seed variation."
+    },
+    {
+      "id": "student_t_ensemble",
+      "label": "Student-t three-seed ensemble",
+      "scope": "univariate",
+      "family": "heavy-tailed latent-error NPE",
+      "status": "control",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_student_cleanv2", "student_cleanv2_ensemble"],
+      "prediction": {
+        "total": "outputs/phase11_npe_student_cleanv2_ensemble_predictive_total.parquet",
+        "polygon": "outputs/phase11_npe_student_cleanv2_ensemble_predictive_poly.parquet"
+      }
+    },
+    {
+      "id": "reporting_contamination",
+      "label": "Reporting-contamination NPE",
+      "scope": "univariate",
+      "family": "observation-error NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_contam"],
+      "implementation": "scripts/phase2_contaminated.py",
+      "commands": {
+        "train": [["{python}", "scripts/phase2_contaminated.py", "--name", "npe_contam"]]
+      }
+    },
+    {
+      "id": "skew_t_npe",
+      "label": "Skew-t mortality NPE",
+      "scope": "univariate",
+      "family": "latent-error NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_skewt"],
+      "implementation": "scripts/phase2_skewt.py",
+      "commands": {"all": [["{python}", "scripts/phase2_skewt.py", "--variant", "plain"]]}
+    },
+    {
+      "id": "skew_t_contamination",
+      "label": "Skew-t plus contamination NPE",
+      "scope": "univariate",
+      "family": "latent and observation-error NPE",
+      "status": "rejected",
+      "n_parameters": 16,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_skewt_contam"],
+      "implementation": "scripts/phase2_skewt.py",
+      "commands": {"all": [["{python}", "scripts/phase2_skewt.py", "--variant", "contam"]]}
+    },
+    {
+      "id": "magnitude_error",
+      "label": "Magnitude-dependent error NPE",
+      "scope": "univariate",
+      "family": "latent-error NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_mag"]
+    },
+    {
+      "id": "magnitude_interaction",
+      "label": "Magnitude interaction NPE",
+      "scope": "univariate",
+      "family": "latent-error NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_magx"]
+    },
+    {
+      "id": "pooled_scale",
+      "label": "Pooled-scale NPE",
+      "scope": "univariate",
+      "family": "latent-error NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_pool"]
+    },
+    {
+      "id": "multiplicative_reporting",
+      "label": "Multiplicative reporting-error NPE",
+      "scope": "univariate",
+      "family": "observation-error NPE",
+      "status": "rejected",
+      "n_parameters": 15,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_mrep"]
+    },
+    {
+      "id": "robit_npe",
+      "label": "Robit-link NPE",
+      "scope": "univariate",
+      "family": "link-function NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_robit"]
+    },
+    {
+      "id": "two_scale_gaussian",
+      "label": "Two-scale Gaussian-field NPE",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "rejected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_twoscale"],
+      "implementation": "scripts/phase7_twoscale.py"
+    },
+    {
+      "id": "two_scale_student_t",
+      "label": "Two-scale Student-t NPE",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_twoscale_t"],
+      "implementation": "scripts/phase7_twoscale.py",
+      "prediction": {
+        "total": "outputs/phase7_npe_twoscale_t_predictive_total.parquet",
+        "polygon": "outputs/phase7_npe_twoscale_t_predictive_poly.parquet"
+      }
+    },
+    {
+      "id": "latent_polygon_gaussian",
+      "label": "Latent-polygon Gaussian NPE",
+      "scope": "univariate",
+      "family": "polygon random-effect NPE",
+      "status": "diagnostic",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_latentpoly"],
+      "prediction": {
+        "total": "outputs/phase10_npe_latentpoly_predictive_total.parquet",
+        "polygon": "outputs/phase10_npe_latentpoly_predictive_poly.parquet"
+      }
+    },
+    {
+      "id": "latent_polygon_student_t",
+      "label": "Latent-polygon Student-t NPE",
+      "scope": "univariate",
+      "family": "polygon random-effect NPE",
+      "status": "diagnostic",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_latentpoly_t"],
+      "prediction": {
+        "total": "outputs/phase10_npe_latentpoly_t_predictive_total.parquet",
+        "polygon": "outputs/phase10_npe_latentpoly_t_predictive_poly.parquet"
+      }
+    },
+    {
+      "id": "zero_hurdle_student_t",
+      "label": "Zero-hurdle Student-t NPE",
+      "scope": "univariate",
+      "family": "occurrence/severity NPE",
+      "status": "diagnostic",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_zerohurdle_t"],
+      "prediction": {
+        "total": "outputs/phase11_npe_zerohurdle_t_summary_s17_predictive_total.parquet",
+        "polygon": "outputs/phase11_npe_zerohurdle_t_summary_s17_predictive_poly.parquet"
+      },
+      "notes": "Standardized comparison uses the complete seed-17 summary run; seed sensitivity is retained in the audit tables."
+    },
+    {
+      "id": "pnpe",
+      "label": "Preconditioned NPE",
+      "scope": "univariate",
+      "family": "preconditioned NPE",
+      "status": "rejected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["pnpe", "npe_student_pnpe25"]
+    },
+    {
+      "id": "rnpe",
+      "label": "RNPE denoising",
+      "scope": "univariate",
+      "family": "robust NPE",
+      "status": "invalid",
+      "n_parameters": 12,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["rnpe", "npe_rnpe"],
+      "notes": "Retained for audit only; production denoising did not pass convergence gates."
+    },
+    {
+      "id": "gbi_energy",
+      "label": "Energy-score GBI",
+      "scope": "univariate",
+      "family": "generalised Bayes",
+      "status": "rejected",
+      "n_parameters": 12,
+      "simulation_budget": 122880,
+      "artifact_aliases": ["npe_gbi"]
+    },
+    {
+      "id": "scoring_rule_flow",
+      "label": "Scoring-rule flow",
+      "scope": "univariate",
+      "family": "generalised Bayes",
+      "status": "rejected",
+      "n_parameters": 12,
+      "simulation_budget": 122880,
+      "artifact_aliases": ["npe_srflow"]
+    },
+    {
+      "id": "mmd_gbi",
+      "label": "MMD GBI",
+      "scope": "univariate",
+      "family": "generalised Bayes",
+      "status": "rejected",
+      "n_parameters": 12,
+      "simulation_budget": 122880,
+      "artifact_aliases": ["npe_mmd", "npe_mmdpb"]
+    },
+    {
+      "id": "renyi_npe",
+      "label": "Renyi-divergence NPE family",
+      "scope": "univariate",
+      "family": "generalised Bayes",
+      "status": "rejected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_renyi", "npe_renyit"]
+    },
+    {
+      "id": "multivariate_gaussian",
+      "label": "Joint-impact Gaussian NPE",
+      "scope": "multivariate",
+      "family": "joint-impact NPE",
+      "status": "diagnostic",
+      "n_parameters": 19,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["npe_multi"],
+      "implementation": "scripts/phase4_train.py",
+      "prediction": {
+        "total": "outputs/phase4_npe_multi_predictive_total.parquet",
+        "polygon": "outputs/phase4_npe_multi_predictive_poly.parquet",
+        "layout": "multivariate"
+      },
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "scripts/phase4_train.py", "--variant", "multi", "--name", "npe_multi"]],
+        "evaluate": [["{python}", "scripts/phase4_eval.py", "--name", "npe_multi"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "scripts/phase4_train.py", "--variant", "multi", "--name", "npe_multi"], ["{python}", "scripts/phase4_eval.py", "--name", "npe_multi"]]
+      }
+    },
+    {
+      "id": "multivariate_gaussian_245k",
+      "label": "Joint-impact Gaussian NPE (245k)",
+      "scope": "multivariate",
+      "family": "joint-impact NPE",
+      "status": "diagnostic",
+      "n_parameters": 19,
+      "simulation_budget": 245760,
+      "artifact_aliases": ["npe_multi_245k"],
+      "prediction": {
+        "total": "outputs/phase4_npe_multi_245k_predictive_total.parquet",
+        "polygon": "outputs/phase4_npe_multi_245k_predictive_poly.parquet",
+        "layout": "multivariate"
+      }
+    },
+    {
+      "id": "multivariate_student_t_245k",
+      "label": "Joint-impact Student-t NPE (245k)",
+      "scope": "multivariate",
+      "family": "joint-impact NPE",
+      "status": "diagnostic",
+      "n_parameters": 20,
+      "simulation_budget": 245760,
+      "artifact_aliases": ["npe_multi_t_245k"],
+      "prediction": {
+        "total": "outputs/phase4_npe_multi_t_245k_predictive_total.parquet",
+        "polygon": "outputs/phase4_npe_multi_t_245k_predictive_poly.parquet",
+        "layout": "multivariate"
+      }
+    },
+    {
+      "id": "multivariate_rnpe",
+      "label": "Joint-impact RNPE",
+      "scope": "multivariate",
+      "family": "robust joint-impact NPE",
+      "status": "invalid",
+      "n_parameters": 20,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["rnpe_multi", "rnpe_multi_t"]
+    },
+    {
+      "id": "active_r_threshold",
+      "label": "Active-R threshold ordering",
+      "scope": "univariate",
+      "family": "simulator ablation",
+      "status": "rejected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["active_r_threshold"]
+    },
+    {
+      "id": "covariate_contamination",
+      "label": "Covariate-dependent contamination",
+      "scope": "univariate",
+      "family": "observation-error NPE",
+      "status": "exploratory",
+      "n_parameters": 17,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["tcontam_covariate", "phase21v3"]
+    },
+    {
+      "id": "mortality_nugget",
+      "label": "Mortality GRF nugget",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "exploratory",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_nugget", "phase30x_nugget"],
+      "prediction": {"counts_glob": "outputs/phase30_nugget_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "hazard_sharing",
+      "label": "Partial hazard-field sharing",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "exploratory",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_hazardshare", "phase30x_hazardshare"],
+      "prediction": {"counts_glob": "outputs/phase30_hazardshare_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "nonlinear_mmi",
+      "label": "Nonlinear MMI response",
+      "scope": "univariate",
+      "family": "fragility-curve NPE",
+      "status": "exploratory",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_nonlinear", "phase30x_nonlinear"],
+      "prediction": {"counts_glob": "outputs/phase30_nonlinear_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "nonstationary_variance",
+      "label": "Nonstationary local variance",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_nonstation"],
+      "prediction": {"counts_glob": "outputs/phase30_nonstation_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "polygon_reporting",
+      "label": "Positive-count polygon reporting",
+      "scope": "univariate",
+      "family": "observation-error NPE",
+      "status": "exploratory",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_polyreport", "phase30x_polyreport"],
+      "prediction": {"counts_glob": "outputs/phase30_polyreport_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "separate_tail_indices",
+      "label": "Separate event/local tail indices",
+      "scope": "univariate",
+      "family": "latent-error NPE",
+      "status": "exploratory",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_separate_nu", "phase30x_separate_nu"],
+      "prediction": {"counts_glob": "outputs/phase30_separate_nu_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "shakemap_uncertainty",
+      "label": "ShakeMap uncertainty",
+      "scope": "univariate",
+      "family": "hazard-uncertainty NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase30_shakemap", "phase25_shakemap"]
+    },
+    {
+      "id": "km_exponential",
+      "label": "Physical-km exponential GRF",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "exploratory",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_km_exp"],
+      "implementation": "scripts/phase31_spatial_models.py",
+      "isolated_output": false,
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_exp_s*_predictive_counts.pt"},
+      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_exp"]]}
+    },
+    {
+      "id": "km_matern32",
+      "label": "Physical-km Matern 3/2 GRF",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "rejected",
+      "n_parameters": 13,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_km_matern32"],
+      "implementation": "scripts/phase31_spatial_models.py",
+      "isolated_output": false,
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_matern32_s*_predictive_counts.pt"},
+      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_matern32"]]}
+    },
+    {
+      "id": "km_matern32_nugget",
+      "label": "Physical-km Matern 3/2 plus nugget",
+      "scope": "univariate",
+      "family": "spatial NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_km_matern32_nugget"],
+      "implementation": "scripts/phase31_spatial_models.py",
+      "isolated_output": false,
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_matern32_nugget_s*_predictive_counts.pt"},
+      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_matern32_nugget"]]}
+    },
+    {
+      "id": "smooth_mmi",
+      "label": "Smooth MMI threshold",
+      "scope": "univariate",
+      "family": "fragility-curve NPE",
+      "status": "rejected",
+      "n_parameters": 14,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_smooth_mmi_v2"],
+      "implementation": "scripts/phase31_spatial_models.py",
+      "isolated_output": false,
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_smooth_mmi_v2_s*_predictive_counts.pt"},
+      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "smooth_mmi_v2"]]}
+    },
+    {
+      "id": "separate_impact_correlations",
+      "label": "Separate event/local impact correlations",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 21,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_separate_corr"],
+      "implementation": "scripts/phase31_multivariate_candidates.py",
+      "isolated_output": false,
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_separate_corr_s*_predictive_counts.pt"},
+      "commands": {"all": [["{python}", "scripts/phase31_multivariate_candidates.py", "bank", "--variant", "separate_corr"], ["{python}", "scripts/phase31_multivariate_candidates.py", "train", "--variant", "separate_corr", "--seed", "{seed}"], ["{python}", "scripts/phase31_multivariate_candidates.py", "evaluate", "--variant", "separate_corr", "--seed", "{seed}"]]}
+    },
+    {
+      "id": "impact_specific_tau",
+      "label": "Impact-specific local scales",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 22,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_impact_tau"],
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_impact_tau_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "impact_vulnerability_scale",
+      "label": "Impact-specific vulnerability scales",
+      "scope": "multivariate",
+      "family": "joint-impact NPE",
+      "status": "rejected",
+      "n_parameters": 22,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_vulnerability_scale"],
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_vulnerability_scale_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "two_factor_lmc",
+      "label": "Two-factor LMC",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 23,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["phase31_twofactor_lmc"],
+      "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_twofactor_lmc_s*_predictive_counts.pt"}
+    },
+    {
+      "id": "joint_nugget",
+      "label": "Joint-impact GRF nugget",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 21,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["joint_nugget", "phase30_joint_nugget"]
+    },
+    {
+      "id": "joint_hazard_sharing",
+      "label": "Joint-impact hazard-field sharing",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 21,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["joint_hazardshare", "phase30_joint_hazardshare"]
+    },
+    {
+      "id": "joint_range_mixture",
+      "label": "Joint-impact short/long range mixture",
+      "scope": "multivariate",
+      "family": "joint-impact spatial NPE",
+      "status": "rejected",
+      "n_parameters": 21,
+      "simulation_budget": 61440,
+      "artifact_aliases": ["joint_range", "phase30_joint_range"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+metric,direction,definition
+CRPS,lower is better,Continuous ranked probability score computed from the predictive ensemble as E|X-y| - 0.5 E|X-X'| on log(y+10).
+Coverage 50/90/95,closer to the nominal rate is better,"Fraction of observations inside the corresponding central predictive interval, using randomized ties for discrete counts."
+Mean residual,closer to zero is better,Mean observed log(y+10) minus predictive-median log(y+10).
+twCRPS@100,lower is better,"Proper upper-tail-weighted CRPS after transforming z to max(z-log(110), 0); evaluated over all units."
+Zero Brier,lower is better,Brier score for the event or polygon having zero observed deaths; the predictive probability is the zero share of ensemble draws.
+C,lower is better,Event-equal compound accuracy component: 0.5 total-count CRPS + 0.5 within-event mean CRPS over structurally non-empty polygons.
+T,lower is better,"Event-equal tail component analogous to C, using proper twCRPS@100 for totals and non-empty polygons."
+Z,lower is better,"Event-equal occurrence component analogous to C, using zero-count Brier scores for totals and non-empty polygons."
+S,lower is better,Frozen compound proper score S = C + T + 0.25 Z.
+Simulation budget fraction,lower is cheaper,"Simulator calls divided by the 2,500,000-call ABC-SMC budget."

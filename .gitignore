@@ -1,0 +1,36 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+docs/project_notes/build/
+
+# Large/private inputs and generated artifacts are shared separately with a
+# SHA-256 manifest. Keep the directory documentation and manifests in Git.
+data/processed/
+data/raw/
+data/reference/
+artifacts/cache/
+artifacts/archives/
+
+# Historical source artifacts and generated model views are not duplicated in
+# Git. The comparison tables, plots, and artifact index remain tracked.
+outputs/*
+!outputs/README.md
+!outputs/artifact_index.csv
+!outputs/comparison/
+!outputs/comparison/**
+
+# Root-level compatibility links resolve only when the corresponding artifact
+# bundle is present.
+EventObjects 1
+ODDobjects_feather
+abcsmc_start_step_*
+cache
+cache_cuda
+outputs_cuda

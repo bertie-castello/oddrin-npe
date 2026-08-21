@@ -1,0 +1,9 @@
+torch>=2.5
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+rdata          # parses the ABC-SMC RDS archive
+sbi            # only for reference / baseline scripts, not used by npe_oddrin
