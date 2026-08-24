@@ -213,6 +213,97 @@ def _predictive_plot(model: dict, events, total: np.ndarray, polygon: np.ndarray
     plt.close(fig)
 
 
+def _number(row: pd.Series, key: str) -> float | None:
+    value = pd.to_numeric(row.get(key), errors="coerce")
+    return float(value) if pd.notna(value) else None
+
+
+def _scorecard(model: dict, row: pd.Series) -> None:
+    """Write one consistently structured headline plot for every model."""
+    output = model_output_dir(model["id"]) / "plots" / "standardized"
+    output.mkdir(parents=True, exist_ok=True)
+    fig, (score_ax, coverage_ax) = plt.subplots(
+        1, 2, figsize=(11.5, 5.2), gridspec_kw={"width_ratios": [1.0, 1.25]})
+    fig.patch.set_facecolor("white")
+
+    score_ax.axis("off")
+    score_ax.text(0.0, 1.0, "Headline proper scores", fontsize=13,
+                  fontweight="bold", va="top")
+    score_rows = (
+        ("Event-total CRPS", "event_crps"),
+        ("Polygon CRPS", "polygon_crps"),
+        ("Event twCRPS@100", "event_twcrps100"),
+        ("Polygon twCRPS@100", "polygon_twcrps100"),
+        ("Compound C", "C"),
+        ("Tail T", "T"),
+        ("Occurrence Z", "Z"),
+        ("Compound S", "S"),
+    )
+    y = 0.86
+    for label, key in score_rows:
+        value = _number(row, key)
+        score_ax.text(0.02, y, label, fontsize=10, color="#30343F", va="center")
+        score_ax.text(
+            0.97, y, "—" if value is None else f"{value:.4f}",
+            fontsize=10, fontweight="bold", ha="right", va="center")
+        score_ax.plot([0.02, 0.97], [y - 0.045, y - 0.045],
+                      color="#E6E8EB", linewidth=0.8)
+        y -= 0.105
+    score_ax.set_xlim(0, 1)
+    score_ax.set_ylim(0, 1.03)
+
+    coverage_ax.set_title("Central predictive-interval coverage", fontsize=13,
+                          fontweight="bold", loc="left")
+    levels = [0.50, 0.90, 0.95]
+    positions = np.arange(len(levels))[::-1]
+    any_coverage = False
+    for level, position in zip(levels, positions):
+        coverage_ax.hlines(position, 0, 1, color="#E6E8EB", linewidth=1)
+        coverage_ax.scatter(level, position, marker="|", s=260,
+                            color="#30343F", linewidth=2.0, zorder=3)
+        for offset, prefix, color, marker in (
+            (0.08, "event", "#377EB8", "o"),
+            (-0.08, "polygon", "#E38B29", "s"),
+        ):
+            value = _number(row, f"{prefix}_coverage{int(level * 100)}")
+            if value is not None:
+                any_coverage = True
+                coverage_ax.scatter(value, position + offset, s=55,
+                                    color=color, marker=marker, zorder=4)
+    if not any_coverage:
+        coverage_ax.text(
+            0.5, 0.5, "Coverage not available for this archived run",
+            transform=coverage_ax.transAxes, ha="center", va="center",
+            fontsize=10, color="#666666")
+    coverage_ax.set_xlim(0, 1.01)
+    coverage_ax.set_ylim(-0.5, 2.5)
+    coverage_ax.set_yticks(positions, ["50% interval", "90% interval", "95% interval"])
+    coverage_ax.set_xlabel("Empirical coverage (black tick = nominal)")
+    coverage_ax.grid(axis="x", alpha=0.18)
+    coverage_ax.spines[["top", "right", "left"]].set_visible(False)
+    coverage_ax.tick_params(axis="y", length=0)
+    coverage_ax.legend(
+        handles=[
+            Line2D([0], [0], marker="o", linestyle="", color="#377EB8",
+                   label="Event totals"),
+            Line2D([0], [0], marker="s", linestyle="", color="#E38B29",
+                   label="Polygons"),
+        ], loc="lower right", fontsize=8, frameon=False)
+
+    budget = _number(row, "budget_fraction_of_abc")
+    metadata = (
+        f"Scope: {model['scope']}   •   Status: {model['status']}   •   "
+        f"Parameters: {model.get('n_parameters', 'not recorded')}   •   "
+        f"Budget/ABC: {'—' if budget is None else f'{budget:.2%}'}\n"
+        f"Metric source: {row.get('metric_source', 'not recorded')}"
+    )
+    fig.suptitle(model["label"], fontsize=16, fontweight="bold", y=0.98)
+    fig.text(0.5, 0.02, metadata, ha="center", va="bottom", fontsize=9,
+             color="#4A4A4A")
+    fig.tight_layout(rect=(0.02, 0.10, 0.98, 0.92))
+    fig.savefig(output / "scorecard.png", dpi=180)
+    plt.close(fig)
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", nargs="*", default=[], help="model ids; default: all")
@@ -240,6 +331,9 @@ def main() -> None:
     events = load_events_cached()
     completed = []
     for model in models:
+        row_match = frame.loc[frame["model_id"] == model["id"]]
+        if not row_match.empty:
+            _scorecard(model, row_match.iloc[0])
         loaded = load_predictions(model, events)
         if loaded is None:
             continue
@@ -247,8 +341,8 @@ def main() -> None:
         _predictive_plot(model, events, total, polygon)
         completed.append(model["id"])
     print(
-        f"comparison plots plus standardized predictive/PIT figures for "
-        f"{len(completed)} models: {', '.join(completed)}"
+        f"comparison plots and {len(models)} model scorecards; standardized "
+        f"predictive/PIT figures for {len(completed)} models: {', '.join(completed)}"
     )
 
 

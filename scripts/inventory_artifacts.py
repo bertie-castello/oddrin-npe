@@ -40,7 +40,8 @@ def main() -> None:
         if not scope.exists():
             continue
         for path in scope.rglob("*"):
-            if not path.is_file() or path.is_symlink() or path.resolve() in excluded:
+            if (not path.is_file() or path.is_symlink()
+                    or path.name == ".DS_Store" or path.resolve() in excluded):
                 continue
             relative = path.relative_to(ROOT)
             in_model_view = relative.parts[:2] == ("outputs", "models")

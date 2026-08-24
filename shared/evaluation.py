@@ -22,6 +22,30 @@ METRIC_DEFINITIONS = [
         ),
     },
     {
+        "metric": "Event-total CRPS",
+        "direction": "lower is better",
+        "definition": (
+            "Mean CRPS across held-out earthquake event totals; every event "
+            "receives equal weight and predictions are scored on log(y+10)."
+        ),
+    },
+    {
+        "metric": "Polygon CRPS",
+        "direction": "lower is better",
+        "definition": (
+            "Mean CRPS across held-out structurally non-empty observation "
+            "polygons; the headline polygon_crps column weights polygons equally."
+        ),
+    },
+    {
+        "metric": "Polygon CRPS (event-equal)",
+        "direction": "lower is better",
+        "definition": (
+            "CRPS first averaged over non-empty polygons within each event, "
+            "then averaged equally across held-out events."
+        ),
+    },
+    {
         "metric": "Coverage 50/90/95",
         "direction": "closer to the nominal rate is better",
         "definition": (
@@ -33,6 +57,14 @@ METRIC_DEFINITIONS = [
         "metric": "Mean residual",
         "direction": "closer to zero is better",
         "definition": "Mean observed log(y+10) minus predictive-median log(y+10).",
+    },
+    {
+        "metric": "Randomized PIT",
+        "direction": "uniform on [0,1] is calibrated",
+        "definition": (
+            "Discrete probability-integral transform: predictive mass below "
+            "the observation plus a seeded uniform fraction of tied mass."
+        ),
     },
     {
         "metric": "twCRPS@100",
@@ -78,6 +110,39 @@ METRIC_DEFINITIONS = [
         "metric": "S",
         "direction": "lower is better",
         "definition": "Frozen compound proper score S = C + T + 0.25 Z.",
+    },
+    {
+        "metric": "Zero-fraction CRPS",
+        "direction": "lower is better",
+        "definition": (
+            "Within each held-out event, CRPS for the fraction of structurally "
+            "non-empty polygons with zero deaths."
+        ),
+    },
+    {
+        "metric": "Variogram",
+        "direction": "lower is better",
+        "definition": (
+            "Order-0.5 equal-pair variogram score across four within-event "
+            "features: log total, log polygon sum, zero fraction, and fraction "
+            "with at most five deaths; features use simulation-bank standardization."
+        ),
+    },
+    {
+        "metric": "Gate delta",
+        "direction": "negative favors the candidate",
+        "definition": (
+            "Candidate score minus the frozen Student-t reference score, "
+            "averaged across held-out events."
+        ),
+    },
+    {
+        "metric": "Gate delta 95% interval",
+        "direction": "an upper bound below zero supports improvement",
+        "definition": (
+            "Percentile interval from the frozen paired event bootstrap; the "
+            "same resampled event indices are applied to candidate and reference."
+        ),
     },
     {
         "metric": "Simulation budget fraction",

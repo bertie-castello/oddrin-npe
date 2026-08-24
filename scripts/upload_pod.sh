@@ -1,79 +1,74 @@
 #!/usr/bin/env bash
-# Push code + data to the RunPod box. ~42 MB, a few seconds on a decent link.
+# Upload the portable code and processed-data subset needed for CUDA runs.
+# Run from anywhere; this script derives the project root from its own path.
 #
 #   POD_IP=1.2.3.4 POD_PORT=12345 ./scripts/upload_pod.sh
-#   POD_IP=... POD_PORT=... ./scripts/upload_pod.sh --dry-run     # preview only
+#   POD_IP=... POD_PORT=... ./scripts/upload_pod.sh --dry-run
 #
-# Optional: POD_USER (default root), POD_DEST (default NPE in the remote home).
-#
-# What is NOT uploaded, and why:
-#   .venv, __pycache__      pod has its own python
-#   cache/simbank*          banks are REBUILT on the pod (run_phase5.sh stage
-#                           `bank`); they are GB-scale and a CUDA bank is not
-#                           bit-identical to a CPU one anyway
-#   *.pt                    cache/events.pt is rebuilt from ODDobjects_feather.
-#                           NOTE this also skips the parquet-in-disguise .pt
-#                           files inside ODDobjects_feather/ -- only
-#                           phase0_baselines.py reads those, and it is not part
-#                           of the pod workflow
-#   outputs/                results flow the other way
-#   abcsmc_start_step_*     62 MB, and phase5_compare.py runs LOCALLY
+# Optional: POD_USER (root), POD_DEST (NPE, relative to remote home).
 set -euo pipefail
-cd "$(dirname "$0")/../.."          # the Dissertation dir: source paths are NPE/...
+
+PROJECT_ROOT=$(cd "$(dirname "$0")/.." && pwd)
+cd "$PROJECT_ROOT"
 
 : "${POD_IP:?set POD_IP (from the RunPod Connect panel)}"
 : "${POD_PORT:?set POD_PORT (from the RunPod Connect panel)}"
 POD_USER=${POD_USER:-root}
 POD_DEST=${POD_DEST:-NPE}
-DRY=""
-[ "${1:-}" = "--dry-run" ] && DRY="--dry-run"
-
-SSH="ssh -p $POD_PORT"
-REMOTE="$POD_USER@$POD_IP"
-
-echo "==> $REMOTE:$POD_DEST  (port $POD_PORT)${DRY:+  [DRY RUN]}"
-
-# cache/ must exist before the second transfer: rsync will not create a missing
-# destination directory for a single-file copy.
-if [ -z "$DRY" ]; then
-  $SSH "$REMOTE" "mkdir -p $POD_DEST/cache $POD_DEST/outputs"
+DRY_ARGS=()
+if [[ "${1:-}" == "--dry-run" ]]; then
+  DRY_ARGS=(--dry-run)
+elif [[ "$#" -gt 0 ]]; then
+  echo "usage: $0 [--dry-run]" >&2
+  exit 2
 fi
 
-# 1. code + event data.  -rlptzv, NOT -a: chown fails on /workspace.
-rsync -rlptzv $DRY --progress --no-o --no-g -e "$SSH" \
+SSH_CMD="ssh -p $POD_PORT"
+REMOTE="$POD_USER@$POD_IP"
+
+echo "==> $REMOTE:$POD_DEST (port $POD_PORT)${DRY_ARGS[*]:+ [DRY RUN]}"
+
+if [[ "${#DRY_ARGS[@]}" -eq 0 ]]; then
+  $SSH_CMD "$REMOTE" \
+    "mkdir -p '$POD_DEST/artifacts/cache/local' '$POD_DEST/outputs'"
+fi
+
+# --relative preserves the canonical shared/config/data layout. Simulation
+# banks, results, virtual environments, and baseline .pt files are excluded;
+# they are either rebuilt remotely or flow back through download_pod.sh.
+rsync -rlptzvR "${DRY_ARGS[@]}" --progress --no-o --no-g -e "$SSH_CMD" \
   --exclude '.venv' \
-  --exclude 'cache/simbank*' \
-  --exclude 'outputs' \
   --exclude '__pycache__' \
+  --exclude '*.pyc' \
   --exclude '*.pt' \
-  --exclude 'EventObjects 1' \
-  --exclude 'abcsmc_start_step_*' \
   --exclude '.DS_Store' \
-  NPE/npe_oddrin NPE/scripts NPE/requirements.txt NPE/ODDobjects_feather \
+  ./shared ./npe_oddrin ./scripts ./configs ./data/processed/oddrin \
+  ./requirements.txt ./requirements-dev.txt ./pyproject.toml ./README.md \
+  ./Makefile ./artifacts/README.md ./data/README.md \
   "$REMOTE:$POD_DEST/"
 
-# 2. the one cache file that is not rebuildable from the feathers
-rsync -rlptzv $DRY --no-o --no-g -e "$SSH" \
-  NPE/cache/magnitudes.csv "$REMOTE:$POD_DEST/cache/"
+# This cached covariate is not reconstructible from the feather export.
+rsync -rlptzvR "${DRY_ARGS[@]}" --no-o --no-g -e "$SSH_CMD" \
+  ./artifacts/cache/local/magnitudes.csv "$REMOTE:$POD_DEST/"
 
-[ -n "$DRY" ] && { echo "dry run only"; exit 0; }
+if [[ "${#DRY_ARGS[@]}" -gt 0 ]]; then
+  echo "dry run only"
+  exit 0
+fi
 
-$SSH "$REMOTE" "chmod +x $POD_DEST/scripts/*.sh"
+$SSH_CMD "$REMOTE" "chmod +x '$POD_DEST'/scripts/*.sh"
 
 cat <<EOF
 
 ==> uploaded. On the pod:
 
   ssh -p $POD_PORT $REMOTE
-  pip install numpy pandas pyarrow scipy matplotlib rdata tabulate
   cd $POD_DEST
-  python -c "from npe_oddrin import renyi, ace, mmdpb, powerpost, twoscale; print('imports OK')"
-  tmux new -s run             # wait for the prompt BEFORE pasting the next line
+  export ODDRIN_PROJECT_ROOT=\"\$PWD\"
+  python -m pip install -e .
+  python scripts/device_check.py --device cuda --draws 2000
+  python scripts/run_model.py student_t_npe --device cuda --stage all
 
-  PY=python ./scripts/run_phase6_rnpe.sh 2>&1 | tee outputs/run_phase6_rnpe.log # direct-count RNPE
-  PY=python ./scripts/run_phase7.sh 2>&1 | tee outputs/run_phase7.log   # two-scale field
-  PY=python ./scripts/run_phase5.sh 2>&1 | tee outputs/run_phase5.log   # phase 5 methods
-
-Pip installs do not survive a Stop (container disk); /workspace does.
-Pull results back with:  ./scripts/download_pod.sh
+Pip installs may not survive a stopped pod; the workspace normally does.
+Pull results back from the local checkout with ./scripts/download_pod.sh.
 EOF

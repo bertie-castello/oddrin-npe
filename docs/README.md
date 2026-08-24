@@ -2,6 +2,10 @@
 
 - `MODEL_SELECTION_FINAL.md`: final model-selection decision and evidence map.
 - `MIGRATION_AUDIT.md`: file-preservation and layout migration evidence.
+- `SCRIPT_REPLICATION_AUDIT.md`: canonical runners, frozen scripts, and
+  duplicate/replication disposition.
+- `REORGANIZATION_COMPLETION_AUDIT.md`: requirement-by-requirement completion
+  evidence and the remaining native-workbook packaging constraint.
 - `MODEL_SELECTION_COMPLETION_AUDIT.md`: independent closure audit.
 - `RESEARCH_LOG.md`: chronological experiment and repair record.
 - `PHASE_LOG.md`: phase-by-phase findings and historical measurements.

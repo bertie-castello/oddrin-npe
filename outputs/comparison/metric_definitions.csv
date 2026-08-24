@@ -1,11 +1,19 @@
 metric,direction,definition
 CRPS,lower is better,Continuous ranked probability score computed from the predictive ensemble as E|X-y| - 0.5 E|X-X'| on log(y+10).
+Event-total CRPS,lower is better,Mean CRPS across held-out earthquake event totals; every event receives equal weight and predictions are scored on log(y+10).
+Polygon CRPS,lower is better,Mean CRPS across held-out structurally non-empty observation polygons; the headline polygon_crps column weights polygons equally.
+Polygon CRPS (event-equal),lower is better,"CRPS first averaged over non-empty polygons within each event, then averaged equally across held-out events."
 Coverage 50/90/95,closer to the nominal rate is better,"Fraction of observations inside the corresponding central predictive interval, using randomized ties for discrete counts."
 Mean residual,closer to zero is better,Mean observed log(y+10) minus predictive-median log(y+10).
+Randomized PIT,"uniform on [0,1] is calibrated",Discrete probability-integral transform: predictive mass below the observation plus a seeded uniform fraction of tied mass.
 twCRPS@100,lower is better,"Proper upper-tail-weighted CRPS after transforming z to max(z-log(110), 0); evaluated over all units."
 Zero Brier,lower is better,Brier score for the event or polygon having zero observed deaths; the predictive probability is the zero share of ensemble draws.
 C,lower is better,Event-equal compound accuracy component: 0.5 total-count CRPS + 0.5 within-event mean CRPS over structurally non-empty polygons.
 T,lower is better,"Event-equal tail component analogous to C, using proper twCRPS@100 for totals and non-empty polygons."
 Z,lower is better,"Event-equal occurrence component analogous to C, using zero-count Brier scores for totals and non-empty polygons."
 S,lower is better,Frozen compound proper score S = C + T + 0.25 Z.
+Zero-fraction CRPS,lower is better,"Within each held-out event, CRPS for the fraction of structurally non-empty polygons with zero deaths."
+Variogram,lower is better,"Order-0.5 equal-pair variogram score across four within-event features: log total, log polygon sum, zero fraction, and fraction with at most five deaths; features use simulation-bank standardization."
+Gate delta,negative favors the candidate,"Candidate score minus the frozen Student-t reference score, averaged across held-out events."
+Gate delta 95% interval,an upper bound below zero supports improvement,Percentile interval from the frozen paired event bootstrap; the same resampled event indices are applied to candidate and reference.
 Simulation budget fraction,lower is cheaper,"Simulator calls divided by the 2,500,000-call ABC-SMC budget."

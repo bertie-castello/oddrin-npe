@@ -8,6 +8,10 @@ Use these stable public commands:
 - `plot_models.py`: build all common comparison, predictive-check, and PIT
   figures.
 - `organize_outputs.py`: rebuild model-centric categorized views using symlinks.
+- `audit_registry.py`: prove each registered model has a valid runner/artifact
+  contract, comparison row, and navigable model directory.
+- `audit_scripts.py`: classify public, registered, and frozen scripts and reject
+  byte-identical duplicates in the active layer.
 - `inventory_artifacts.py`: generate the data/artifact SHA-256 manifest.
 - `check_project.py`: validate portability and repository integrity.
 

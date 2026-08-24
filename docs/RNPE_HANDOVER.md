@@ -319,7 +319,7 @@ return `False`.
 Run only on the CUDA pod:
 
 ```bash
-cd /workspace/NPE
+cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
 PY=python ./scripts/run_phase6_rnpe.sh
 ```
 
@@ -361,7 +361,7 @@ The following retry was proposed to increase both mode coverage and trace
 length; it has now been run and failed more severely (§12):
 
 ```bash
-cd /workspace/NPE
+cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
 PY=python NFLIP=96 DRAWS=1200 ./scripts/run_phase6_rnpe.sh rnpe
 ```
 

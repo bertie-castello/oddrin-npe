@@ -15,13 +15,23 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-REQUIRED_FILES = (
+sys.path.insert(0, str(ROOT))
+
+from shared.config import (  # noqa: E402
+    ABCSMC_FILE, COMPARISON_DIR, DATA_DIR, MODEL_OUTPUT_DIR,
+)
+
+
+PROJECT_REQUIRED_FILES = (
     "configs/models.json",
-    "data/processed/oddrin/event_meta_mv.feather",
-    "data/processed/oddrin/subnatImpacts.json",
-    "data/reference/abc_smc_reference.rds",
-    "outputs/comparison/all_models.csv",
-    "outputs/comparison/metric_definitions.csv",
+)
+RUNTIME_REQUIRED_FILES = (
+    DATA_DIR / "event_meta_mv.feather",
+    DATA_DIR / "subnatImpacts.json",
+    ABCSMC_FILE,
+    COMPARISON_DIR / "all_models.csv",
+    COMPARISON_DIR / "metric_definitions.csv",
+    COMPARISON_DIR / "model_registry_audit.csv",
 )
 REQUIRED_LINKS = {
     "npe_oddrin": "shared",
@@ -100,15 +110,23 @@ def main() -> None:
     parser.add_argument(
         "--full-hash", action="store_true",
         help="rehash every file listed in artifacts/manifest.csv")
+    parser.add_argument(
+        "--portable", action="store_true",
+        help="validate a clean checkout using environment-provided runtime paths")
     args = parser.parse_args()
 
     failures: list[str] = []
     warnings: list[str] = []
-    for relative in REQUIRED_FILES:
+    for relative in PROJECT_REQUIRED_FILES:
         if not (ROOT / relative).is_file():
             failures.append(f"required file missing: {relative}")
+    for path in RUNTIME_REQUIRED_FILES:
+        if not path.is_file():
+            failures.append(f"required runtime file missing: {path}")
 
-    for relative, target in REQUIRED_LINKS.items():
+    required_links = (
+        {"npe_oddrin": "shared"} if args.portable else REQUIRED_LINKS)
+    for relative, target in required_links.items():
         path = ROOT / relative
         if not path.is_symlink():
             failures.append(f"compatibility link missing: {relative}")
@@ -125,6 +143,27 @@ def main() -> None:
             failures.append("model registry is empty or has missing/duplicate ids")
     except (OSError, json.JSONDecodeError) as exc:
         failures.append(f"invalid model registry: {exc}")
+
+    if models:
+        expected = {model["id"] for model in models}
+        metric_models = {
+            path.parent.parent.name
+            for path in MODEL_OUTPUT_DIR.glob("*/metrics/standardized_metrics.csv")
+        }
+        scorecard_models = {
+            path.parents[2].name
+            for path in MODEL_OUTPUT_DIR.glob("*/plots/standardized/scorecard.png")
+        }
+        if metric_models != expected:
+            failures.append(
+                "per-model standardized metric coverage mismatch: "
+                f"missing={sorted(expected - metric_models)}, "
+                f"extra={sorted(metric_models - expected)}")
+        if scorecard_models != expected:
+            failures.append(
+                "per-model scorecard coverage mismatch: "
+                f"missing={sorted(expected - scorecard_models)}, "
+                f"extra={sorted(scorecard_models - expected)}")
 
     failures.extend(_portable_path_failures())
 
@@ -153,7 +192,9 @@ def main() -> None:
         if process.returncode:
             failures.append(f"environment override import failed: {process.stderr.strip()}")
 
-    if args.full_hash:
+    if args.full_hash and args.portable:
+        failures.append("--full-hash cannot be combined with --portable split paths")
+    elif args.full_hash:
         manifest = ROOT / "artifacts" / "manifest.csv"
         if manifest.is_file():
             failures.extend(_manifest_failures(manifest))
@@ -174,8 +215,9 @@ def main() -> None:
             print(f"ERROR: {failure}")
         raise SystemExit(f"project verification failed with {len(failures)} error(s)")
     print(
-        f"project verification passed: {len(REQUIRED_FILES)} required files, "
-        f"{len(REQUIRED_LINKS)} compatibility links, {len(models)} registered models; "
+        f"project verification passed: "
+        f"{len(PROJECT_REQUIRED_FILES) + len(RUNTIME_REQUIRED_FILES)} required files, "
+        f"{len(required_links)} compatibility links, {len(models)} registered models; "
         f"{len(warnings)} preserved-cache warning(s)")
 
 

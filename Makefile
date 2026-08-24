@@ -1,6 +1,6 @@
 PYTHON ?= .venv/bin/python
 
-.PHONY: setup test list catalog evaluate plots verify
+.PHONY: setup test list catalog evaluate plots audit verify verify-portable
 
 setup:
 	$(PYTHON) -m pip install -e .
@@ -20,5 +20,12 @@ evaluate:
 plots: evaluate
 	$(PYTHON) scripts/plot_models.py
 
-verify:
+audit: evaluate catalog
+	$(PYTHON) scripts/audit_registry.py --check
+	$(PYTHON) scripts/audit_scripts.py --check
+
+verify: audit plots
 	$(PYTHON) scripts/check_project.py
+
+verify-portable: audit plots
+	$(PYTHON) scripts/check_project.py --portable

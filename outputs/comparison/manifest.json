@@ -5,11 +5,14 @@
     "crosssplit_aggregates.csv",
     "renyi_sweep.csv",
     "method_sweeps.csv",
-    "legacy_model_runs.csv"
+    "legacy_model_runs.csv",
+    "model_registry_audit.csv",
+    "script_inventory.csv"
   ],
   "legacy_source": "outputs/phase5_comparison.csv",
   "metric_definitions": "outputs/comparison/metric_definitions.csv",
   "model_registry": "configs/models.json",
+  "per_model_metrics": "outputs/models/<model_id>/metrics/standardized_metrics.csv",
   "rows": 48,
   "schema_version": 1,
   "split": "Test",

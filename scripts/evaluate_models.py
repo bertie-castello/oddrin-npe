@@ -17,7 +17,9 @@ import torch
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from shared.config import COMPARISON_DIR, LOG_OFFSET, OUTPUT_DIR  # noqa: E402
+from shared.config import (  # noqa: E402
+    ARTIFACT_DIR, COMPARISON_DIR, DATA_DIR, LOG_OFFSET, OUTPUT_DIR,
+)
 from shared.data import (  # noqa: E402
     load_events_cached,
     load_multi_impacts_cached,
@@ -35,10 +37,17 @@ def _read_tensor_parquet(path: Path) -> np.ndarray:
 
 
 def _display_path(path: Path) -> str:
-    try:
-        return str(path.relative_to(ROOT))
-    except ValueError:
-        return str(path)
+    for base, prefix in (
+        (ROOT, Path()),
+        (OUTPUT_DIR, Path("outputs")),
+        (ARTIFACT_DIR, Path("artifacts")),
+        (DATA_DIR, Path("data") / "processed" / "oddrin"),
+    ):
+        try:
+            return str(prefix / path.relative_to(base))
+        except ValueError:
+            continue
+    return str(path)
 
 
 def _prediction_candidates(model: dict, specification: str) -> list[Path]:
@@ -406,6 +415,11 @@ def main() -> None:
     COMPARISON_DIR.mkdir(parents=True, exist_ok=True)
     frame = pd.DataFrame(rows)
     frame.to_csv(COMPARISON_DIR / "all_models.csv", index=False)
+    for row in rows:
+        metric_dir = model_output_dir(row["model_id"]) / "metrics"
+        metric_dir.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame([row]).to_csv(
+            metric_dir / "standardized_metrics.csv", index=False)
     (COMPARISON_DIR / "all_models.json").write_text(
         json.dumps(rows, indent=2, allow_nan=False, default=lambda value: None) + "\n")
     pd.DataFrame(METRIC_DEFINITIONS).to_csv(
@@ -432,10 +446,13 @@ def main() -> None:
         "standardized_models": sorted(raw_scores),
         "legacy_source": "outputs/phase5_comparison.csv",
         "metric_definitions": "outputs/comparison/metric_definitions.csv",
+        "per_model_metrics": "outputs/models/<model_id>/metrics/standardized_metrics.csv",
         "detailed_tables": [
             "multivariate_by_impact.csv", "phase31_seed_audit.csv",
             "crosssplit_aggregates.csv", "renyi_sweep.csv",
             "method_sweeps.csv", "legacy_model_runs.csv",
+            "model_registry_audit.csv",
+            "script_inventory.csv",
         ],
     }
     (COMPARISON_DIR / "manifest.json").write_text(

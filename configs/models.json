@@ -391,7 +391,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nugget", "phase30x_nugget"],
-      "prediction": {"counts_glob": "outputs/phase30_nugget_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "hazard_sharing",
@@ -402,7 +402,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_hazardshare", "phase30x_hazardshare"],
-      "prediction": {"counts_glob": "outputs/phase30_hazardshare_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "nonlinear_mmi",
@@ -413,7 +413,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nonlinear", "phase30x_nonlinear"],
-      "prediction": {"counts_glob": "outputs/phase30_nonlinear_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "nonstationary_variance",
@@ -424,7 +424,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nonstation"],
-      "prediction": {"counts_glob": "outputs/phase30_nonstation_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "polygon_reporting",
@@ -435,7 +435,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_polyreport", "phase30x_polyreport"],
-      "prediction": {"counts_glob": "outputs/phase30_polyreport_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "separate_tail_indices",
@@ -446,7 +446,7 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_separate_nu", "phase30x_separate_nu"],
-      "prediction": {"counts_glob": "outputs/phase30_separate_nu_s*_predictive_counts.pt"}
+      "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
       "id": "shakemap_uncertainty",

@@ -16,6 +16,7 @@ make list       # stable model ids and runnable stages
 make verify     # paths, imports, registry, outputs, and symlinks
 make evaluate   # one mortality scoring pipeline for every registered model
 make plots      # the single standardized plotting pipeline
+make audit      # verify all model/runner/artifact contracts
 ```
 
 Run the selected mortality model locally:
@@ -59,6 +60,11 @@ the new layout. No artifact is duplicated or deleted by the organizer: model
 folders contain relative links back to preserved source artifacts, indexed in
 [`outputs/artifact_index.csv`](outputs/artifact_index.csv).
 
+Every registered model receives the same `standardized_metrics.csv` and
+`scorecard.png`. Models with compatible saved predictive ensembles additionally
+receive the same predictive-check and randomized-PIT plots. The registry audit
+is written to `outputs/comparison/model_registry_audit.csv`.
+
 ## Portable paths
 
 All active code uses project-relative defaults. Copy [`.env.example`](.env.example)
@@ -70,9 +76,16 @@ export ODDRIN_DATA_DIR=/path/to/oddrin-data
 export ODDRIN_ARTIFACT_DIR=/path/to/artifacts
 export ODDRIN_CACHE_DIR=/path/to/cache
 export ODDRIN_OUTPUT_DIR=/path/to/outputs
+export ODDRIN_MODEL_OUTPUT_DIR=/path/to/outputs/models
+export ODDRIN_COMPARISON_DIR=/path/to/outputs/comparison
 export ODDRIN_SIM_DEVICE=cuda
 export ODDRIN_TRAIN_DEVICE=cuda
 ```
+
+For a clean Git checkout backed by separately shared data/artifact directories,
+set those variables and run `make verify-portable`. For remote CUDA transfer,
+use `scripts/upload_pod.sh` and `scripts/download_pod.sh`; both derive the local
+checkout path automatically and use the same canonical directory layout.
 
 Do not mix CPU- and CUDA-generated chunks inside one simulation bank. CUDA and
 CPU banks are statistically equivalent but not bit-identical for a fixed seed.

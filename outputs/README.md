@@ -11,3 +11,8 @@
 Category entries are relative symlinks, not copies. New portable runners write
 actual files to `models/<model-id>/raw`, then refresh the model view. Re-run
 `python scripts/organize_outputs.py` after importing old pod results.
+
+The unified evaluator writes `metrics/standardized_metrics.csv` for every
+registered model. The unified plotter writes `plots/standardized/scorecard.png`
+for every model and, where compatible predictive ensembles exist, common
+predictive-check and randomized-PIT figures alongside it.

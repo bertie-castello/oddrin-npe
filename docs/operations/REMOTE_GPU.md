@@ -95,22 +95,15 @@ python 3.12. (Local is torch 2.13.0 / python 3.13 — versions differ.)
 # 1. deploy pod, read IP/PORT from Connect panel
 POD_IP=<ip>; POD_PORT=<port>
 
-# 2. push code + data (~42 MB). NOTE: run from the Dissertation dir, NOT from
-#    NPE/ -- the source paths below are `NPE/...`. From inside NPE/ rsync
-#    fails with "(l)stat: No such file or directory" before it transfers.
-cd /Users/bertcastello/Desktop/UNI/MSc/Dissertation
-rsync -rlptzv --progress --no-o --no-g -e "ssh -p $POD_PORT" \
-  --exclude '.venv' --exclude 'cache/simbank*' --exclude 'outputs' \
-  --exclude '__pycache__' --exclude '*.pt' --exclude 'EventObjects 1' \
-  --exclude 'abcsmc_start_step_*' --exclude '.DS_Store' \
-  NPE/npe_oddrin NPE/scripts NPE/requirements.txt NPE/ODDobjects_feather \
-  root@$POD_IP:/workspace/NPE/
-rsync -rlptzv --no-o --no-g -e "ssh -p $POD_PORT" \
-  NPE/cache/magnitudes.csv root@$POD_IP:/workspace/NPE/cache/
+# 2. from the NPE checkout, preview and upload through the portable wrapper
+export POD_DEST="${POD_DEST:-NPE}"
+./scripts/upload_pod.sh --dry-run
+./scripts/upload_pod.sh
 
 # 3. on the pod
 pip install numpy pandas pyarrow scipy matplotlib rdata
-cd /workspace/NPE
+export ODDRIN_PROJECT_ROOT="/workspace/$POD_DEST"
+cd "$ODDRIN_PROJECT_ROOT"
 python scripts/device_check.py --device cuda --draws 2000     # validate
 python scripts/build_bank.py --variant base --target 61440 --device cuda --batch 1024
 
@@ -125,16 +118,14 @@ python -W ignore scripts/phase4_train.py --name npe_multi 2>&1 | tee outputs/tra
 # models for both the Gaussian and Student-t joint models
 PY=python ./scripts/run_phase4.sh
 
-# 4. pull results back (~20 MB; do NOT download bank chunks)
-rsync -rlptzv --progress --no-o --no-g -e "ssh -p $POD_PORT" \
-  root@$POD_IP:'/workspace/NPE/cache/*.pt' NPE/cache_cuda/
-rsync -rlptzv --progress --no-o --no-g -e "ssh -p $POD_PORT" \
-  root@$POD_IP:/workspace/NPE/outputs/ NPE/outputs_cuda/
+# 4. back in the local checkout; bank chunks remain remote by default
+./scripts/download_pod.sh
 ```
 
 Gotchas:
-- The step-2 rsync excludes `*.pt`, so `cache/events.pt` and
-  `cache/multi_impacts.pt` are rebuilt on the pod from `ODDobjects_feather/`
+- The step-2 rsync excludes `*.pt`, so `artifacts/cache/local/events.pt` and
+  `artifacts/cache/local/multi_impacts.pt` are rebuilt on the pod from
+  `data/processed/oddrin/`
   (which does carry the Phase 4 `impactsMV.json` / `nBuildings.feather` —
   they are `.json`/`.feather`, so the exclude does not catch them).
 - The multivariate bank is ~0.86 GB for 61,440 sims (2.5x the univariate);
@@ -232,7 +223,7 @@ export POD_IP=<ip> POD_PORT=<port>      # from the RunPod Connect panel
 ./scripts/upload_pod.sh --dry-run       # preview
 ./scripts/upload_pod.sh                 # ~42 MB, 425 files
 # ... run on the pod ...
-./scripts/download_pod.sh               # -> NPE/cache_cuda/, NPE/outputs_cuda/
+./scripts/download_pod.sh               # -> artifacts/cache/cuda, outputs/legacy_cuda
 ```
 
 The Phase 5 modules and scripts live inside `npe_oddrin/` and `scripts/`, so
@@ -242,7 +233,7 @@ minute, and the ACE pair bank is built on demand by `phase5_ace.py`.
 
 ```bash
 # on the pod, after the sync above
-cd /workspace/NPE
+cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
 PY=python ./scripts/run_phase5.sh                 # everything, ~3-4 h
 PY=python ./scripts/run_phase5.sh renyi           # or one stage at a time
 PY=python ./scripts/run_phase5.sh ace mmdpb
@@ -266,11 +257,8 @@ ABC-SMC archive, which section 4 never syncs. Pull results back and run it
 locally:
 
 ```bash
-# from the Dissertation dir
-rsync -rlptzv --progress --no-o --no-g -e "ssh -p $POD_PORT" \
-  root@$POD_IP:'/workspace/NPE/cache/*.pt' NPE/cache_cuda/
-rsync -rlptzv --progress --no-o --no-g -e "ssh -p $POD_PORT" \
-  root@$POD_IP:/workspace/NPE/outputs/ NPE/outputs_cuda/
+# from the local NPE checkout
+./scripts/download_pod.sh
 
 # then, locally
 .venv/bin/python -W ignore scripts/phase5_compare.py
@@ -452,7 +440,8 @@ export POD_IP=<ip> POD_PORT=<port>
 
 # on the pod
 tmux new -s rnpe                            # WAIT for the prompt
-cd /workspace/NPE && PY=python ./scripts/run_phase2_rnpe.sh
+cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}" \
+  && PY=python ./scripts/run_phase2_rnpe.sh
 # Ctrl-b d to detach
 ```
 

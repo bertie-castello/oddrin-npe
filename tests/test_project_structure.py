@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import csv
 import unittest
-from pathlib import Path
 
 import numpy as np
 
+from scripts.audit_registry import audit as audit_registry
+from scripts.audit_scripts import audit as audit_scripts
 from shared.config import DATA_DIR, PROJECT_ROOT
 from shared.evaluation import METRIC_DEFINITIONS, crps_ensemble
 from shared.model_registry import load_registry, model_output_dir
@@ -37,7 +38,10 @@ class ProjectStructureTests(unittest.TestCase):
 
     def test_metric_definitions_cover_headline_scores(self):
         names = {row["metric"] for row in METRIC_DEFINITIONS}
-        self.assertTrue({"CRPS", "C", "T", "Z", "S", "twCRPS@100"} <= names)
+        self.assertTrue({
+            "CRPS", "C", "T", "Z", "S", "twCRPS@100", "Variogram",
+            "Zero-fraction CRPS", "Gate delta", "Randomized PIT",
+        } <= names)
 
     def test_comparison_has_one_row_per_registered_model(self):
         path = PROJECT_ROOT / "outputs" / "comparison" / "all_models.csv"
@@ -46,6 +50,16 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertEqual(
             {row["model_id"] for row in rows}, set(load_registry()["by_id"]))
         self.assertFalse(any(row["metric_source"] == "not available" for row in rows))
+
+    def test_registry_contract_audit_passes_every_model(self):
+        frame, summary = audit_registry()
+        self.assertEqual(summary["models"], len(load_registry()["models"]))
+        self.assertEqual(summary["failed"], 0)
+        self.assertTrue(frame["audit_status"].eq("PASS").all())
+
+    def test_active_script_layer_has_no_exact_duplicates(self):
+        _, summary = audit_scripts()
+        self.assertEqual(summary["active_exact_duplicate_rows"], 0)
 
 
 if __name__ == "__main__":

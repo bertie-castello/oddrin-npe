@@ -99,6 +99,19 @@ def _destination(directory: Path, source: Path) -> Path:
     return directory / f"{source.stem}__{source_tag}{source.suffix}"
 
 
+def _source_label(source: Path) -> str:
+    for base, prefix in (
+        (ROOT, Path()),
+        (OUTPUT_DIR, Path("outputs")),
+        (ARTIFACT_DIR, Path("artifacts")),
+    ):
+        try:
+            return str(prefix / source.relative_to(base))
+        except ValueError:
+            continue
+    return str(source)
+
+
 def _write_model_readme(model: dict, counts: dict[str, int]) -> None:
     directory = model_output_dir(model["id"])
     lines = [
@@ -113,6 +126,12 @@ def _write_model_readme(model: dict, counts: dict[str, int]) -> None:
         "This directory is a categorized view over preserved artifacts. Files in",
         "the category folders are relative symlinks; original files are not copied",
         "or removed. New runs write to `raw/` and are catalogued here afterwards.",
+        "",
+        "## Standardized results", "",
+        "- `metrics/standardized_metrics.csv`: common comparison row.",
+        "- `plots/standardized/scorecard.png`: common score/coverage summary.",
+        "- `plots/standardized/predictive_check.png`: available when a compatible predictive ensemble is preserved.",
+        "- `plots/standardized/pit_histograms.png`: available when a compatible predictive ensemble is preserved.",
         "",
         "## Artifact counts", "",
     ]
@@ -158,10 +177,7 @@ def main() -> None:
                 "model_id": model["id"],
                 "category": kind,
                 "view_path": str(destination.relative_to(OUTPUT_DIR.parent)),
-                "source_path": (
-                    str(source.relative_to(ROOT)) if source.is_relative_to(ROOT)
-                    else str(source)
-                ),
+                "source_path": _source_label(source),
                 "bytes": source.stat().st_size,
             })
 

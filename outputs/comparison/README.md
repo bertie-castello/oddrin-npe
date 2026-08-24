@@ -17,8 +17,16 @@ Supporting tables:
 - `multivariate_by_impact.csv`: mortality, displacement, and building results
   by aggregation level.
 - `phase31_seed_audit.csv`: all phase-31 seed-level candidates.
+- `model_registry_audit.csv`: runner, predictive-artifact, comparison, and
+  categorized-output checks for all registered model ids.
+- `script_inventory.csv`: role, registry mapping, SHA-256, and duplicate check
+  for every script retained in the active source tree.
 - `crosssplit_aggregates.csv`: multi-split compound score comparisons.
 - `plots/`: common CRPS, coverage, and budget figures.
 
 Definitions are in `shared/evaluation.py`; regenerate everything with
 `make evaluate && make plots`.
+
+The same headline row and a consistently formatted scorecard are also written
+under each `outputs/models/<model-id>/` directory, including archived models
+whose original predictive arrays are unavailable.
