@@ -18,11 +18,12 @@ from npe_oddrin.weighted_npe26 import (
     phase26_validation_roles,
     weighted_context_dependence_gate,
 )
+from oddrin_npe.core.config import LEGACY_OUTPUT_DIR
 
 
 ROOT = Path(__file__).resolve().parent.parent
-NPZ = ROOT / "outputs/pnpe_rf/phase26_pnpe_rf_podbank_weights.npz"
-AUDIT = ROOT / "outputs/pnpe_rf/phase26_pnpe_rf_podbank_audit.json"
+NPZ = LEGACY_OUTPUT_DIR / "pnpe_rf/phase26_pnpe_rf_podbank_weights.npz"
+AUDIT = LEGACY_OUTPUT_DIR / "pnpe_rf/phase26_pnpe_rf_podbank_audit.json"
 
 
 class _ContextSensitiveModel:

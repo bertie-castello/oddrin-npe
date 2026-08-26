@@ -82,7 +82,7 @@ class SmoothMMI31V2Tests(unittest.TestCase):
         self.assertTrue(torch.equal(expected["poly"], actual["poly"]))
 
     def test_runner_namespace_is_isolated(self):
-        from scripts import phase31_smooth_mmi_v2 as runner
+        from legacy import phase31_smooth_mmi_v2 as runner
         self.assertEqual(runner.VARIANT, "smooth_mmi_v2")
         self.assertIn("simbank_phase31_smooth_mmi_v2_t", str(runner.BANK_DIR))
         self.assertEqual(runner.PLAN_PATH.name,

@@ -109,14 +109,14 @@ python scripts/build_bank.py --variant base --target 61440 --device cuda --batch
 
 # Phase 4 (multivariate, 19 params). Note the smaller batch: three correlated
 # GRFs per event make runtime and the FFT working set ~3x the base variant.
-python scripts/phase4_sim_validation.py --device cuda --draws 200   # validate
+python legacy/phase4_sim_validation.py --device cuda --draws 200   # validate
 python scripts/build_bank.py --variant multi --target 61440 --device cuda --batch 512
-python -W ignore scripts/phase4_train.py --name npe_multi 2>&1 | tee outputs/train_multi.log
+python -W ignore legacy/phase4_train.py --name npe_multi 2>&1 | tee outputs/train_multi.log
 
 # or the whole Phase 4 programme in one go (~2-2.5 h, 6.8 GB of banks):
 # per-impact-pooling retrain on the existing bank, then 245,760-sim banks and
 # models for both the Gaussian and Student-t joint models
-PY=python ./scripts/run_phase4.sh
+PY=python ./legacy/run_phase4.sh
 
 # 4. back in the local checkout; bank chunks remain remote by default
 ./scripts/download_pod.sh
@@ -183,11 +183,11 @@ the trailing epochs are harmless.
 ```bash
 for n in 30720 61440 245760; do
   for s in 0 1 2; do
-    python -W ignore scripts/phase2_train.py --target subnat --max-sims $n --seed $s \
+    python -W ignore legacy/phase2_train.py --target subnat --max-sims $n --seed $s \
       --name npe_b${n}_s${s} 2>&1 | tee outputs/train_b${n}_s${s}.log
   done
 done
-grep -H -A4 "subnat / test polygons" outputs/phase2_npe_b*_metrics.txt
+grep -H -A4 "subnat / test polygons" outputs/legacy/phase2_npe_b*_metrics.txt
 ```
 
 ~2 h. `load(max_sims)` takes nested prefixes, so the ladder is correlated —
@@ -209,7 +209,7 @@ building on a many-core box). Unnecessary now that CUDA gives ~99x.
 
 ## 7. Phase 5 on the pod (four new inference methods)
 
-`scripts/run_phase5.sh` runs the lot. Stages are selectable and independent
+`legacy/run_phase5.sh` runs the lot. Stages are selectable and independent
 except that `mmdpb` needs `ace` to have written its cost network first.
 
 ### Upload / download
@@ -234,9 +234,9 @@ minute, and the ACE pair bank is built on demand by `phase5_ace.py`.
 ```bash
 # on the pod, after the sync above
 cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
-PY=python ./scripts/run_phase5.sh                 # everything, ~3-4 h
-PY=python ./scripts/run_phase5.sh renyi           # or one stage at a time
-PY=python ./scripts/run_phase5.sh ace mmdpb
+PY=python ./legacy/run_phase5.sh                 # everything, ~3-4 h
+PY=python ./legacy/run_phase5.sh renyi           # or one stage at a time
+PY=python ./legacy/run_phase5.sh ace mmdpb
 ```
 
 Stage costs on an RTX 4090 (61,440-sim banks):
@@ -261,7 +261,7 @@ locally:
 ./scripts/download_pod.sh
 
 # then, locally
-.venv/bin/python -W ignore scripts/phase5_compare.py
+.venv/bin/python -W ignore legacy/phase5_compare.py
 ```
 
 Gotchas specific to Phase 5:
@@ -275,7 +275,7 @@ Gotchas specific to Phase 5:
   far heavier per context than ordinary NPE. `--contexts` caps how many
   contexts an epoch visits; lower it before lowering `--pool`, which is what
   controls the importance-sampling accuracy.
-- Run `scripts/phase5_powerpost.py --ess-only` first (it is in the stage
+- Run `legacy/phase5_powerpost.py --ess-only` first (it is in the stage
   script). If the conditional ESS is also collapsing, no amount of training
   will fix the objective and the run should be re-planned rather than left
   going.
@@ -300,9 +300,9 @@ unit-variance for every `w`, and `w = 0` is exactly the current model — so
 
 ```bash
 # same upload as section 7 -- the new files live in npe_oddrin/ and scripts/
-PY=python ./scripts/run_phase7.sh                # check + bank + train, ~1.5 h
-PY=python ./scripts/run_phase7.sh check          # GRF validation only, ~1 min
-PY=python ./scripts/run_phase7.sh sweep          # rho_short in {0.05, 0.40}
+PY=python ./legacy/run_phase7.sh                # check + bank + train, ~1.5 h
+PY=python ./legacy/run_phase7.sh check          # GRF validation only, ~1 min
+PY=python ./legacy/run_phase7.sh sweep          # rho_short in {0.05, 0.40}
 ```
 
 | stage | what it does | new simulations | rough time |
@@ -328,7 +328,7 @@ Notes:
   figures carry no overlay curves. Pull the checkpoints back and re-run with
   `--skip-train` locally — that path skips the bank entirely (the checkpoint
   carries the embedding's standardisation buffers), so it runs on a laptop.
-- **Read `outputs/phase7_<name>_control.png` before anything else.** It
+- **Read `outputs/legacy/phase7_<name>_control.png` before anything else.** It
   conditions on simulated data at known `w in {0.1, 0.5, 0.9}`. If the three
   posteriors do not separate, `w` is unidentified and the real-data value is
   meaningless — the same trap as the GBI family's sigma/tau marginals, which
@@ -349,10 +349,10 @@ answerable version: **fix** rho, fit the ordinary model, and compare rungs on th
 still discriminable *across* separately-fitted models out of sample.
 
 ```bash
-PY=python ./scripts/run_phase7_rho.sh              # base ladder + summary, ~1.5 h
-PY=python ./scripts/run_phase7_rho.sh base t       # both error models, ~3 h
-PY=python ./scripts/run_phase7_rho.sh base seeds   # + the training-noise floor
-RHOS="0.10 0.20 0.30" PY=python ./scripts/run_phase7_rho.sh base   # custom grid
+PY=python ./legacy/run_phase7_rho.sh              # base ladder + summary, ~1.5 h
+PY=python ./legacy/run_phase7_rho.sh base t       # both error models, ~3 h
+PY=python ./legacy/run_phase7_rho.sh base seeds   # + the training-noise floor
+RHOS="0.10 0.20 0.30" PY=python ./legacy/run_phase7_rho.sh base   # custom grid
 ```
 
 Ladder: `rho_h in {0.05, 0.15, 0.40, 1.00}` degrees, against measured spatial
@@ -384,9 +384,9 @@ field's spatial scale is invisible to mortality counts; rho_0 is chosen the same
 way the flat ladder chooses rho — by out-of-sample profile.
 
 ```bash
-PY=python ./scripts/run_phase7_rho.sh magrho              # rho_0 in {0.15,0.40,1.00}
-MAGRHOS="0.40" BETA=0.74 PY=python ./scripts/run_phase7_rho.sh magrho
-PY=python ./scripts/run_phase7_rho.sh magrho magrho_t summary
+PY=python ./legacy/run_phase7_rho.sh magrho              # rho_0 in {0.15,0.40,1.00}
+MAGRHOS="0.40" BETA=0.74 PY=python ./legacy/run_phase7_rho.sh magrho
+PY=python ./legacy/run_phase7_rho.sh magrho magrho_t summary
 ```
 
 - **Use `--batch 512`** (the stage default) — an M8+ event gets rho_e ~ 4 deg,
@@ -426,7 +426,7 @@ Notes:
 
 ## 10. Univariate RNPE re-run on the pod (245,760 sims)
 
-`scripts/run_phase2_rnpe.sh` — replaces the provisional `rnpe (pCN)` row of the
+`legacy/run_phase2_rnpe.sh` — replaces the provisional `rnpe (pCN)` row of the
 Phase 3 table. Two things changed since it was produced (PHASE_LOG "BUG
 (2026-08-10)"): the summaries are de-duplicated (226 → 159 dims; 67 events
 whose single polygon covers them had top-polygon ≡ total) and dequantised
@@ -441,7 +441,7 @@ export POD_IP=<ip> POD_PORT=<port>
 # on the pod
 tmux new -s rnpe                            # WAIT for the prompt
 cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}" \
-  && PY=python ./scripts/run_phase2_rnpe.sh
+  && PY=python ./legacy/run_phase2_rnpe.sh
 # Ctrl-b d to detach
 ```
 

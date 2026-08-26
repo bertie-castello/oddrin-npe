@@ -85,9 +85,9 @@ in `NPE/outputs/`. Original scripts and ODDRIN untouched.
   used identically on both sides. TODO: re-run the predictive check at the
   actual ABC-SMC posterior mean to make the claim clean.
 - Fixed vs legacy at same θ: moderate distribution shifts (see
-  outputs/phase0_sim_metrics.txt).
+  outputs/legacy/phase0_sim_metrics.txt).
 - **R↔Python cross-validation: PASS** (done later, once R was located at
-  /usr/local/bin/R; scripts/phase0_r_crossval.R + _compare.py). The original
+  /usr/local/bin/R; legacy/phase0_r_crossval.R + _compare.py). The original
   ODDRIN sampler (`DispX`, sourced unmodified from ODDobj.R with function-only
   imports from Model.R) was run at θ_ref on 8 events spanning 44→28k cells and
   1→17 hazards (incl. Turkey 2023). Per-event mortality-total distributions
@@ -118,13 +118,13 @@ in `NPE/outputs/`. Original scripts and ODDRIN untouched.
   intensity — **67% for max MMI < 5, 19% for 5–6, 2% for 6–7, 0% above 7**.
   The contaminated dims are small counts (2–9 deaths) at low intensity /
   exposure (e.g. EQ20160814PER_42: 9 deaths, max MMI 5.9, 7.9k exposed;
-  full table in outputs/phase1_ood_table.csv). Exactly the "misattributed
+  full table in outputs/legacy/phase1_ood_table.csv). Exactly the "misattributed
   deaths" contamination hypothesised in the brief.
   (θ_ref is not the ABC-SMC mean — see Phase 0. The absolute OOD rates are
   therefore θ-dependent, but the monotone gradient across MMI bins is the
   finding and does not rest on θ_ref being any particular value.)
 - SBC/TARP of the inference machinery requires the trained flow → run as
-  Phase 1b via scripts/phase1_sbc.py after phase2_train.py.
+  Phase 1b via legacy/phase1_sbc.py after phase2_train.py.
 
 ## Phase 2 — custom robust NPE  (in progress)
 
@@ -343,7 +343,7 @@ near-nominal coverage, 2.4% of the budget. The four GBI rows are NOT sharper
 **bias ↔ sharpness frontier** (below): npe_mmdw has the best large-event
 calibration of ANY method in the study (ev resid_big −0.04, poly +0.79 — vs
 npe_student +1.02/+1.29 and ABC-SMC +1.62/+1.86) but the worst CRPS.
-(Note: the caveat line inside outputs/phase3_summary.txt still says "all
+(Note: the caveat line inside outputs/legacy/phase3_summary.txt still says "all
 predictives use the fixed Python simulator" — as of the registry change each
 model uses its own error model; ABC-SMC/subnat/rnpe use the Gaussian one.)
 
@@ -361,7 +361,7 @@ network c_ψ(θ, x_o) on these (targets x_o from the prior predictive, encoded b
 the same hierarchical embedding) gives the cost surface for ANY observation at
 zero further simulation. Generalized posterior sampled by adaptive RWM in the
 unconstrained space; β calibrated for ~nominal coverage on simulated obs.
-Code: `npe_oddrin/gbi.py`, `scripts/phase2_gbi.py`.
+Code: `npe_oddrin/gbi.py`, `legacy/phase2_gbi.py`.
 
 Two cost variants, one lever apart:
 - **npe_gbi (plain)** — Σ_e ES_e, all events equal (the ABC-SMC-equivalent).
@@ -419,7 +419,7 @@ work?". The GBI machinery is agnostic to the cost — only `cost_labels` changes
 `median_bandwidth`). Swapped the unbounded energy distance ‖x−x_o‖ for a
 bounded, saturating **RBF-kernel score** (MMD² to δ_{x_o}), the standard route
 to misspecification-robustness (MMD-Bayes; Chérief-Abdellatif & Alquier).
-`scripts/phase2_gbi.py --loss mmd`. Amortisation again exact (cost-net vs MC
+`legacy/phase2_gbi.py --loss mmd`. Amortisation again exact (cost-net vs MC
 r = 0.999 plain / 0.989 weighted).
 
 Result — a clean bias↔sharpness frontier, and the loss is the dial:
@@ -459,7 +459,7 @@ reparameterised **reverse-KL VI** against pi(theta) exp(-beta c_psi(theta,x)),
 with c_psi the frozen bounded **RBF-MMD size-weighted** cost (best-bias one).
 The flow is a density (sharp by construction) + O(1) amortised inference; the
 robustness/weighting live in c_psi. `npe_oddrin/srflow.py` (+ differentiable
-`NSF.push_base_grad`), `scripts/phase2_srflow.py`. beta swept {0.1, 0.5, 2.0},
+`NSF.push_base_grad`), `legacy/phase2_srflow.py`. beta swept {0.1, 0.5, 2.0},
 selected by **held-out predictive CRPS** (not coverage) — the metric we report:
 
     beta   ho-CRPS  cov50  cov90       (higher beta = sharper target)
@@ -607,7 +607,7 @@ work. Implementation notes:
 - `poly` column order == `data.multi_observed_vectors()` (event -> impact ->
   polygon); `total` is (B, E, 3).
 
-**Validation (scripts/phase4_sim_validation.py, outputs/phase4_sim_validation.txt)
+**Validation (legacy/phase4_sim_validation.py, outputs/legacy/phase4_sim_validation.txt)
 — all five checks PASS:**
 1. *Alignment*: simulator columns match `multi_observed_vectors()` on event,
    impact, empty and usable indices, for All/Train/Test; the mortality
@@ -621,7 +621,7 @@ work. Implementation notes:
    1%**, mean log-mortality shift −0.0027. So adding displacement (which now
    also depletes the pool between hazards) leaves the mortality marginal
    intact — the univariate results carry over.
-4. *R cross-validation of the NEW channel*: `outputs/r_crossval/*.csv` were
+4. *R cross-validation of the NEW channel*: `outputs/legacy/r_crossval/*.csv` were
    produced by the original ODDRIN `DispX` at exactly `THETA_REF_MULTI` and
    also hold displacement totals. Python vs R displacement totals on the 8
    events: KS 0.080-0.130, **0/8 rejected at 1%**, log-means within 0.02-0.51
@@ -655,7 +655,7 @@ working set is 3x per draw.
 - `npe.py`: `NPEModel(embedding=...)` override + `multi` flag through
   save/load. Verified npe_student / npe_subnat checkpoints still load
   unchanged (`multi` is absent in pre-Phase-4 files, so it defaults to False).
-- `scripts/phase4_train.py`: 19-dim `ParamTransform(MULTI_UNIFORM_BOUNDS)`
+- `legacy/phase4_train.py`: 19-dim `ParamTransform(MULTI_UNIFORM_BOUNDS)`
   (11 bounded dims, not 4), metrics per impact type x {polygons, event totals}
   x {train, test}.
 
@@ -759,7 +759,7 @@ conditioning is the point of the phase, so the misfit gets fixed, not excised.
   explain an event that surprises it across the board WITHOUT driving rho to
   1, which is the pathology diagnosed above.
 - Bank variant `multi_t` (`cache/simbank_multi_t`, seed 23000).
-  `scripts/run_phase4.sh` runs the whole programme.
+  `legacy/run_phase4.sh` runs the whole programme.
 
 ### Step 6 — results at 245,760 sims, and SBC
 
@@ -791,7 +791,7 @@ Mortality on phase3 masks (comparable to the univariate table):
   prior bound (6.5) and sigma_bd = 0.37 +- 0.07 near its lower bound (0.2).
   With tau still ~1.9 (bound 2.0), three of nineteen parameters are railing.
 
-**SBC (scripts/phase4_sbc.py, M=200, S=250) — all three models PASS.**
+**SBC (legacy/phase4_sbc.py, M=200, S=250) — all three models PASS.**
 Aggregate coverage 0.495/0.791/0.884/0.934 (Gaussian 245k),
 0.505/0.798/0.897/0.937 (Student-t), 0.493/0.791/0.890/0.939 (v2), against
 nominal 50/80/90/95 — matching the univariate npe_subnat (0.503/0.792/0.886/
@@ -817,7 +817,7 @@ Consequences:
   not move — direct evidence that the predictive bias is misspecification-
   bound, not budget-bound, even for the plain NPE.
 
-### Step 7 — multivariate RNPE (scripts/phase4_rnpe.py)
+### Step 7 — multivariate RNPE (legacy/phase4_rnpe.py)
 Summaries per train event: [log total x 3, log top-polygon x 3] = (E, 6),
 zeroed where unusable, and the marginal flow fitted over the **510 usable dims
 of 678** (mortality 113 totals + 113 top-polys, displacement 103 + 106,
@@ -981,7 +981,7 @@ distorts the field's Pearson covariance away from exp(-h/rho_h).
   this mapping only.
 - Caveat for the comparison: ABC-SMC conditioned on all three impact types
   jointly (and the R simulator); NPE on mortality only. All predictives are
-  generated through the fixed Python simulator (scripts/phase3_eval.py).
+  generated through the fixed Python simulator (legacy/phase3_eval.py).
 
 ## Phase 5 — four new inference methods (2026-08-13)
 
@@ -989,7 +989,7 @@ Four papers, assessed against this project's specific diagnosed failure (large
 events underpredicted at the tail; amortisation degrades at the OOD real
 observation) and then implemented. Nothing here has been *run* at full budget
 yet — this entry records the design, the honest applicability assessment, and
-the verification that the code is correct. Run with `scripts/run_phase5.sh`.
+the verification that the code is correct. Run with `legacy/run_phase5.sh`.
 
 ### Reproducibility bug found and fixed (affects earlier phases too)
 
@@ -1045,14 +1045,14 @@ unchanged, so it is a pure conditioning fix. Watch the reported weight ESS: at
 α = 1.5 on a smoke run it was ~10/256, i.e. the gradient is carried by a
 handful of pairs.
 
-Code: `npe_oddrin/renyi.py`, `scripts/phase5_renyi.py`.
+Code: `npe_oddrin/renyi.py`, `legacy/phase5_renyi.py`.
 
 ### (b) Amortised cost estimation v2 (Gao, Deistler & Macke 2023)
 
 What v1 did and found is in "Phase 2 fix (iv)" above; in one line, the
 amortisation is excellent (r = 0.983–0.999) but the *target* is shallow, so the
 coverage-calibrated posterior is diffuse, and more simulations do not help.
-v2 (`npe_oddrin/ace.py`, `scripts/phase5_ace.py`) makes four changes, each
+v2 (`npe_oddrin/ace.py`, `legacy/phase5_ace.py`) makes four changes, each
 aimed at a specific one of those findings:
 
 1. **Per-event cost head.** v1 emitted one already-weighted scalar, so "plain"
@@ -1113,7 +1113,7 @@ constrains them. α = 0 (the paper's own default) is the Bayesian bootstrap;
 α > 0 mixes in T prior-predictive pseudo-events. `validate_against_simulator`
 checks the argmin against a Monte-Carlo score.
 
-Code: `npe_oddrin/mmdpb.py`, `scripts/phase5_mmdpb.py`.
+Code: `npe_oddrin/mmdpb.py`, `legacy/phase5_mmdpb.py`.
 
 ### (d) Amortised generalized Bayes via NPE (Sun, Nicholls & Lee, ICML 2026)
 
@@ -1151,11 +1151,11 @@ discrete dims is hopeless, so this uses NRE. Two weightings are provided:
 "the global weights will collapse in 1200 dimensions" from an assumption into a
 measurement. Ionides (2008) truncation is applied by default.
 
-Code: `npe_oddrin/powerpost.py`, `scripts/phase5_powerpost.py`.
+Code: `npe_oddrin/powerpost.py`, `legacy/phase5_powerpost.py`.
 
 ### Comparison harness
 
-`scripts/phase5_compare.py` discovers every `phase{2,4,5}_*_posterior.parquet`,
+`legacy/phase5_compare.py` discovers every `phase{2,4,5}_*_posterior.parquet`,
 adds ABC-SMC, pushes each posterior through **its own** error model (including
 the 19/20-param multivariate ones, scored on the univariate mortality masks)
 and recomputes every metric with one code path, seed and predictive size — so
@@ -1231,7 +1231,7 @@ w = 0 recovers the current model exactly — `npe_subnat` and `npe_student` are
 exact null models. Two variants: `npe_twoscale` (13 par) and `npe_twoscale_t`
 (14 par, nu at 12, w at 13).
 
-GRF validated (`scripts/phase7_grf_check.py`, 1500 draws on EQ20230206TUR_169,
+GRF validated (`legacy/phase7_grf_check.py`, 1500 draws on EQ20230206TUR_169,
 28,221 exposed cells): mean marginal variance 0.995-0.999 for w in
 {0, .25, .5, .75, 1}; max |empirical - target covariance| 0.003-0.005 against
 Monte-Carlo noise 0.052; both circulant embeddings PSD. Cost 1.5x a
@@ -1241,7 +1241,7 @@ smaller than the rho=1 one.
 Read `phase7_<name>_control.png` FIRST — it conditions on simulated data at
 known w in {0.1, 0.5, 0.9}. If those do not separate, w is unidentified and the
 real-data w means nothing. Historical launch command:
-`PY=python ./scripts/run_phase7.sh` (see REMOTE_GPU.md section 8).  Completed
+`PY=python ./legacy/run_phase7.sh` (see REMOTE_GPU.md section 8).  Completed
 negative results follow immediately below.
 
 ### Bug found in passing
@@ -1393,8 +1393,8 @@ misspecification, under (b) the whole tau-railing framing is retired.
 ### Implementation
 - `npe_oddrin/tauwide.py` — bounds/prior/naming/`kde_mode` (reflected KDE; a
   plain KDE understates a mode sitting on a boundary).
-- `scripts/phase8_tauwide.py` — `--tau-hi 4.0 [--variant base|t]`, `--summarise`.
-- `scripts/run_phase8_tau.sh` — pod runner; `control` stage refits at
+- `legacy/phase8_tauwide.py` — `--tau-hi 4.0 [--variant base|t]`, `--summarise`.
+- `legacy/run_phase8_tau.sh` — pod runner; `control` stage refits at
   tau_hi = 2.0, which must reproduce `npe_subnat`.
 - `phase5_compare.py`: `tauwide_sim` resolver + phase "8" in `discover`. The
   simulator is unaffected by tau's bound, but the Student-t rungs are 13-param
@@ -1410,12 +1410,12 @@ which reads exactly like "settled below the bound" — the same trap the Phase 7
 notes flag for the GBI family. `npe_subnat` reaches 0.657; even ABC-SMC reaches
 0.253.
 
-Read `outputs/phase8_npe_tauhi40_tau.png` first: top-left is whether tau piles
+Read `outputs/legacy/phase8_npe_tauhi40_tau.png` first: top-left is whether tau piles
 into the top decile of the new prior, top-right is whether sd_total left the
 ~1.0 band. Piling + inflation = sponge; piling without inflation = movement
 along the (sigma, tau) ridge, not a new answer; settling = (b).
 
-### Phase 8 results — (a), tau IS a sponge (from `outputs/phase8_npe_tauhi40_*`)
+### Phase 8 results — (a), tau IS a sponge (from `outputs/legacy/phase8_npe_tauhi40_*`)
 
 Piling AND inflation, i.e. the first branch, unambiguously:
 
@@ -1458,7 +1458,7 @@ outcome-blind recovery screen.  The parameter is recoverable, but almost all
 signal comes from creating polygon/event-total incompatibility; the intended
 positive-count dispersion statistic moves only 0.0072 null SD and nesting
 violations reach 3.62% at the top ladder.  No bank/NPE is authorized.  See
-`RESEARCH_LOG.md` and `outputs/phase28_polyreport_identifiability.json`; do not
+`RESEARCH_LOG.md` and `outputs/legacy/phase28_polyreport_identifiability.json`; do not
 rerun the obsolete Phase-9 trainer.
 
 ### Cost note
@@ -1522,10 +1522,10 @@ probit does both of tau's jobs at once: `u > 0` lifts D bodily, raising p from
 - `npe_oddrin/latentpoly.py` — `cell_polygon_index`, `LatentPolySimulator` (13
   params), `LatentPolyStudentTSimulator` (14: nu at 12, s_p at 13), priors,
   `latent_shares` (the three-way event/polygon/local variance split).
-- `scripts/phase10_check.py` — validation, ~2 min, **run before spending a
+- `legacy/phase10_check.py` — validation, ~2 min, **run before spending a
   bank**.
-- `scripts/phase10_latentpoly.py` — control-first fit, mirroring Phase 7.
-- `scripts/run_phase10.sh` — pod runner (check → bank → train).
+- `legacy/phase10_latentpoly.py` — control-first fit, mirroring Phase 7.
+- `legacy/run_phase10.sh` — pod runner (check → bank → train).
 - Registered in `build_bank.py`, `_phase5.py` VARIANTS, and `phase5_compare.py`
   (registry + family + phase "10" in `discover`).
 
@@ -1673,7 +1673,7 @@ target.
   That null-R-hat measurement is now check 6's last assertion, so the 1.01 gate
   is justified at this geometry rather than taken on convention.
 
-### Validation — `scripts/phase6_hmc_check.py`
+### Validation — `legacy/phase6_hmc_check.py`
 
 The sampler is checked against **exact answers**, not against itself. An
 untrained `MarginalFlow` is coordinate-wise separable (zero-initialised spline
@@ -1708,7 +1708,7 @@ only three continuous variables. Its law remains on a manifold even though
 every marginal has no atom. The empirical `_determined_by` filter also could
 not detect multivariate constraints of this kind.
 
-Resolution: `scripts/phase6_rnpe_direct.py` fits RNPE to the direct vector of
+Resolution: `legacy/phase6_rnpe_direct.py` fits RNPE to the direct vector of
 113 train-event totals + 499 non-empty train-polygon counts (`D=612`). Each
 integer coordinate is independently dequantised, and the parameter NPE uses
 the same polygon-aware input rather than the lossy seven-channel event

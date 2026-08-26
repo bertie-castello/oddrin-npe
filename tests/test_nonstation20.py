@@ -14,7 +14,7 @@ from npe_oddrin.nonstation20 import (
 from npe_oddrin.robust_sim import StudentTSimulator
 
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts/phase20_nonstationary_screen.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "legacy/phase20_nonstationary_screen.py"
 SPEC = importlib.util.spec_from_file_location("phase20_nonstationary_screen", SCRIPT)
 SCREEN = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None

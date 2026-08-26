@@ -11,10 +11,17 @@
       "n_parameters": 19,
       "simulation_budget": 2500000,
       "artifact_aliases": ["ABC-SMC", "abcsmc", "phase0_baseline"],
+      "reproduction": {
+        "type": "upstream-reference",
+        "repository": "https://github.com/hamishwp/ODDRIN",
+        "commit": "8f58ffb4216ae0b24787f296363d7711518d2229",
+        "entrypoint": "RCode/HPC_Main_ABCSMC.R"
+      },
       "notes": "Scoring-rule ABC-SMC reference from the ODDRIN thesis."
     },
     {
       "id": "gaussian_npe",
+      "canonical_id": "univariate_gaussian",
       "label": "Gaussian mortality NPE",
       "scope": "univariate",
       "family": "ordinary NPE",
@@ -22,15 +29,15 @@
       "n_parameters": 12,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_subnat", "npe_gaussian_clean"],
-      "implementation": "scripts/phase2_train.py",
+      "implementation": "legacy/phase2_train.py",
       "prediction": {
         "total": "outputs/phase2_npe_subnat_predictive_total.parquet",
         "polygon": "outputs/phase2_npe_subnat_predictive_poly.parquet"
       },
       "commands": {
         "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"]],
-        "train": [["{python}", "scripts/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]],
-        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "scripts/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]]
+        "train": [["{python}", "legacy/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase2_train.py", "--target", "subnat", "--name", "npe_subnat"]]
       }
     },
     {
@@ -42,13 +49,15 @@
       "n_parameters": 12,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_total"],
-      "implementation": "scripts/phase2_train.py",
+      "implementation": "legacy/phase2_train.py",
       "commands": {
-        "train": [["{python}", "scripts/phase2_train.py", "--target", "total", "--name", "npe_total"]]
+        "train": [["{python}", "legacy/phase2_train.py", "--target", "total", "--name", "npe_total"]],
+        "all": [["{python}", "legacy/phase2_train.py", "--target", "total", "--name", "npe_total"]]
       }
     },
     {
       "id": "student_t_npe",
+      "canonical_id": "univariate_student_t",
       "label": "Student-t mortality NPE",
       "scope": "univariate",
       "family": "heavy-tailed latent-error NPE",
@@ -56,15 +65,15 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_student", "student_reference"],
-      "implementation": "scripts/phase2_student.py",
+      "implementation": "legacy/phase2_student.py",
       "prediction": {
         "counts_glob": "outputs/phase17_student_reference_s*_predictive_counts.pt",
         "total": "outputs/phase2_npe_student_predictive_total.parquet",
         "polygon": "outputs/phase2_npe_student_predictive_poly.parquet"
       },
       "commands": {
-        "all": [["{python}", "scripts/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]],
-        "train": [["{python}", "scripts/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]]
+        "all": [["{python}", "legacy/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]],
+        "train": [["{python}", "legacy/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student", "--seed", "{seed}"]]
       },
       "notes": "Primary retained mortality model; report seed variation."
     },
@@ -77,9 +86,18 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_student_cleanv2", "student_cleanv2_ensemble"],
+      "implementation": "legacy/phase11_forecast_ensemble.py",
       "prediction": {
         "total": "outputs/phase11_npe_student_cleanv2_ensemble_predictive_total.parquet",
         "polygon": "outputs/phase11_npe_student_cleanv2_ensemble_predictive_poly.parquet"
+      },
+      "commands": {
+        "all": [
+          ["{python}", "legacy/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student_cleanv2_s31", "--seed", "31"],
+          ["{python}", "legacy/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student_cleanv2_s32", "--seed", "32"],
+          ["{python}", "legacy/phase2_student.py", "--bank-target", "{budget}", "--name", "npe_student_cleanv2_s33", "--seed", "33"],
+          ["{python}", "legacy/phase11_forecast_ensemble.py", "--member", "s31={output_dir}/phase2_npe_student_cleanv2_s31_predictive_poly.parquet,{output_dir}/phase2_npe_student_cleanv2_s31_predictive_total.parquet", "--member", "s32={output_dir}/phase2_npe_student_cleanv2_s32_predictive_poly.parquet,{output_dir}/phase2_npe_student_cleanv2_s32_predictive_total.parquet", "--member", "s33={output_dir}/phase2_npe_student_cleanv2_s33_predictive_poly.parquet,{output_dir}/phase2_npe_student_cleanv2_s33_predictive_total.parquet", "--output-prefix", "{output_dir}/phase11_npe_student_cleanv2_ensemble"]
+        ]
       }
     },
     {
@@ -91,9 +109,10 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_contam"],
-      "implementation": "scripts/phase2_contaminated.py",
+      "implementation": "legacy/phase2_contaminated.py",
       "commands": {
-        "train": [["{python}", "scripts/phase2_contaminated.py", "--name", "npe_contam"]]
+        "train": [["{python}", "legacy/phase2_contaminated.py", "--name", "npe_contam"]],
+        "all": [["{python}", "legacy/phase2_contaminated.py", "--name", "npe_contam"]]
       }
     },
     {
@@ -105,8 +124,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_skewt"],
-      "implementation": "scripts/phase2_skewt.py",
-      "commands": {"all": [["{python}", "scripts/phase2_skewt.py", "--variant", "plain"]]}
+      "implementation": "legacy/phase2_skewt.py",
+      "commands": {"all": [["{python}", "legacy/phase2_skewt.py", "--variant", "plain"]]}
     },
     {
       "id": "skew_t_contamination",
@@ -117,8 +136,8 @@
       "n_parameters": 16,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_skewt_contam"],
-      "implementation": "scripts/phase2_skewt.py",
-      "commands": {"all": [["{python}", "scripts/phase2_skewt.py", "--variant", "contam"]]}
+      "implementation": "legacy/phase2_skewt.py",
+      "commands": {"all": [["{python}", "legacy/phase2_skewt.py", "--variant", "contam"]]}
     },
     {
       "id": "magnitude_error",
@@ -128,7 +147,9 @@
       "status": "rejected",
       "n_parameters": 14,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_mag"]
+      "artifact_aliases": ["npe_mag"],
+      "implementation": "legacy/phase2_mag.py",
+      "commands": {"all": [["{python}", "legacy/phase2_mag.py", "--name", "npe_mag", "--bank-target", "{budget}"]]}
     },
     {
       "id": "magnitude_interaction",
@@ -138,7 +159,9 @@
       "status": "rejected",
       "n_parameters": 14,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_magx"]
+      "artifact_aliases": ["npe_magx"],
+      "implementation": "legacy/phase2_structural.py",
+      "commands": {"all": [["{python}", "legacy/phase2_structural.py", "--variant", "magx", "--bank-target", "{budget}"]]}
     },
     {
       "id": "pooled_scale",
@@ -148,7 +171,9 @@
       "status": "rejected",
       "n_parameters": 14,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_pool"]
+      "artifact_aliases": ["npe_pool"],
+      "implementation": "legacy/phase2_structural.py",
+      "commands": {"all": [["{python}", "legacy/phase2_structural.py", "--variant", "pool", "--bank-target", "{budget}"]]}
     },
     {
       "id": "multiplicative_reporting",
@@ -158,7 +183,9 @@
       "status": "rejected",
       "n_parameters": 15,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_mrep"]
+      "artifact_aliases": ["npe_mrep"],
+      "implementation": "legacy/phase2_mrep.py",
+      "commands": {"all": [["{python}", "legacy/phase2_mrep.py", "--name", "npe_mrep"]]}
     },
     {
       "id": "robit_npe",
@@ -168,7 +195,9 @@
       "status": "rejected",
       "n_parameters": 14,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_robit"]
+      "artifact_aliases": ["npe_robit"],
+      "implementation": "legacy/phase2_structural.py",
+      "commands": {"all": [["{python}", "legacy/phase2_structural.py", "--variant", "robit", "--bank-target", "{budget}"]]}
     },
     {
       "id": "two_scale_gaussian",
@@ -179,7 +208,8 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_twoscale"],
-      "implementation": "scripts/phase7_twoscale.py"
+      "implementation": "legacy/phase7_twoscale.py",
+      "commands": {"all": [["{python}", "legacy/phase7_twoscale.py", "--variant", "twoscale", "--bank-target", "{budget}", "--seed", "{seed}", "--device", "{sim_device}"]]}
     },
     {
       "id": "two_scale_student_t",
@@ -190,7 +220,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_twoscale_t"],
-      "implementation": "scripts/phase7_twoscale.py",
+      "implementation": "legacy/phase7_twoscale.py",
+      "commands": {"all": [["{python}", "legacy/phase7_twoscale.py", "--variant", "twoscale_t", "--bank-target", "{budget}", "--seed", "{seed}", "--device", "{sim_device}"]]},
       "prediction": {
         "total": "outputs/phase7_npe_twoscale_t_predictive_total.parquet",
         "polygon": "outputs/phase7_npe_twoscale_t_predictive_poly.parquet"
@@ -205,6 +236,8 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_latentpoly"],
+      "implementation": "legacy/phase10_latentpoly.py",
+      "commands": {"all": [["{python}", "legacy/phase10_latentpoly.py", "--variant", "latentpoly", "--bank-target", "{budget}", "--seed", "{seed}", "--device", "{sim_device}"]]},
       "prediction": {
         "total": "outputs/phase10_npe_latentpoly_predictive_total.parquet",
         "polygon": "outputs/phase10_npe_latentpoly_predictive_poly.parquet"
@@ -219,6 +252,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_latentpoly_t"],
+      "implementation": "legacy/phase10_latentpoly.py",
+      "commands": {"all": [["{python}", "legacy/phase10_latentpoly.py", "--variant", "latentpoly_t", "--bank-target", "{budget}", "--seed", "{seed}", "--device", "{sim_device}"]]},
       "prediction": {
         "total": "outputs/phase10_npe_latentpoly_t_predictive_total.parquet",
         "polygon": "outputs/phase10_npe_latentpoly_t_predictive_poly.parquet"
@@ -233,6 +268,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_zerohurdle_t"],
+      "implementation": "legacy/phase11_zerohurdle.py",
+      "commands": {"all": [["{python}", "legacy/phase11_zerohurdle.py", "--name", "npe_zerohurdle_t", "--seed", "{seed}", "--max-sims", "{budget}", "--device", "{sim_device}"]]},
       "prediction": {
         "total": "outputs/phase11_npe_zerohurdle_t_summary_s17_predictive_total.parquet",
         "polygon": "outputs/phase11_npe_zerohurdle_t_summary_s17_predictive_poly.parquet"
@@ -247,7 +284,14 @@
       "status": "rejected",
       "n_parameters": 13,
       "simulation_budget": 61440,
-      "artifact_aliases": ["pnpe", "npe_student_pnpe25"]
+      "artifact_aliases": ["pnpe", "npe_student_pnpe25"],
+      "implementation": "legacy/phase12_pnpe_train.py",
+      "commands": {
+        "prepare": [["{python}", "legacy/phase12_pnpe_rf.py", "--max-sims", "{budget}", "--out-dir", "{output_dir}/pnpe_rf"]],
+        "train": [["{python}", "legacy/phase12_pnpe_train.py", "--name", "npe_student_pnpe25_s{seed}", "--seed", "{seed}", "--artifact", "{output_dir}/pnpe_rf/phase12_pnpe_rf_weights.npz", "--audit", "{output_dir}/pnpe_rf/phase12_pnpe_rf_audit.json", "--device", "{train_device}"]],
+        "evaluate": [["{python}", "legacy/phase12_pnpe_finalize.py", "--name", "npe_student_pnpe25_s{seed}", "--device", "{train_device}"]],
+        "all": [["{python}", "legacy/phase12_pnpe_rf.py", "--max-sims", "{budget}", "--out-dir", "{output_dir}/pnpe_rf"], ["{python}", "legacy/phase12_pnpe_train.py", "--name", "npe_student_pnpe25_s{seed}", "--seed", "{seed}", "--artifact", "{output_dir}/pnpe_rf/phase12_pnpe_rf_weights.npz", "--audit", "{output_dir}/pnpe_rf/phase12_pnpe_rf_audit.json", "--device", "{train_device}"], ["{python}", "legacy/phase12_pnpe_finalize.py", "--name", "npe_student_pnpe25_s{seed}", "--device", "{train_device}"]]
+      }
     },
     {
       "id": "rnpe",
@@ -258,6 +302,12 @@
       "n_parameters": 12,
       "simulation_budget": 61440,
       "artifact_aliases": ["rnpe", "npe_rnpe"],
+      "implementation": "legacy/phase6_rnpe_direct.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase6_rnpe_direct.py", "--max-sims", "{budget}", "--name", "rnpe_direct_v2", "--hmc-device", "{train_device}", "--sim-device", "{sim_device}"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase6_rnpe_direct.py", "--max-sims", "{budget}", "--name", "rnpe_direct_v2", "--hmc-device", "{train_device}", "--sim-device", "{sim_device}"]]
+      },
       "notes": "Retained for audit only; production denoising did not pass convergence gates."
     },
     {
@@ -268,7 +318,13 @@
       "status": "rejected",
       "n_parameters": 12,
       "simulation_budget": 122880,
-      "artifact_aliases": ["npe_gbi"]
+      "artifact_aliases": ["npe_gbi"],
+      "implementation": "legacy/phase2_gbi.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase2_gbi.py", "--variant", "plain", "--loss", "energy"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"], ["{python}", "legacy/phase2_gbi.py", "--variant", "plain", "--loss", "energy"]]
+      }
     },
     {
       "id": "scoring_rule_flow",
@@ -278,7 +334,13 @@
       "status": "rejected",
       "n_parameters": 12,
       "simulation_budget": 122880,
-      "artifact_aliases": ["npe_srflow"]
+      "artifact_aliases": ["npe_srflow"],
+      "implementation": "legacy/phase2_srflow.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase2_srflow.py"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"], ["{python}", "legacy/phase2_srflow.py"]]
+      }
     },
     {
       "id": "mmd_gbi",
@@ -288,7 +350,13 @@
       "status": "rejected",
       "n_parameters": 12,
       "simulation_budget": 122880,
-      "artifact_aliases": ["npe_mmd", "npe_mmdpb"]
+      "artifact_aliases": ["npe_mmd", "npe_mmdpb"],
+      "implementation": "legacy/phase2_gbi.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase2_gbi.py", "--variant", "plain", "--loss", "mmd"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "base", "--target", "61440", "--device", "{sim_device}"], ["{python}", "legacy/phase2_gbi.py", "--variant", "plain", "--loss", "mmd"]]
+      }
     },
     {
       "id": "renyi_npe",
@@ -298,10 +366,17 @@
       "status": "rejected",
       "n_parameters": 13,
       "simulation_budget": 61440,
-      "artifact_aliases": ["npe_renyi", "npe_renyit"]
+      "artifact_aliases": ["npe_renyi", "npe_renyit"],
+      "implementation": "legacy/phase5_renyi.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "t", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase5_renyi.py", "--variant", "t", "--max-sims", "{budget}"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "t", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase5_renyi.py", "--variant", "t", "--max-sims", "{budget}"]]
+      }
     },
     {
       "id": "multivariate_gaussian",
+      "canonical_id": "multivariate_gaussian",
       "label": "Joint-impact Gaussian NPE",
       "scope": "multivariate",
       "family": "joint-impact NPE",
@@ -309,7 +384,7 @@
       "n_parameters": 19,
       "simulation_budget": 61440,
       "artifact_aliases": ["npe_multi"],
-      "implementation": "scripts/phase4_train.py",
+      "implementation": "legacy/phase4_train.py",
       "prediction": {
         "total": "outputs/phase4_npe_multi_predictive_total.parquet",
         "polygon": "outputs/phase4_npe_multi_predictive_poly.parquet",
@@ -317,13 +392,14 @@
       },
       "commands": {
         "bank": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"]],
-        "train": [["{python}", "scripts/phase4_train.py", "--variant", "multi", "--name", "npe_multi"]],
-        "evaluate": [["{python}", "scripts/phase4_eval.py", "--name", "npe_multi"]],
-        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "scripts/phase4_train.py", "--variant", "multi", "--name", "npe_multi"], ["{python}", "scripts/phase4_eval.py", "--name", "npe_multi"]]
+        "train": [["{python}", "legacy/phase4_train.py", "--variant", "multi", "--name", "npe_multi"]],
+        "evaluate": [["{python}", "legacy/phase4_eval.py", "--name", "npe_multi"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase4_train.py", "--variant", "multi", "--name", "npe_multi"], ["{python}", "legacy/phase4_eval.py", "--name", "npe_multi"]]
       }
     },
     {
       "id": "multivariate_gaussian_245k",
+      "canonical_id": "multivariate_gaussian",
       "label": "Joint-impact Gaussian NPE (245k)",
       "scope": "multivariate",
       "family": "joint-impact NPE",
@@ -331,14 +407,22 @@
       "n_parameters": 19,
       "simulation_budget": 245760,
       "artifact_aliases": ["npe_multi_245k"],
+      "implementation": "legacy/phase4_train.py",
       "prediction": {
         "total": "outputs/phase4_npe_multi_245k_predictive_total.parquet",
         "polygon": "outputs/phase4_npe_multi_245k_predictive_poly.parquet",
         "layout": "multivariate"
+      },
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase4_train.py", "--variant", "multi", "--name", "npe_multi_245k"]],
+        "evaluate": [["{python}", "legacy/phase4_eval.py", "--name", "npe_multi_245k"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase4_train.py", "--variant", "multi", "--name", "npe_multi_245k"], ["{python}", "legacy/phase4_eval.py", "--name", "npe_multi_245k"]]
       }
     },
     {
       "id": "multivariate_student_t_245k",
+      "canonical_id": "multivariate_student_t",
       "label": "Joint-impact Student-t NPE (245k)",
       "scope": "multivariate",
       "family": "joint-impact NPE",
@@ -346,10 +430,17 @@
       "n_parameters": 20,
       "simulation_budget": 245760,
       "artifact_aliases": ["npe_multi_t_245k"],
+      "implementation": "legacy/phase4_train.py",
       "prediction": {
         "total": "outputs/phase4_npe_multi_t_245k_predictive_total.parquet",
         "polygon": "outputs/phase4_npe_multi_t_245k_predictive_poly.parquet",
         "layout": "multivariate"
+      },
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "multi_t", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase4_train.py", "--variant", "multi_t", "--name", "npe_multi_t_245k"]],
+        "evaluate": [["{python}", "legacy/phase4_eval.py", "--name", "npe_multi_t_245k"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi_t", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase4_train.py", "--variant", "multi_t", "--name", "npe_multi_t_245k"], ["{python}", "legacy/phase4_eval.py", "--name", "npe_multi_t_245k"]]
       }
     },
     {
@@ -360,7 +451,13 @@
       "status": "invalid",
       "n_parameters": 20,
       "simulation_budget": 61440,
-      "artifact_aliases": ["rnpe_multi", "rnpe_multi_t"]
+      "artifact_aliases": ["rnpe_multi", "rnpe_multi_t"],
+      "implementation": "legacy/phase4_rnpe.py",
+      "commands": {
+        "bank": [["{python}", "scripts/build_bank.py", "--variant", "multi_t", "--target", "{budget}", "--device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase4_rnpe.py", "--name", "rnpe_multi_t", "--bank-dir", "{cache_dir}/simbank_multi_t", "--max-sims", "{budget}"]],
+        "all": [["{python}", "scripts/build_bank.py", "--variant", "multi_t", "--target", "{budget}", "--device", "{sim_device}"], ["{python}", "legacy/phase4_rnpe.py", "--name", "rnpe_multi_t", "--bank-dir", "{cache_dir}/simbank_multi_t", "--max-sims", "{budget}"]]
+      }
     },
     {
       "id": "active_r_threshold",
@@ -370,7 +467,13 @@
       "status": "rejected",
       "n_parameters": 13,
       "simulation_budget": 61440,
-      "artifact_aliases": ["active_r_threshold"]
+      "artifact_aliases": ["active_r_threshold"],
+      "implementation": "legacy/phase22_active_r_threshold.py",
+      "commands": {
+        "bank": [["{python}", "legacy/phase22_active_r_threshold.py", "bank", "--target", "{budget}", "--sim-device", "{sim_device}"]],
+        "train": [["{python}", "legacy/phase22_active_r_threshold.py", "train", "--seed", "{seed}", "--max-sims", "{budget}", "--sim-device", "{sim_device}", "--output-dir", "{output_dir}"]],
+        "all": [["{python}", "legacy/phase22_active_r_threshold.py", "bank", "--target", "{budget}", "--sim-device", "{sim_device}"], ["{python}", "legacy/phase22_active_r_threshold.py", "train", "--seed", "{seed}", "--max-sims", "{budget}", "--sim-device", "{sim_device}", "--output-dir", "{output_dir}"]]
+      }
     },
     {
       "id": "covariate_contamination",
@@ -380,7 +483,9 @@
       "status": "exploratory",
       "n_parameters": 17,
       "simulation_budget": 61440,
-      "artifact_aliases": ["tcontam_covariate", "phase21v3"]
+      "artifact_aliases": ["tcontam_covariate", "phase21v3"],
+      "implementation": "legacy/phase17_contamination.py",
+      "commands": {"all": [["{python}", "legacy/phase17_contamination.py", "--variant", "covariate", "--name", "tcontam_covariate_s{seed}", "--seed", "{seed}", "--max-sims", "{budget}", "--sim-device", "{sim_device}", "--output-dir", "{output_dir}"]]}
     },
     {
       "id": "mortality_nugget",
@@ -391,6 +496,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nugget", "phase30x_nugget"],
+      "implementation": "legacy/phase30_eta_models.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_eta_models.py", "bank", "--variant", "nugget"]], "train": [["{python}", "legacy/phase30_eta_models.py", "train", "--variant", "nugget", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_eta_models.py", "bank", "--variant", "nugget"], ["{python}", "legacy/phase30_eta_models.py", "train", "--variant", "nugget", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -402,6 +509,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_hazardshare", "phase30x_hazardshare"],
+      "implementation": "legacy/phase30_more_mortality.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "hazardshare"]], "train": [["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "hazardshare", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "hazardshare"], ["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "hazardshare", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -413,6 +522,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nonlinear", "phase30x_nonlinear"],
+      "implementation": "legacy/phase30_more_mortality.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "nonlinear"]], "train": [["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "nonlinear", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "nonlinear"], ["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "nonlinear", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -424,6 +535,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_nonstation"],
+      "implementation": "legacy/phase30_eta_models.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_eta_models.py", "bank", "--variant", "nonstation"]], "train": [["{python}", "legacy/phase30_eta_models.py", "train", "--variant", "nonstation", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_eta_models.py", "bank", "--variant", "nonstation"], ["{python}", "legacy/phase30_eta_models.py", "train", "--variant", "nonstation", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -435,6 +548,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_polyreport", "phase30x_polyreport"],
+      "implementation": "legacy/phase30_more_mortality.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "polyreport"]], "train": [["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "polyreport", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "polyreport"], ["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "polyreport", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -446,6 +561,8 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase30_separate_nu", "phase30x_separate_nu"],
+      "implementation": "legacy/phase30_more_mortality.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "separate_nu"]], "train": [["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "separate_nu", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "separate_nu"], ["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "separate_nu", "--seed", "{seed}"]]},
       "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics."
     },
     {
@@ -456,7 +573,9 @@
       "status": "rejected",
       "n_parameters": 14,
       "simulation_budget": 61440,
-      "artifact_aliases": ["phase30_shakemap", "phase25_shakemap"]
+      "artifact_aliases": ["phase30_shakemap", "phase25_shakemap"],
+      "implementation": "legacy/phase30_more_mortality.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "shakemap"]], "train": [["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "shakemap", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_more_mortality.py", "bank", "--variant", "shakemap"], ["{python}", "legacy/phase30_more_mortality.py", "train", "--variant", "shakemap", "--seed", "{seed}"]]}
     },
     {
       "id": "km_exponential",
@@ -467,10 +586,9 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_km_exp"],
-      "implementation": "scripts/phase31_spatial_models.py",
-      "isolated_output": false,
+      "implementation": "legacy/phase31_spatial_models.py",
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_exp_s*_predictive_counts.pt"},
-      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_exp"]]}
+      "commands": {"all": [["bash", "legacy/run_phase31_spatial.sh", "km_exp"]]}
     },
     {
       "id": "km_matern32",
@@ -481,10 +599,9 @@
       "n_parameters": 13,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_km_matern32"],
-      "implementation": "scripts/phase31_spatial_models.py",
-      "isolated_output": false,
+      "implementation": "legacy/phase31_spatial_models.py",
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_matern32_s*_predictive_counts.pt"},
-      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_matern32"]]}
+      "commands": {"all": [["bash", "legacy/run_phase31_spatial.sh", "km_matern32"]]}
     },
     {
       "id": "km_matern32_nugget",
@@ -495,10 +612,9 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_km_matern32_nugget"],
-      "implementation": "scripts/phase31_spatial_models.py",
-      "isolated_output": false,
+      "implementation": "legacy/phase31_spatial_models.py",
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_km_matern32_nugget_s*_predictive_counts.pt"},
-      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "km_matern32_nugget"]]}
+      "commands": {"all": [["bash", "legacy/run_phase31_spatial.sh", "km_matern32_nugget"]]}
     },
     {
       "id": "smooth_mmi",
@@ -509,10 +625,9 @@
       "n_parameters": 14,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_smooth_mmi_v2"],
-      "implementation": "scripts/phase31_spatial_models.py",
-      "isolated_output": false,
+      "implementation": "legacy/phase31_spatial_models.py",
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_smooth_mmi_v2_s*_predictive_counts.pt"},
-      "commands": {"all": [["bash", "scripts/run_phase31_spatial.sh", "smooth_mmi_v2"]]}
+      "commands": {"all": [["bash", "legacy/run_phase31_spatial.sh", "smooth_mmi_v2"]]}
     },
     {
       "id": "separate_impact_correlations",
@@ -523,10 +638,9 @@
       "n_parameters": 21,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_separate_corr"],
-      "implementation": "scripts/phase31_multivariate_candidates.py",
-      "isolated_output": false,
+      "implementation": "legacy/phase31_multivariate_candidates.py",
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_separate_corr_s*_predictive_counts.pt"},
-      "commands": {"all": [["{python}", "scripts/phase31_multivariate_candidates.py", "bank", "--variant", "separate_corr"], ["{python}", "scripts/phase31_multivariate_candidates.py", "train", "--variant", "separate_corr", "--seed", "{seed}"], ["{python}", "scripts/phase31_multivariate_candidates.py", "evaluate", "--variant", "separate_corr", "--seed", "{seed}"]]}
+      "commands": {"bank": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "separate_corr"]], "train": [["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "separate_corr", "--seed", "{seed}"]], "evaluate": [["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "separate_corr", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]], "all": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "separate_corr"], ["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "separate_corr", "--seed", "{seed}"], ["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "separate_corr", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]]}
     },
     {
       "id": "impact_specific_tau",
@@ -537,6 +651,8 @@
       "n_parameters": 22,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_impact_tau"],
+      "implementation": "legacy/phase31_multivariate_candidates.py",
+      "commands": {"bank": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "impact_tau"]], "train": [["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "impact_tau", "--seed", "{seed}"]], "evaluate": [["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "impact_tau", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]], "all": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "impact_tau"], ["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "impact_tau", "--seed", "{seed}"], ["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "impact_tau", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]]},
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_impact_tau_s*_predictive_counts.pt"}
     },
     {
@@ -548,6 +664,8 @@
       "n_parameters": 22,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_vulnerability_scale"],
+      "implementation": "legacy/phase31_multivariate_candidates.py",
+      "commands": {"bank": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "vulnerability_scale"]], "train": [["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "vulnerability_scale", "--seed", "{seed}"]], "evaluate": [["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "vulnerability_scale", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]], "all": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "vulnerability_scale"], ["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "vulnerability_scale", "--seed", "{seed}"], ["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "vulnerability_scale", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]]},
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_vulnerability_scale_s*_predictive_counts.pt"}
     },
     {
@@ -559,6 +677,8 @@
       "n_parameters": 23,
       "simulation_budget": 61440,
       "artifact_aliases": ["phase31_twofactor_lmc"],
+      "implementation": "legacy/phase31_multivariate_candidates.py",
+      "commands": {"bank": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "twofactor_lmc"]], "train": [["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "twofactor_lmc", "--seed", "{seed}"]], "evaluate": [["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "twofactor_lmc", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]], "all": [["{python}", "legacy/phase31_multivariate_candidates.py", "bank", "--variant", "twofactor_lmc"], ["{python}", "legacy/phase31_multivariate_candidates.py", "train", "--variant", "twofactor_lmc", "--seed", "{seed}"], ["{python}", "legacy/phase31_multivariate_candidates.py", "evaluate", "--variant", "twofactor_lmc", "--seed", "{seed}", "--reference-meta", "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"]]},
       "prediction": {"counts_glob": "outputs/phase31_pod_backup/phase31_twofactor_lmc_s*_predictive_counts.pt"}
     },
     {
@@ -569,7 +689,9 @@
       "status": "rejected",
       "n_parameters": 21,
       "simulation_budget": 61440,
-      "artifact_aliases": ["joint_nugget", "phase30_joint_nugget"]
+      "artifact_aliases": ["joint_nugget", "phase30_joint_nugget"],
+      "implementation": "legacy/phase30_joint_models.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_nugget"]], "train": [["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_nugget", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_nugget"], ["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_nugget", "--seed", "{seed}"]]}
     },
     {
       "id": "joint_hazard_sharing",
@@ -579,7 +701,9 @@
       "status": "rejected",
       "n_parameters": 21,
       "simulation_budget": 61440,
-      "artifact_aliases": ["joint_hazardshare", "phase30_joint_hazardshare"]
+      "artifact_aliases": ["joint_hazardshare", "phase30_joint_hazardshare"],
+      "implementation": "legacy/phase30_joint_models.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_hazardshare"]], "train": [["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_hazardshare", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_hazardshare"], ["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_hazardshare", "--seed", "{seed}"]]}
     },
     {
       "id": "joint_range_mixture",
@@ -589,7 +713,9 @@
       "status": "rejected",
       "n_parameters": 21,
       "simulation_budget": 61440,
-      "artifact_aliases": ["joint_range", "phase30_joint_range"]
+      "artifact_aliases": ["joint_range", "phase30_joint_range"],
+      "implementation": "legacy/phase30_joint_models.py",
+      "commands": {"bank": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_range"]], "train": [["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_range", "--seed", "{seed}"]], "all": [["{python}", "legacy/phase30_joint_models.py", "bank", "--variant", "joint_range"], ["{python}", "legacy/phase30_joint_models.py", "train", "--variant", "joint_range", "--seed", "{seed}"]]}
     }
   ]
 }

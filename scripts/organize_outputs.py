@@ -17,8 +17,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from shared.config import ARTIFACT_DIR, CACHE_DIR, MODEL_OUTPUT_DIR, OUTPUT_DIR  # noqa: E402
-from shared.model_registry import load_registry, model_output_dir  # noqa: E402
+from oddrin_npe.core.config import (  # noqa: E402
+    ARTIFACT_DIR,
+    CACHE_DIR,
+    MODEL_OUTPUT_DIR,
+    OUTPUT_DIR,
+)
+from oddrin_npe.core.model_registry import load_registry, model_output_dir  # noqa: E402
 
 
 CATEGORIES = (
@@ -70,6 +75,8 @@ def source_files() -> list[Path]:
             files.extend(path for path in cache.rglob("*") if path.is_file())
     for raw in MODEL_OUTPUT_DIR.glob("*/raw"):
         files.extend(path for path in raw.rglob("*") if path.is_file())
+    for run_artifacts in MODEL_OUTPUT_DIR.glob("*/runs/*/artifacts"):
+        files.extend(path for path in run_artifacts.rglob("*") if path.is_file())
     return sorted(set(files))
 
 
@@ -125,7 +132,8 @@ def _write_model_readme(model: dict, counts: dict[str, int]) -> None:
         "",
         "This directory is a categorized view over preserved artifacts. Files in",
         "the category folders are relative symlinks; original files are not copied",
-        "or removed. New runs write to `raw/` and are catalogued here afterwards.",
+        "or removed. New runs write to `runs/<run-id>/artifacts/` and are",
+        "catalogued here afterwards with a sibling `run.json` manifest.",
         "",
         "## Standardized results", "",
         "- `metrics/standardized_metrics.csv`: common comparison row.",

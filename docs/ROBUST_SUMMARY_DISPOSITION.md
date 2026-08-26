@@ -8,7 +8,7 @@ unreported failed training job.
 
 ## Why the existing runner is not valid evidence
 
-`scripts/phase6_robstat.py` adapts Huang et al.'s robust-statistics method by
+`legacy/phase6_robstat.py` adapts Huang et al.'s robust-statistics method by
 treating the 113 event tokens from one heterogeneous observation as the real
 sample for an MMD penalty.  This is not the independent-real-dataset setting
 used to motivate the method.  Event tokens differ systematically in exposure,

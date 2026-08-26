@@ -3,8 +3,8 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "npe-oddrin"
-version = "0.1.0"
+name = "oddrin-npe"
+version = "0.2.0"
 description = "Robust neural posterior estimation for ODDRIN earthquake mortality"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,14 +20,18 @@ dependencies = [
   "sbi",
 ]
 
-[tool.setuptools]
-packages = ["npe_oddrin"]
-package-dir = {npe_oddrin = "shared"}
+[project.scripts]
+oddrin-npe = "oddrin_npe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["oddrin_npe*", "npe_oddrin*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 
 [tool.ruff]
 line-length = 100
 target-version = "py310"
-exclude = ["artifacts", "outputs", ".venv"]
+exclude = ["artifacts", "outputs", "legacy", ".venv"]

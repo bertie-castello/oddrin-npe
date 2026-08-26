@@ -16,16 +16,17 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from shared.config import COMPARISON_DIR  # noqa: E402
-from shared.model_registry import load_registry  # noqa: E402
+from oddrin_npe.core.config import COMPARISON_DIR  # noqa: E402
+from oddrin_npe.core.model_registry import load_registry  # noqa: E402
 
 
 PUBLIC_ENTRY_POINTS = {
-    "run_model.py", "evaluate_models.py", "plot_models.py",
-    "organize_outputs.py", "audit_registry.py", "audit_scripts.py",
-    "check_project.py", "inventory_artifacts.py", "device_check.py",
-    "build_bank.py", "upload_pod.sh", "download_pod.sh",
+    "scripts/run_model.py", "scripts/evaluate_models.py", "scripts/plot_models.py",
+    "scripts/organize_outputs.py", "scripts/audit_registry.py", "scripts/audit_scripts.py",
+    "scripts/check_project.py", "scripts/inventory_artifacts.py", "scripts/device_check.py",
+    "scripts/build_bank.py", "scripts/upload_pod.sh", "scripts/download_pod.sh",
 }
+SCRIPT_SUFFIXES = {".py", ".sh", ".r"}
 
 
 def _sha256(path: Path) -> str:
@@ -38,34 +39,52 @@ def audit() -> tuple[pd.DataFrame, dict]:
     command_models: dict[str, list[str]] = defaultdict(list)
     for model in registry["models"]:
         if model.get("implementation"):
-            implementation_models[Path(model["implementation"]).name].append(model["id"])
+            implementation_models[Path(model["implementation"]).as_posix()].append(model["id"])
         for commands in model.get("commands", {}).values():
             for command in commands:
                 for token in command[1:]:
                     if str(token).endswith((".py", ".sh", ".R")):
-                        command_models[Path(str(token)).name].append(model["id"])
+                        command_models[Path(str(token)).as_posix()].append(model["id"])
 
     records = []
     hashes: dict[str, list[str]] = defaultdict(list)
-    for path in sorted((ROOT / "scripts").iterdir()):
-        if not path.is_file() or path.name.startswith(".DS_Store"):
+    paths = list((ROOT / "scripts").rglob("*")) + list((ROOT / "legacy").rglob("*"))
+    for path in sorted(paths):
+        if (
+            not path.is_file()
+            or path.name.startswith((".DS_Store", "."))
+            or path.suffix.lower() not in SCRIPT_SUFFIXES
+        ):
             continue
+        relative = path.relative_to(ROOT).as_posix()
         digest = _sha256(path)
-        hashes[digest].append(path.name)
+        hashes[digest].append(relative)
         model_ids = sorted(set(
-            implementation_models.get(path.name, []) + command_models.get(path.name, [])))
-        if path.name in PUBLIC_ENTRY_POINTS:
+            implementation_models.get(relative, []) + command_models.get(relative, [])))
+        if relative.startswith("legacy/") and model_ids:
+            role = "frozen-registered-model-implementation"
+        elif relative.startswith("legacy/"):
+            role = "frozen-experiment"
+        elif relative in PUBLIC_ENTRY_POINTS or any(
+            relative.startswith(prefix)
+            for prefix in (
+                "scripts/core_models/",
+                "scripts/modifications/",
+                "scripts/alternative_strategies/",
+                "scripts/diagnostics/",
+            )
+        ):
             role = "public-entry-point"
         elif model_ids:
             role = "registered-model-implementation"
         elif path.name.startswith("phase") or path.name.startswith("run_phase"):
             role = "frozen-experiment"
-        elif path.name.startswith("_"):
+        elif path.name.startswith("_") or relative.startswith("scripts/releases/"):
             role = "shared-script-support"
         else:
             role = "specialized-utility"
         records.append({
-            "script": f"scripts/{path.name}",
+            "script": relative,
             "role": role,
             "registry_models": ",".join(model_ids),
             "bytes": path.stat().st_size,
@@ -77,7 +96,8 @@ def audit() -> tuple[pd.DataFrame, dict]:
     for record in records:
         siblings = sorted(
             name for name in hashes[record["sha256"]]
-            if name != Path(record["script"]).name)
+            if name != record["script"]
+        )
         record["exact_duplicate_count"] = len(siblings)
         record["exact_duplicates"] = ",".join(siblings)
 
@@ -93,7 +113,12 @@ def audit() -> tuple[pd.DataFrame, dict]:
         "public_entry_points": int(frame["role"].eq("public-entry-point").sum()),
         "registered_model_implementations": int(
             frame["role"].eq("registered-model-implementation").sum()),
-        "frozen_experiments": int(frame["role"].eq("frozen-experiment").sum()),
+        "frozen_registered_model_implementations": int(
+            frame["role"].eq("frozen-registered-model-implementation").sum()),
+        "frozen_experiments": int(
+            frame["role"].isin({
+                "frozen-experiment", "frozen-registered-model-implementation",
+            }).sum()),
         "active_exact_duplicate_rows": active_duplicates,
     }
     return frame, summary

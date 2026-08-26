@@ -14,7 +14,7 @@ from npe_oddrin.jointrange28 import (
 from npe_oddrin.multisim import MultiStudentTSimulator
 
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts/phase28_joint_range_screen.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "legacy/phase28_joint_range_screen.py"
 SPEC = importlib.util.spec_from_file_location("phase28_joint_range_screen", SCRIPT)
 SCREEN = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None

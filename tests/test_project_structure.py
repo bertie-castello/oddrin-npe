@@ -9,9 +9,9 @@ import numpy as np
 
 from scripts.audit_registry import audit as audit_registry
 from scripts.audit_scripts import audit as audit_scripts
-from shared.config import DATA_DIR, PROJECT_ROOT
-from shared.evaluation import METRIC_DEFINITIONS, crps_ensemble
-from shared.model_registry import load_registry, model_output_dir
+from oddrin_npe.core.config import DATA_DIR, PROJECT_ROOT
+from oddrin_npe.core.evaluation import METRIC_DEFINITIONS, crps_ensemble
+from oddrin_npe.core.model_registry import load_registry, model_output_dir
 
 
 class ProjectStructureTests(unittest.TestCase):
@@ -23,7 +23,7 @@ class ProjectStructureTests(unittest.TestCase):
 
     def test_compatibility_import_and_new_paths_resolve_together(self):
         import npe_oddrin.config as legacy
-        import shared.config as current
+        import oddrin_npe.core.config as current
 
         self.assertEqual(legacy.DATA_DIR, current.DATA_DIR)
         self.assertEqual(DATA_DIR, PROJECT_ROOT / "data" / "processed" / "oddrin")

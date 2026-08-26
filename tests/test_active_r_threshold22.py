@@ -15,7 +15,7 @@ from npe_oddrin.active_r_threshold22 import (
 from npe_oddrin.config import MMI_THRESHOLD
 from npe_oddrin.data import Event
 from npe_oddrin.robust_sim import StudentTSimulator
-from scripts.phase22_active_r_threshold import (
+from legacy.phase22_active_r_threshold import (
     BANK_BATCH, BANK_SEED0, _finish_interrupted_bank_pair,
     _validation_indices,
 )

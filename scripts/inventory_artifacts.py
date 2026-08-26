@@ -45,7 +45,14 @@ def main() -> None:
                 continue
             relative = path.relative_to(ROOT)
             in_model_view = relative.parts[:2] == ("outputs", "models")
-            if in_model_view and "raw" not in relative.parts:
+            # Generated scorecards/links under ``models`` are views of the
+            # canonical artifacts and must not be counted twice.  Run
+            # artifacts, however, are canonical and belong in the manifest.
+            if (
+                in_model_view
+                and "raw" not in relative.parts
+                and "runs" not in relative.parts
+            ):
                 continue
             files.append(path)
     files = sorted(set(files))

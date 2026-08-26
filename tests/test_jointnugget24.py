@@ -16,7 +16,7 @@ from npe_oddrin.jointnugget24 import (
 from npe_oddrin.multisim import MultiStudentTSimulator
 
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts/phase24_joint_nugget_screen.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "legacy/phase24_joint_nugget_screen.py"
 SPEC = importlib.util.spec_from_file_location("phase24_joint_nugget_screen", SCRIPT)
 SCREEN = importlib.util.module_from_spec(SPEC)
 assert SPEC.loader is not None

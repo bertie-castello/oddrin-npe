@@ -17,16 +17,24 @@ import torch
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from shared.config import (  # noqa: E402
-    ARTIFACT_DIR, COMPARISON_DIR, DATA_DIR, LOG_OFFSET, OUTPUT_DIR,
+from oddrin_npe.core.config import (  # noqa: E402
+    ARTIFACT_DIR,
+    COMPARISON_DIR,
+    DATA_DIR,
+    LEGACY_OUTPUT_DIR,
+    LOG_OFFSET,
+    OUTPUT_DIR,
 )
-from shared.data import (  # noqa: E402
+from oddrin_npe.core.data import (  # noqa: E402
     load_events_cached,
     load_multi_impacts_cached,
     multi_observed_vectors,
 )
-from shared.evaluation import METRIC_DEFINITIONS, score_mortality_predictions  # noqa: E402
-from shared.model_registry import load_registry, model_output_dir  # noqa: E402
+from oddrin_npe.core.evaluation import (  # noqa: E402
+    METRIC_DEFINITIONS,
+    score_mortality_predictions,
+)
+from oddrin_npe.core.model_registry import load_registry, model_output_dir  # noqa: E402
 
 
 def _read_tensor_parquet(path: Path) -> np.ndarray:
@@ -57,9 +65,16 @@ def _prediction_candidates(model: dict, specification: str) -> list[Path]:
     candidates = [
         ROOT / specified,
         OUTPUT_DIR.joinpath(*parts),
+        LEGACY_OUTPUT_DIR.joinpath(*parts),
         model_output_dir(model["id"]) / "raw" / specified.name,
         OUTPUT_DIR / specified.name,
+        LEGACY_OUTPUT_DIR / specified.name,
     ]
+    run_candidates = sorted(
+        model_output_dir(model["id"]).glob(f"runs/*/artifacts/{specified.name}"),
+        reverse=True,
+    )
+    candidates = run_candidates + candidates
     unique = []
     for candidate in candidates:
         if candidate not in unique:
@@ -150,7 +165,7 @@ def _flatten_score(score: dict) -> dict:
 
 
 def _legacy_metrics() -> dict[str, dict]:
-    path = OUTPUT_DIR / "phase5_comparison.csv"
+    path = LEGACY_OUTPUT_DIR / "phase5_comparison.csv"
     if not path.is_file():
         return {}
     frame = pd.read_csv(path)
@@ -158,7 +173,7 @@ def _legacy_metrics() -> dict[str, dict]:
 
 
 def _phase3_tail_metrics() -> dict[str, dict]:
-    path = OUTPUT_DIR / "phase3_metrics.csv"
+    path = LEGACY_OUTPUT_DIR / "phase3_metrics.csv"
     if not path.is_file():
         return {}
     frame = pd.read_csv(path)
@@ -181,8 +196,10 @@ def _gate_reports(model: dict) -> list[tuple[Path, dict]]:
         for alias in candidate.get("artifact_aliases", [])
     ]
     reports = []
-    paths = list(OUTPUT_DIR.glob("*_current_split_gate.json"))
-    paths.extend(OUTPUT_DIR.glob("*_gate"))
+    paths = []
+    for directory in (LEGACY_OUTPUT_DIR, OUTPUT_DIR):
+        paths.extend(directory.glob("*_current_split_gate.json"))
+        paths.extend(directory.glob("*_gate"))
     for path in sorted(set(paths)):
         if not path.is_file() or "pre_real" in path.name or "pre_outcome" in path.name:
             continue
@@ -247,7 +264,11 @@ def _add_legacy_values(row: dict, values: dict, tail: dict | None) -> None:
 
 
 def _multivariate_by_impact() -> pd.DataFrame:
-    paths = sorted(OUTPUT_DIR.glob("phase4_*_metrics_byimpact.csv"))
+    paths = sorted({
+        path
+        for directory in (LEGACY_OUTPUT_DIR, OUTPUT_DIR)
+        for path in directory.glob("phase4_*_metrics_byimpact.csv")
+    })
     frames = []
     for path in paths:
         frame = pd.read_csv(path)
@@ -263,8 +284,12 @@ def _multivariate_by_impact() -> pd.DataFrame:
 
 
 def _crosssplit_aggregates() -> pd.DataFrame:
-    paths = [OUTPUT_DIR / "phase21_crosssplit_aggregate_v3.json"]
-    paths.extend(sorted(OUTPUT_DIR.glob("phase30x_*_aggregate.json")))
+    paths = [LEGACY_OUTPUT_DIR / "phase21_crosssplit_aggregate_v3.json"]
+    paths.extend(sorted({
+        path
+        for directory in (LEGACY_OUTPUT_DIR, OUTPUT_DIR)
+        for path in directory.glob("phase30x_*_aggregate.json")
+    }))
     rows = []
     for path in paths:
         if not path.is_file():
@@ -301,8 +326,12 @@ def _renyi_sweep() -> pd.DataFrame:
         ("Gaussian simulator", "phase5_renyi_sweep_base.csv"),
         ("Student-t simulator", "phase5_renyi_sweep_t.csv"),
     ):
-        path = OUTPUT_DIR / filename
-        if not path.is_file():
+        path = next(
+            (directory / filename for directory in (LEGACY_OUTPUT_DIR, OUTPUT_DIR)
+             if (directory / filename).is_file()),
+            None,
+        )
+        if path is None:
             continue
         frame = pd.read_csv(path)
         frame.insert(0, "variant", variant)
@@ -313,8 +342,12 @@ def _renyi_sweep() -> pd.DataFrame:
 
 def _method_sweeps() -> pd.DataFrame:
     """Collect scored generalised-Bayes hyperparameter sweeps in long form."""
-    paths = sorted(OUTPUT_DIR.glob("phase5_ace_*_betasweep.csv"))
-    paths.extend(sorted(OUTPUT_DIR.glob("phase5_npe_mmdpb*_summary.csv")))
+    paths = sorted({
+        path
+        for directory in (LEGACY_OUTPUT_DIR, OUTPUT_DIR)
+        for pattern in ("phase5_ace_*_betasweep.csv", "phase5_npe_mmdpb*_summary.csv")
+        for path in directory.glob(pattern)
+    })
     frames = []
     for path in paths:
         frame = pd.read_csv(path)
@@ -328,7 +361,7 @@ def _method_sweeps() -> pd.DataFrame:
 
 def _legacy_run_table() -> pd.DataFrame:
     """Preserve every row of the prior common comparison with provenance."""
-    path = OUTPUT_DIR / "phase5_comparison.csv"
+    path = LEGACY_OUTPUT_DIR / "phase5_comparison.csv"
     if not path.is_file():
         return pd.DataFrame()
     frame = pd.read_csv(path)
@@ -386,7 +419,7 @@ def main() -> None:
                 legacy_name, values = match
                 _add_legacy_values(row, values, phase3.get(legacy_name))
                 row["metric_source"] = "legacy common comparison"
-                row["source_artifacts"] = "outputs/phase5_comparison.csv"
+                row["source_artifacts"] = "outputs/legacy/phase5_comparison.csv"
             elif model["id"] == "renyi_npe" and not renyi.empty:
                 # The registry row represents a family. Use its best held-out
                 # event CRPS only as a headline, while retaining every alpha in
@@ -427,7 +460,7 @@ def main() -> None:
 
     multi = _multivariate_by_impact()
     multi.to_csv(COMPARISON_DIR / "multivariate_by_impact.csv", index=False)
-    phase31 = OUTPUT_DIR / "phase31_results_audit.csv"
+    phase31 = LEGACY_OUTPUT_DIR / "phase31_results_audit.csv"
     if phase31.is_file():
         pd.read_csv(phase31).to_csv(
             COMPARISON_DIR / "phase31_seed_audit.csv", index=False)
@@ -444,7 +477,7 @@ def main() -> None:
         "model_registry": _display_path(Path(registry["path"])),
         "rows": len(rows),
         "standardized_models": sorted(raw_scores),
-        "legacy_source": "outputs/phase5_comparison.csv",
+        "legacy_source": "outputs/legacy/phase5_comparison.csv",
         "metric_definitions": "outputs/comparison/metric_definitions.csv",
         "per_model_metrics": "outputs/models/<model_id>/metrics/standardized_metrics.csv",
         "detailed_tables": [

@@ -1,5 +1,6 @@
 # Documentation index
 
+- `ARCHITECTURE.md`: public package boundaries and extension rules.
 - `MODEL_SELECTION_FINAL.md`: final model-selection decision and evidence map.
 - `MIGRATION_AUDIT.md`: file-preservation and layout migration evidence.
 - `SCRIPT_REPLICATION_AUDIT.md`: canonical runners, frozen scripts, and

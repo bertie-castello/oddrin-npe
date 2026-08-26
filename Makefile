@@ -1,6 +1,6 @@
 PYTHON ?= .venv/bin/python
 
-.PHONY: setup test list catalog evaluate plots audit verify verify-portable
+.PHONY: setup test list list-core source-check release-plan catalog evaluate plots audit verify verify-portable
 
 setup:
 	$(PYTHON) -m pip install -e .
@@ -10,6 +10,15 @@ test:
 
 list:
 	$(PYTHON) scripts/run_model.py --list
+
+list-core:
+	$(PYTHON) -m oddrin_npe.cli list models
+
+source-check:
+	$(PYTHON) scripts/check_project.py --source-only
+
+release-plan:
+	$(PYTHON) scripts/releases/build_assets.py --dry-run
 
 catalog:
 	$(PYTHON) scripts/organize_outputs.py

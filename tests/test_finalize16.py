@@ -20,7 +20,7 @@ from npe_oddrin.finalize16 import (
     weighted_quantile,
     weighted_randomized_pit,
 )
-from scripts.phase16_finalize import _reference_marginal_score
+from legacy.phase16_finalize import _reference_marginal_score
 
 
 def test_identity_rank_remap_is_bit_exact_with_discrete_ties():

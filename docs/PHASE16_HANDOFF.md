@@ -13,7 +13,7 @@ Run from `NPE/` on the CUDA pod:
 
 ```bash
 ODDRIN_TRAIN_DEVICE=cuda ODDRIN_SIM_DEVICE=cuda .venv/bin/python \
-  scripts/phase16_eventmask_train.py \
+  legacy/phase16_eventmask_train.py \
   --name phase16_eventmask_student_s0 --seed 0
 ```
 
@@ -21,14 +21,14 @@ This opens the existing 61,440-row `simbank_t` read-only, uses the frozen
 49,152/12,288 split, trains with an exact 50% full / 50% one-event-masked
 schedule, and gates separate full-context and masked-context simulation SBC.
 It writes `cache/phase16_eventmask_student_s0.pt`,
-`outputs/phase16_eventmask_student_s0_stage1.json`, and the frozen event folds.
+`outputs/legacy/phase16_eventmask_student_s0_stage1.json`, and the frozen event folds.
 Downstream is blocked unless both SBC regimes pass.
 
 Then generate the 113 LOO forecasts:
 
 ```bash
 ODDRIN_TRAIN_DEVICE=cuda ODDRIN_SIM_DEVICE=cuda .venv/bin/python \
-  scripts/phase16_loo_forecast.py \
+  legacy/phase16_loo_forecast.py \
   --name phase16_eventmask_student_s0 --seed 16160 --draws 2000
 ```
 
@@ -45,7 +45,7 @@ the bytes from process memory. Test numeric fields are never referenced.
 Finally run the train-only gate (GPU is not needed):
 
 ```bash
-.venv/bin/python scripts/phase16_calpit_gate.py \
+.venv/bin/python legacy/phase16_calpit_gate.py \
   --name phase16_eventmask_student_s0 \
   --forecast-seed 16160 --draws 2000 \
   --bootstrap-seed 260815 --bootstrap-replicates 10000
@@ -68,7 +68,7 @@ blocks, total and event-equal polygon CRPS are pointwise non-worse, polygon
 zero-Brier is strictly lower, and the mean total/polygon twCRPS is strictly
 lower. Otherwise identity is frozen. The gate report records the selected
 full-train maps and authorizes exactly one final test evaluation with no
-retuning. The reviewed evaluator is `scripts/phase16_finalize.py`; it validates
+retuning. The reviewed evaluator is `legacy/phase16_finalize.py`; it validates
 all upstream/source/reference hashes, writes the full physical joint forecast,
 then creates an exclusive unlock before deserializing any test numeric outcome.
 
@@ -77,8 +77,8 @@ then creates an exclusive unlock before deserializing any test numeric outcome.
 ```bash
 .venv/bin/python tests/test_eventmask.py
 .venv/bin/python tests/test_calpit.py
-.venv/bin/python scripts/phase16_eventmask_train.py --cpu-smoke
-.venv/bin/python scripts/phase16_loo_forecast.py --cpu-smoke
+.venv/bin/python legacy/phase16_eventmask_train.py --cpu-smoke
+.venv/bin/python legacy/phase16_loo_forecast.py --cpu-smoke
 ```
 
 The final reviewed suites execute 9 mask/model assertions, 12

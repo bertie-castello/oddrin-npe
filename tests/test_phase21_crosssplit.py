@@ -18,7 +18,7 @@ from npe_oddrin.phase21_crosssplit import (
     design_records, ensemble_crps, extract_fit_logs, fold_assignment,
     fold_indices, json_sha256, make_plan, plan_assignment, score_forecast,
     sbc_diagnostics, validate_plan)
-from scripts.phase21_crosssplit import _fresh_recovery
+from legacy.phase21_crosssplit import _fresh_recovery
 
 
 class DesignOnlyEvent:

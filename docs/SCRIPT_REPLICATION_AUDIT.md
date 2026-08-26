@@ -1,4 +1,8 @@
-# Script and replication audit
+# Historical script and replication audit
+
+> Superseded by the 2026-08-26 move of phase-era scripts into `legacy/` and the
+> semantic public runners under `scripts/`. The historical counts below are
+> retained as migration evidence.
 
 The public execution surface is intentionally small: model selection and
 staging go through `scripts/run_model.py` and `configs/models.json`; common

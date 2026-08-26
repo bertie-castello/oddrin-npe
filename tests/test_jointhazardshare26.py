@@ -20,7 +20,7 @@ from npe_oddrin.multisim import MultiStudentTSimulator
 
 
 SCRIPT = (Path(__file__).resolve().parents[1]
-          / "scripts/phase26_joint_hazardshare_screen.py")
+          / "legacy/phase26_joint_hazardshare_screen.py")
 SPEC = importlib.util.spec_from_file_location(
     "phase26_joint_hazardshare_screen", SCRIPT)
 SCREEN = importlib.util.module_from_spec(SPEC)

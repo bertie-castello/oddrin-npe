@@ -24,7 +24,7 @@ Supporting tables:
 - `crosssplit_aggregates.csv`: multi-split compound score comparisons.
 - `plots/`: common CRPS, coverage, and budget figures.
 
-Definitions are in `shared/evaluation.py`; regenerate everything with
+Definitions are in `src/oddrin_npe/core/evaluation.py`; regenerate everything with
 `make evaluate && make plots`.
 
 The same headline row and a consistently formatted scorecard are also written

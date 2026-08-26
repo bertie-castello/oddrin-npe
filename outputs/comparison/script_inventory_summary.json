@@ -1,8 +1,9 @@
 {
   "active_exact_duplicate_rows": 0,
-  "frozen_experiments": 120,
-  "public_entry_points": 12,
-  "registered_model_implementations": 10,
+  "frozen_experiments": 139,
+  "frozen_registered_model_implementations": 29,
+  "public_entry_points": 56,
+  "registered_model_implementations": 0,
   "schema_version": 1,
-  "scripts": 155
+  "scripts": 203
 }

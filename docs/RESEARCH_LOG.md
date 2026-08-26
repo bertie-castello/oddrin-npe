@@ -77,7 +77,7 @@ Sweep a small `lambda` grid, select using held-out whole-event-block ordinary
 CRPS plus `twCRPS`, and reject settings that materially degrade ordinary CRPS.
 Do not select on observed extreme cases.
 
-Status: implemented in `npe_oddrin/ace.py` / `scripts/phase5_ace.py`.  The run
+Status: implemented in `npe_oddrin/ace.py` / `legacy/phase5_ace.py`.  The run
 uses theta- and
 simulator-source/config-fingerprinted repeated-draw caches, train-only
 normalisation, separate RNG streams, slope/intercept/NRMSE plus low-cost
@@ -251,7 +251,7 @@ predictive model.
 
 ### Proper tail audit of the existing fixed-range candidate
 
-`scripts/phase11_metric_audit.py` re-evaluated the saved fixed `rho=0.05`
+`legacy/phase11_metric_audit.py` re-evaluated the saved fixed `rho=0.05`
 Student-t candidate against the canonical Student-t NPE with 10,000 paired
 event-cluster bootstrap replicates.  Overall polygon CRPS difference was
 +0.00003 [-0.00616, 0.00300], equal-event CRPS difference -0.01488
@@ -415,10 +415,10 @@ twCRPS -0.00052 [-0.00224,+0.00008].  Against the lucky Renyi member itself,
 the mixture does not improve.  This is only motivation for a clean, seeded
 deep-ensemble experiment; the pilot is not a candidate result.
 
-`scripts/phase2_student.py` now seeds weight initialization before model
+`legacy/phase2_student.py` now seeds weight initialization before model
 construction, passes the same seed to the split/minibatch trainer, fixes all
 posterior/predictive RNG streams, saves total forecasts, and records training
-provenance.  `scripts/phase11_forecast_ensemble.py` builds only equal-weight,
+provenance.  `legacy/phase11_forecast_ensemble.py` builds only equal-weight,
 outcome-blind forecast mixtures and hashes every member.  No test score is
 used to select its weights.
 
@@ -497,7 +497,7 @@ maximum weight=0.00133, weighted distance median=0.462, and the largest prior-
 scale theta-mean shift is only 0.229 SD (`mu`).  The 12.5% setting falls below
 the preregistered roughly 7,500-pair floor and is not the first training run.
 
-Artifacts: `outputs/pnpe_rf/phase12_pnpe_rf_audit.json` and
+Artifacts: `outputs/legacy/pnpe_rf/phase12_pnpe_rf_audit.json` and
 `phase12_pnpe_rf_weights.npz`, including split/bank/source hashes.  This is
 evidence that the existing bank contains local support near the observation,
 so one ESS-25% weighted Student-t NPE is justified.  It remains
@@ -529,8 +529,8 @@ twCRPS +0.00899 [-0.00649,+0.02333].  Thus ensembling reduces expected
 seed risk but is not the requested predictive improvement.  It is retained as
 a reproducibility/control result, not selected as a champion.
 
-Artifacts: `outputs/phase11_npe_student_cleanv2_ensemble_*` and
-`outputs/phase11_npe_student_cleanv2_ensemble_audit.{csv,md,json}`.  All
+Artifacts: `outputs/legacy/phase11_npe_student_cleanv2_ensemble_*` and
+`outputs/legacy/phase11_npe_student_cleanv2_ensemble_audit.{csv,md,json}`.  All
 reported intervals resample events, and the historical observed-`y>100`
 residual remains descriptive only.
 
@@ -542,7 +542,7 @@ chi-square/Cramer--von Mises p-values are 0.183/0.651.  This supports a mildly
 conservative but calibrated synthetic posterior and reinforces that the
 remaining real-data failures are simulator misspecification/model-selection
 issues, not a grossly broken conditional density estimator.  Artifact:
-`outputs/phase11_npe_student_cleanv2_ensemble_sbc_cuda.json`.
+`outputs/legacy/phase11_npe_student_cleanv2_ensemble_sbc_cuda.json`.
 
 ### Rejected polygon zero-inflation experiment
 
@@ -576,7 +576,7 @@ changes negligibly.  Raw fit ESS is 2,643.5 versus 2,572.8.  This rules out the
 128-tree proximity as a materially unstable forest realization and supports
 the already reviewed, hash-locked 128-tree artifact for the preregistered
 weighted-NPE run.  Confirmation artifacts are
-`outputs/pnpe_rf/phase12_pnpe_rf400_{audit.json,weights.npz}`.
+`outputs/legacy/pnpe_rf/phase12_pnpe_rf400_{audit.json,weights.npz}`.
 
 ### ESS-25% RF-preconditioned Student-t NPE
 
@@ -607,7 +607,7 @@ concentrate amortisation without changing the exact conditional posterior,
 and it passes local synthetic calibration, yet it cannot repair the real
 simulator misspecification.  Artifacts:
 `outputs_cuda/phase12_npe_student_pnpe25_s0_{gate,final}.json`, the final NPZ,
-and `outputs/phase12_npe_student_pnpe25_s0_audit.{csv,md,json}`.
+and `outputs/legacy/phase12_npe_student_pnpe25_s0_audit.{csv,md,json}`.
 
 ### Active local ACE refinement: rejected
 
@@ -700,7 +700,7 @@ not posterior validation, but failure is sufficient for the preregistered
 no-go.  No real train or test outcomes were accessed, no production GPU NPE was
 launched, and no test score was computed.  Do not train or evaluate Phase 14b
 without a materially different identifiable observation channel.  Artifact:
-`outputs/phase14b_cellreport_identifiability_pilot.json`.
+`outputs/legacy/phase14b_cellreport_identifiability_pilot.json`.
 
 ### Phase 15 equal-family Student-t/rho=0.05 forecast: exploratory tie
 
@@ -742,8 +742,8 @@ the ensemble, and the candidate contains the reference itself at 50% weight.
 Thus Phase 15 is a valid fixed-forecast paired comparison but remains
 exploratory, not independent confirmation and not evidence of a CRPS fix.
 Artifacts: `outputs_cuda/phase11_npe_student_remote_paired_meta.json` and
-`outputs/phase15_student_rho0050_equal_family_paired_meta.json` plus
-`outputs/phase15_student_rho0050_equal_family_paired_audit.{json,csv,md}`
+`outputs/legacy/phase15_student_rho0050_equal_family_paired_meta.json` plus
+`outputs/legacy/phase15_student_rho0050_equal_family_paired_audit.{json,csv,md}`
 (with the predictive Parquets under the Phase 15 prefix).
 
 ### Phase 16 mask-aware, event-cross-fitted Cal-PIT: identity selected; no final gain
@@ -838,7 +838,7 @@ failed the preregistered reporting-zero conjunction: zero Brier worsened by
 slightly above its deliberately stringent precision limit.  It is retained as
 an exploratory performance near-candidate, not as a demonstrated zero-process
 repair or a confirmed champion.  Test-split reuse also precludes confirmatory
-language.  Artifacts are the `outputs/phase17_tcontam_*_meta.json` files and
+language.  Artifacts are the `outputs/legacy/phase17_tcontam_*_meta.json` files and
 their corresponding `_gate` JSON reports on the GPU pod.
 
 Two additional matched model/reference seeds qualify the performance signal
@@ -862,7 +862,7 @@ zero-discordance and covariance summaries rejected the parameter before a
 full bank: eta recovery correlation 0.213, slope 0.0345, null prediction 0.483
 and eta=.5-minus-null separation 0.0181.  Sigma remained partly recoverable,
 showing the screen was not globally uninformative.  Artifact:
-`outputs/phase17_nugget_identifiability.json` on the pod.
+`outputs/legacy/phase17_nugget_identifiability.json` on the pod.
 
 Partial hazard sharing used
 `Z_h=sqrt(phi)Z_shared+sqrt(1-phi)Z_ind,h`, with phi=1 and all single-hazard
@@ -871,7 +871,7 @@ multiple hazards.  Its CUDA screen was flatter still: delta=1-phi recovery
 correlation 0.0598, slope 0.00694, while the fixed ladder prediction moved
 only 0.4998 to 0.5062 from fully shared to fully independent.  It was rejected
 without a bank or real-outcome fit.  Artifact:
-`outputs/phase17_hazardshare_identifiability.json` on the pod.  Together these
+`outputs/legacy/phase17_hazardshare_identifiability.json` on the pod.  Together these
 screens show that aggregated mortality counts contain too little covariance
 information to infer either cell-scale nugget mixing or hazard-specific field
 sharing; these parameters need a richer impact channel or external physics.
@@ -898,7 +898,7 @@ and is essentially the proposed `Beta(1,4)` prior mean 0.2.  The simulator can
 learn large interventions but cannot confidently distinguish no rescue from a
 small rescue channel.  The no-go was not relaxed after seeing the result; no
 NPE, real-outcome fit or test score was run.  Artifact:
-`outputs/phase18_rescue_identifiability.json`.
+`outputs/legacy/phase18_rescue_identifiability.json`.
 
 ### Phase 19 bounded nonlinear MMI response: unidentifiable
 
@@ -917,7 +917,7 @@ were only 0.123--0.196 and 0.032--0.046.  The fixed ladder's recovered range
 was 0.0856 versus the required 0.40.  Sigma and tau correlations were
 0.697/0.426, so the failure is specific to nonlinear MMI rather than wholly
 uninformative summaries.  No bank or real-outcome NPE was run.  Artifact:
-`outputs/phase19_nonlinear_mmi_identifiability.json`.
+`outputs/legacy/phase19_nonlinear_mmi_identifiability.json`.
 
 ### Phase 20 constrained nonstationary local variance: no discrepancy and weak recovery
 
@@ -939,7 +939,7 @@ Student train-only MMI-linked variance discrepancy is ordinary (randomized
 same-law q=0.671, within its 1--99% interval).  The candidate therefore has
 neither adequate identifiability nor an observed misspecification target, and
 no bank or NPE is authorized.  Artifact:
-`outputs/phase20_nonstationary_identifiability.json`.
+`outputs/legacy/phase20_nonstationary_identifiability.json`.
 
 ### Phase 23 common-cell rescue plus reporting composite: still confounded
 
@@ -962,7 +962,7 @@ probability 0.397 (required >=0.50), and reporting mean 0.062 (required
 the repeated-split minima.  Cross-talk controls passed, showing that the
 failure is low information rather than an implementation collision.  No GPU
 bank or NPE is authorized.  Artifact:
-`outputs/phase23_composite_identifiability.json`.
+`outputs/legacy/phase23_composite_identifiability.json`.
 
 ### Phase 22 active-R threshold ordering: valid ablation, worse proper scores
 
@@ -988,9 +988,9 @@ so this is not a marginal Monte-Carlo failure worth rescuing with more draws.
 The variogram point estimate improved, but it is neither sufficient nor a
 primary selection endpoint.  The same-law joint PPC passed, while every
 shortlist condition except that PPC and the variogram direction failed.
-Artifacts: `outputs/phase22_active_r_threshold_s31_meta.json`,
-`outputs/phase22_active_r_threshold_s31_predictive_counts.pt`, and
-`outputs/phase22_active_r_threshold_s31_gate`.
+Artifacts: `outputs/legacy/phase22_active_r_threshold_s31_meta.json`,
+`outputs/legacy/phase22_active_r_threshold_s31_predictive_counts.pt`, and
+`outputs/legacy/phase22_active_r_threshold_s31_gate`.
 
 ### Phase 25 ShakeMap uncertainty propagation: available but unidentifiable
 
@@ -1021,7 +1021,7 @@ truth `{0,.1,.25,.5,1}` span only `{.475,.476,.481,.491,.531}` and
 recoverable and raw interventions move selected summaries, so this is
 specific confounding/low information rather than a broken screen.  No bank,
 NPE or outcome access is authorized.  Artifact:
-`outputs/phase25_shakemap_uncertainty_identifiability.json`.  The obsolete
+`outputs/legacy/phase25_shakemap_uncertainty_identifiability.json`.  The obsolete
 Phase-23 availability no-go must not be cited.
 
 ### Phase 24 fixed spatial rescue: honest train-LOO selects the identity
@@ -1052,8 +1052,8 @@ Student reference: depending on `p0`, mean compound excess was about
 `0.0447--0.0466` for totals and `0.0573--0.0590` for polygons, with every
 component condition failing.  The preregistered result is therefore `p0=0`
 identity fallback; no test access is authorized.  Artifacts:
-`outputs/phase24_fixed_rescue_student_s0_stage1.json` and
-`outputs/phase24_fixed_rescue_loo/phase24_fixed_rescue_student_s0_forecastseed24160_draws2000/fixed_p0_train_gate.json`.
+`outputs/legacy/phase24_fixed_rescue_student_s0_stage1.json` and
+`outputs/legacy/phase24_fixed_rescue_loo/phase24_fixed_rescue_student_s0_forecastseed24160_draws2000/fixed_p0_train_gate.json`.
 
 ### Joint-impact nugget screen: extra impact channels do not identify it
 
@@ -1076,7 +1076,7 @@ the required `0.5`.  Cross-impact rho remains recoverable (`r=0.524`), showing
 that the multichannel simulator/summaries contain dependence information but
 not this within-impact nugget fraction.  No new joint bank or NPE is
 authorized.  Artifact:
-`outputs/phase24_joint_nugget_identifiability.json`.
+`outputs/legacy/phase24_joint_nugget_identifiability.json`.
 
 ### Phase 21 repeated cross-split confirmation: 17B does not replicate stably
 
@@ -1109,7 +1109,7 @@ This is a small, genuinely cross-validated signal worth reporting as
 exploratory, but not a marked or mechanism-specific simulator improvement.
 The result cannot support the original low-MMI reporting-contamination story,
 and no new champion is selected.  Artifact:
-`outputs/phase21_crosssplit_aggregate_v3.json`.
+`outputs/legacy/phase21_crosssplit_aggregate_v3.json`.
 
 ### Phase 26 joint-impact hazard sharing: aggregated data do not identify it
 
@@ -1141,7 +1141,7 @@ cannot distinguish this narrow cross-hazard covariance component.  This does not
 prove that physical hazards are fully shared; it rules out learning the extension
 from the current data representation.  No 21-dimensional bank or NPE is
 authorized.  Artifact:
-`outputs/phase26_joint_hazardshare_identifiability.json`.
+`outputs/legacy/phase26_joint_hazardshare_identifiability.json`.
 
 ### Phase 26 summary-localized PNPE: calibrated amortisation, worse forecasts
 
@@ -1178,8 +1178,8 @@ directional case for a rescue run or cross-split confirmation.
 This is evidence that reallocating amortisation effort toward the observed
 summary regime is not the missing fix.  It does not repair scientific simulator
 misspecification, and the standard Student-t NPE remains preferred.  Artifacts:
-`outputs/phase26_phase26_pnpe25_pod_s{31,32,33}_gate.json` and
-`outputs/phase26_pnpe25_pod_s{31,32,33}_current_split_gate.json`.
+`outputs/legacy/phase26_phase26_pnpe25_pod_s{31,32,33}_gate.json` and
+`outputs/legacy/phase26_pnpe25_pod_s{31,32,33}_current_split_gate.json`.
 
 ### Phase 27 separate event-wide and local tail indices: not identifiable
 
@@ -1207,7 +1207,7 @@ by factors `2.48` and `2.27`.  Direct predeclared effects are only `0.206` and
 broken summary learner.  The data representation cannot distinguish which
 Student-t channel generated the tails; this does not establish that the two
 physical mechanisms truly have the same tail index.  Artifact:
-`outputs/phase27_separate_nu_cpu_screen.json` (SHA-256
+`outputs/legacy/phase27_separate_nu_cpu_screen.json` (SHA-256
 `d61ce02c027dddf960f968dace724db6baecfc20432590a18272b1a32320da12`).
 
 ### Phase 28 joint-impact two-scale spatial range: not identifiable
@@ -1228,7 +1228,7 @@ truths `{0,.1,.25,.5,.75}` map to predicted means
 moves only `0.0958` null predictive SD.  Tau and impact scales remain
 recoverable (`r=.357--.536`), so this is a specific information failure rather
 than a broken simulator or learner.  No bank/NPE is authorized.  Artifact:
-`outputs/phase28_joint_range_identifiability.json` (SHA-256
+`outputs/legacy/phase28_joint_range_identifiability.json` (SHA-256
 `b49e6c27fb732b60da6176e50e7086fee54919e98eb641a70c36352e058e4d24`).
 
 ### Phase 28 positive-count polygon reporting dispersion: identifiable for the wrong reason
@@ -1252,7 +1252,7 @@ features are polygon-sum/total log-ratio summaries, and the `s=1` ladder has a
 mean nesting-violation rate of 3.62%.  Thus a flow could infer the parameter by
 learning a reporting inconsistency that is not the target discrepancy.  No GPU
 bank/NPE is authorized.  Artifact:
-`outputs/phase28_polyreport_identifiability.json` (SHA-256
+`outputs/legacy/phase28_polyreport_identifiability.json` (SHA-256
 `0d8c9df6642a0a7935ae4f4bb99e688724b1003dbbd2ecba488c7f8881c846dd`).
 
 ### Phase 29 likelihood-power NRE/SNIS: ratio scale and weights fail
@@ -1280,7 +1280,7 @@ rescue unreliable ratio scale.
 
 The decision is `NO_GO`: no beta-conditioned NPE, real-outcome temperature
 selection or predictive score was authorized.  Artifact:
-`outputs/phase29_student_powerpost_nre_feasibility.json` (SHA-256
+`outputs/legacy/phase29_student_powerpost_nre_feasibility.json` (SHA-256
 `c17a97a83481da696e5513428a6be78da54a0e8212aacea39cf31e413d0f569f`).
 
 ## 2026-08-16 -- final model-selection decision
@@ -1411,10 +1411,10 @@ outcome-firewalled.
 
 Evidence and plots:
 
-- audited table/metadata: `outputs/phase31_results_audit.{json,md,csv}`;
+- audited table/metadata: `outputs/legacy/phase31_results_audit.{json,md,csv}`;
 - score overview plus eight posterior and eight predictive-check figures:
-  `outputs/phase31_figures/README.md`;
-- byte-identical local pod backup: `outputs/phase31_pod_backup/` and
+  `outputs/legacy/phase31_figures/README.md`;
+- byte-identical local pod backup: `outputs/legacy/phase31_pod_backup/` and
   `cache/phase31_pod_backup/`.
 
 The final 24-run result is therefore `NO-SHORTLIST`, not a claim that all
@@ -1470,12 +1470,12 @@ also detecting a reproducible small approximation error in two coordinates.
 It does not bear on real-data simulator adequacy. Evidence:
 
 - combined ECDFs and readable summary:
-  `outputs/phase32_sbc_gaussian_clean_s31_combined/README.md`;
+  `outputs/legacy/phase32_sbc_gaussian_clean_s31_combined/README.md`;
 - machine report:
-  `outputs/phase32_sbc_gaussian_clean_s31_combined/phase32_gaussian_sbc_combined_report.json`;
+  `outputs/legacy/phase32_sbc_gaussian_clean_s31_combined/phase32_gaussian_sbc_combined_report.json`;
 - exact checkpoint: `cache/phase32_npe_gaussian_clean_s31.pt`;
 - independent raw replications:
-  `outputs/phase32_sbc_phase32_npe_gaussian_clean_s31*/phase32_gaussian_sbc_raw.pt`.
+  `outputs/legacy/phase32_sbc_phase32_npe_gaussian_clean_s31*/phase32_gaussian_sbc_raw.pt`.
 
 ## 2026-08-17 -- Phase 32 Gaussian SBC with 245,760 simulations
 
@@ -1515,7 +1515,7 @@ whether the Gaussian simulator fits the observed earthquake panel.
 
 Evidence:
 
-- paired comparison: `outputs/phase32_sbc_gaussian_61k_vs_245k/README.md`;
-- 245k ECDFs: `outputs/phase32_sbc_gaussian_clean_245k_s31_combined/README.md`;
+- paired comparison: `outputs/legacy/phase32_sbc_gaussian_61k_vs_245k/README.md`;
+- 245k ECDFs: `outputs/legacy/phase32_sbc_gaussian_clean_245k_s31_combined/README.md`;
 - exact checkpoint: `cache/phase32_npe_gaussian_clean_245k_s31.pt`;
-- bank audit: `outputs/phase32_phase32_npe_gaussian_clean_245k_s31_bank_audit.json`.
+- bank audit: `outputs/legacy/phase32_phase32_npe_gaussian_clean_245k_s31_bank_audit.json`.

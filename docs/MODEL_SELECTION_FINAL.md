@@ -232,24 +232,24 @@ NPE architecture, would be:
 
 - Frozen selection protocol: `PHASE17_EXPERIMENT_REGISTRY.md`
 - Full chronological evidence: `RESEARCH_LOG.md`
-- Core historical comparison: `outputs/phase3_metrics.csv`
-- Corrected tail/risk audit: `outputs/phase11_metric_audit_initial.{json,md,csv}`
+- Core historical comparison: `outputs/legacy/phase3_metrics.csv`
+- Corrected tail/risk audit: `outputs/legacy/phase11_metric_audit_initial.{json,md,csv}`
 - Cal-PIT identity result: `outputs_cuda/phase16_final/phase16_eventmask_student_s0_pseed16360_predseed16460_draws2000/final_test_report.json`
-- Covariate-contamination cross-split: `outputs/phase21_crosssplit_aggregate_v3.json`
-- Active-R ablation: `outputs/phase22_active_r_threshold_s31_gate`
-- Fixed rescue train-LOO gate: `outputs/phase24_fixed_rescue_loo/phase24_fixed_rescue_student_s0_forecastseed24160_draws2000/fixed_p0_train_gate.json`
-- Joint nugget: `outputs/phase24_joint_nugget_identifiability.json`
-- ShakeMap uncertainty: `outputs/phase25_shakemap_uncertainty_identifiability.json`
-- Joint hazard sharing: `outputs/phase26_joint_hazardshare_identifiability.json`
-- PNPE: `outputs/phase26_pnpe25_pod_s{31,32,33}_current_split_gate.json`
-- Separate tail indices: `outputs/phase27_separate_nu_cpu_screen.json`
-- Joint two-scale range: `outputs/phase28_joint_range_identifiability.json`
-- Positive-count polygon reporting: `outputs/phase28_polyreport_identifiability.json`
-- Likelihood-power feasibility: `outputs/phase29_student_powerpost_nre_feasibility.json`
+- Covariate-contamination cross-split: `outputs/legacy/phase21_crosssplit_aggregate_v3.json`
+- Active-R ablation: `outputs/legacy/phase22_active_r_threshold_s31_gate`
+- Fixed rescue train-LOO gate: `outputs/legacy/phase24_fixed_rescue_loo/phase24_fixed_rescue_student_s0_forecastseed24160_draws2000/fixed_p0_train_gate.json`
+- Joint nugget: `outputs/legacy/phase24_joint_nugget_identifiability.json`
+- ShakeMap uncertainty: `outputs/legacy/phase25_shakemap_uncertainty_identifiability.json`
+- Joint hazard sharing: `outputs/legacy/phase26_joint_hazardshare_identifiability.json`
+- PNPE: `outputs/legacy/phase26_pnpe25_pod_s{31,32,33}_current_split_gate.json`
+- Separate tail indices: `outputs/legacy/phase27_separate_nu_cpu_screen.json`
+- Joint two-scale range: `outputs/legacy/phase28_joint_range_identifiability.json`
+- Positive-count polygon reporting: `outputs/legacy/phase28_polyreport_identifiability.json`
+- Likelihood-power feasibility: `outputs/legacy/phase29_student_powerpost_nre_feasibility.json`
 - Robust-summary disposition: `ROBUST_SUMMARY_DISPOSITION.md`
-- Phase-31 audited comparison: `outputs/phase31_results_audit.{json,md,csv}`
+- Phase-31 audited comparison: `outputs/legacy/phase31_results_audit.{json,md,csv}`
 - Phase-31 posterior and predictive-check figures:
-  `outputs/phase31_figures/README.md`
+  `outputs/legacy/phase31_figures/README.md`
 - Pod-only raw-artifact archives: `../artifacts/archives/pod/README.md`
 
 All negative gates are retained.  A failed recovery screen means “not

@@ -1,0 +1,2 @@
+"""Compatibility wrapper for :mod:`oddrin_npe.strategies.rnpe`."""
+from oddrin_npe.strategies.rnpe import *  # noqa: F401,F403

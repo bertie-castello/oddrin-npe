@@ -119,7 +119,7 @@ class Phase29ProtocolTests(unittest.TestCase):
         self.assertFalse(gate["conditional_snis_passed"])
 
     def test_exact_redacted_artifact_contains_no_numeric_outcome(self):
-        path = ROOT / "outputs/phase21_crosssplit_redacted_design_v2.pt"
+        path = ROOT / "outputs/legacy/phase21_crosssplit_redacted_design_v2.pt"
         events, audit, _, _ = load_redacted_design(path)
         self.assertEqual(len(events), 170)
         self.assertFalse(audit["outcome_values_present"])

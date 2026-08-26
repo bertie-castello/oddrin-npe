@@ -20,10 +20,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from scripts.evaluate_models import load_predictions  # noqa: E402
-from shared.config import COMPARISON_DIR, LOG_OFFSET  # noqa: E402
-from shared.data import load_events_cached, observed_vectors  # noqa: E402
-from shared.evaluation import randomized_pit  # noqa: E402
-from shared.model_registry import load_registry, model_output_dir  # noqa: E402
+from oddrin_npe.core.config import COMPARISON_DIR, LOG_OFFSET  # noqa: E402
+from oddrin_npe.core.data import load_events_cached, observed_vectors  # noqa: E402
+from oddrin_npe.core.evaluation import randomized_pit  # noqa: E402
+from oddrin_npe.core.model_registry import load_registry, model_output_dir  # noqa: E402
 
 
 COLORS = {

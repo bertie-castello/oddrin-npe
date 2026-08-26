@@ -17,13 +17,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from shared.config import (  # noqa: E402
+from oddrin_npe.core.config import (  # noqa: E402
     ABCSMC_FILE, COMPARISON_DIR, DATA_DIR, MODEL_OUTPUT_DIR,
 )
 
 
 PROJECT_REQUIRED_FILES = (
+    "pyproject.toml",
     "configs/models.json",
+    "src/oddrin_npe/__init__.py",
+    "src/oddrin_npe/models/core.py",
+    "src/oddrin_npe/pipelines/runner.py",
+    "scripts/core_models/run_univariate_gaussian.py",
+    "scripts/core_models/run_multivariate_student_t.py",
+    "release/assets.json",
 )
 RUNTIME_REQUIRED_FILES = (
     DATA_DIR / "event_meta_mv.feather",
@@ -34,7 +41,7 @@ RUNTIME_REQUIRED_FILES = (
     COMPARISON_DIR / "model_registry_audit.csv",
 )
 REQUIRED_LINKS = {
-    "npe_oddrin": "shared",
+    "npe_oddrin": "src/oddrin_npe/_legacy",
     "ODDobjects_feather": "data/processed/oddrin",
     "EventObjects 1": "data/raw/event_objects",
     "cache": "artifacts/cache/local",
@@ -53,7 +60,7 @@ def _sha256(path: Path) -> str:
 
 
 def _active_files():
-    for folder in (ROOT / "shared", ROOT / "scripts", ROOT / "configs"):
+    for folder in (ROOT / "src", ROOT / "scripts", ROOT / "legacy", ROOT / "configs"):
         for path in folder.rglob("*"):
             if path.is_file() and not path.is_symlink() and path.suffix.lower() in ACTIVE_SUFFIXES:
                 yield path
@@ -113,6 +120,11 @@ def main() -> None:
     parser.add_argument(
         "--portable", action="store_true",
         help="validate a clean checkout using environment-provided runtime paths")
+    parser.add_argument(
+        "--source-only",
+        action="store_true",
+        help="validate the installable source tree without downloaded Release assets",
+    )
     args = parser.parse_args()
 
     failures: list[str] = []
@@ -120,12 +132,16 @@ def main() -> None:
     for relative in PROJECT_REQUIRED_FILES:
         if not (ROOT / relative).is_file():
             failures.append(f"required file missing: {relative}")
-    for path in RUNTIME_REQUIRED_FILES:
+    runtime_required = () if args.source_only else RUNTIME_REQUIRED_FILES
+    for path in runtime_required:
         if not path.is_file():
             failures.append(f"required runtime file missing: {path}")
 
     required_links = (
-        {"npe_oddrin": "shared"} if args.portable else REQUIRED_LINKS)
+        {"npe_oddrin": "src/oddrin_npe/_legacy"}
+        if args.portable or args.source_only
+        else REQUIRED_LINKS
+    )
     for relative, target in required_links.items():
         path = ROOT / relative
         if not path.is_symlink():
@@ -144,7 +160,7 @@ def main() -> None:
     except (OSError, json.JSONDecodeError) as exc:
         failures.append(f"invalid model registry: {exc}")
 
-    if models:
+    if models and not args.source_only:
         expected = {model["id"] for model in models}
         metric_models = {
             path.parent.parent.name
@@ -170,6 +186,8 @@ def main() -> None:
     for path in ROOT.rglob("*"):
         if path.is_symlink() and not path.exists():
             relative = path.relative_to(ROOT)
+            if args.source_only:
+                continue
             if relative.parts[:3] == ("artifacts", "cache", "local"):
                 warnings.append(f"preserved legacy broken cache link: {relative}")
             else:
@@ -185,15 +203,15 @@ def main() -> None:
         })
         process = subprocess.run(
             [sys.executable, "-c", (
-                "from shared.config import OUTPUT_DIR,CACHE_DIR;"
+                "from oddrin_npe.core.config import OUTPUT_DIR,CACHE_DIR;"
                 "assert OUTPUT_DIR.name=='out';assert CACHE_DIR.name=='cache'"
             )],
             cwd=ROOT, env=environment, capture_output=True, text=True)
         if process.returncode:
             failures.append(f"environment override import failed: {process.stderr.strip()}")
 
-    if args.full_hash and args.portable:
-        failures.append("--full-hash cannot be combined with --portable split paths")
+    if args.full_hash and (args.portable or args.source_only):
+        failures.append("--full-hash requires the complete local artifact tree")
     elif args.full_hash:
         manifest = ROOT / "artifacts" / "manifest.csv"
         if manifest.is_file():
@@ -216,7 +234,7 @@ def main() -> None:
         raise SystemExit(f"project verification failed with {len(failures)} error(s)")
     print(
         f"project verification passed: "
-        f"{len(PROJECT_REQUIRED_FILES) + len(RUNTIME_REQUIRED_FILES)} required files, "
+        f"{len(PROJECT_REQUIRED_FILES) + len(runtime_required)} required files, "
         f"{len(required_links)} compatibility links, {len(models)} registered models; "
         f"{len(warnings)} preserved-cache warning(s)")
 

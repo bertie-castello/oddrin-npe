@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "release_tag": "artifacts-v0.2.0",
+  "archive_format": "tar.gz",
+  "directory_assets": [
+    {
+      "group": "simulation_banks",
+      "glob": "artifacts/cache/local/simbank*",
+      "asset_prefix": "simulation-bank"
+    }
+  ],
+  "file_assets": [
+    {
+      "group": "trained_models",
+      "roots": ["artifacts/cache/local"],
+      "include": ["*.pt", "*.pth", "*.ckpt", "**/*.pt", "**/*.pth", "**/*.ckpt"],
+      "exclude": ["simbank*/**", "events.pt", "multi_impacts.pt", "theta_ref_ensemble.pt"],
+      "asset_prefix": "trained-models",
+      "max_uncompressed_bytes": 750000000
+    },
+    {
+      "group": "results",
+      "roots": ["outputs"],
+      "include": ["*", "**/*"],
+      "exclude": ["comparison/**", "models/**", ".DS_Store", "README.md", "artifact_index.csv"],
+      "asset_prefix": "result-artifacts",
+      "max_uncompressed_bytes": 750000000
+    },
+    {
+      "group": "input_data",
+      "roots": ["data/processed/oddrin", "data/reference", "data/raw/event_objects"],
+      "include": ["*", "**/*"],
+      "exclude": [".DS_Store"],
+      "asset_prefix": "oddrin-npe-input-data",
+      "max_uncompressed_bytes": 750000000
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Handover for a fresh session. Written after a long session that produced a lot
 of machinery and **no answer to the actual question**. Read this before
-touching `npe_oddrin/rnpe.py` or `scripts/phase6_rnpe.py`.
+touching `npe_oddrin/rnpe.py` or `legacy/phase6_rnpe.py`.
 
 ---
 
@@ -166,7 +166,7 @@ which would throw on CUDA. Fixed.
 
 ## 5. What is validated, and the caveat that matters
 
-`scripts/phase6_hmc_check.py` reported **ALL CHECKS PASSED**:
+`legacy/phase6_hmc_check.py` reported **ALL CHECKS PASSED**:
 
 - `log_lik_marginal` == brute-force enumeration over 2^D indicators (5e-9)
 - `z_prob_given_s` == exact conditional (5e-9)
@@ -186,7 +186,7 @@ Do not read it as a pass. First job in a fresh session:
 
 ```bash
 cd NPE && ODDRIN_TRAIN_DEVICE=mps .venv/bin/python -W ignore \
-    scripts/phase6_hmc_check.py 2>&1 | tail -30
+    legacy/phase6_hmc_check.py 2>&1 | tail -30
 ```
 
 Must end `ALL CHECKS PASSED`. If not, nothing downstream is worth running. Note
@@ -233,7 +233,7 @@ predictive-side-independent) metrics: subnat test `frac obs > predictive median`
 `phase6_rnpe6_zprob.csv` already carries `bank_q_lo` — a **per-dimension
 quantile of the observation within the simulated bank**. It is an independent,
 sampler-free, MCMC-free misspecification diagnostic, and it is what the RNPE
-flags were being cross-read against anyway. Phase 1 (`scripts/phase1_ood.py`)
+flags were being cross-read against anyway. Phase 1 (`legacy/phase1_ood.py`)
 does the same thing.
 
 If the objective is "identify where the model is misspecified", that route needs
@@ -251,10 +251,10 @@ session went it deserves an explicit decision rather than momentum.
 |---|---|
 | `npe_oddrin/rnpe.py` | `log_lik_marginal`, `z_prob_given_s`, `run_hmc`, `_mode_flip`, `_flip_logq`, `split_rhat`, `ess`, `to_base_s`, `push_grad`; device + RNG fixes |
 | `npe_oddrin/flows.py` | `NSF.to_base` (exact inverse of `push_base`) |
-| `scripts/phase6_rnpe.py` | `--sampler`, `--draws/--warmup/--leapfrog/--n-flip`, `--cache-name`, `--hmc-device`; R-hat/ESS reporting + VERDICT line |
-| `scripts/phase2_rnpe.py` | same sampler switch and diagnostics |
-| `scripts/phase6_hmc_check.py` | **new** — validation against exact quadrature |
-| `scripts/run_phase6_rnpe.sh` | **new** — pod runner, `check → bank → rnpe6`, check gates the rest |
+| `legacy/phase6_rnpe.py` | `--sampler`, `--draws/--warmup/--leapfrog/--n-flip`, `--cache-name`, `--hmc-device`; R-hat/ESS reporting + VERDICT line |
+| `legacy/phase2_rnpe.py` | same sampler switch and diagnostics |
+| `legacy/phase6_hmc_check.py` | **new** — validation against exact quadrature |
+| `legacy/run_phase6_rnpe.sh` | **new** — pod runner, `check → bank → rnpe6`, check gates the rest |
 | `PHASE_LOG.md` | "BUG (2026-08-14)" entry |
 | `README.md` | script listing |
 
@@ -292,7 +292,7 @@ seven channels from only three continuous inputs. The joint summary law is
 therefore still supported on a lower-dimensional manifold even though every
 individual channel is continuous. The atom check could not detect this.
 
-The replacement is `scripts/phase6_rnpe_direct.py`:
+The replacement is `legacy/phase6_rnpe_direct.py`:
 
 - RNPE coordinates are the 113 train-event totals plus all 499 non-empty train
   polygons (612 direct observations in the local data cache).
@@ -320,7 +320,7 @@ Run only on the CUDA pod:
 
 ```bash
 cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
-PY=python ./scripts/run_phase6_rnpe.sh
+PY=python ./legacy/run_phase6_rnpe.sh
 ```
 
 This writes `phase6_rnpe_direct_*`; it deliberately does not overwrite or
@@ -362,7 +362,7 @@ length; it has now been run and failed more severely (§12):
 
 ```bash
 cd "${ODDRIN_PROJECT_ROOT:?set ODDRIN_PROJECT_ROOT to the NPE checkout}"
-PY=python NFLIP=96 DRAWS=1200 ./scripts/run_phase6_rnpe.sh rnpe
+PY=python NFLIP=96 DRAWS=1200 ./legacy/run_phase6_rnpe.sh rnpe
 ```
 
 That supplied eight times the retained-phase anchor opportunities per
@@ -426,7 +426,7 @@ statistical approximation and needs to be stated in the dissertation.
 The earlier advice to try `NFLIP=96, DRAWS=1200` before isolating the failure
 mechanism was unjustified. The following tests were run on the RTX 4090 against
 the exact production checkpoint and bank. The read-only diagnostic is
-`scripts/phase6_rnpe_diagnose.py`; results are in
+`legacy/phase6_rnpe_diagnose.py`; results are in
 `outputs_cuda/phase6_rnpe_{mechanism,geometry_heldout,probe96,probe96_c128}.json`.
 
 ### 13.1 The diagonal HMC metric fails on an analytic correlated target
@@ -741,7 +741,7 @@ clean minimum/median ESS was 1,305/11,060 and responsibility minimum ESS was
 1,585.  Nevertheless it correctly failed closed at max clean/responsibility
 R-hat 1.0398/1.0421; log-posterior R-hat was 1.0092.  No flag or posterior
 artefact was written.  The complete record is
-`outputs/phase6_rnpe_direct_v3_full_c64_d2400_diagnostics.json`.
+`outputs/legacy/phase6_rnpe_direct_v3_full_c64_d2400_diagnostics.json`.
 
 ### 14.6 What remains after v3, and the measured next repair
 
@@ -855,7 +855,7 @@ between chains.  The serialized diagnostic explicitly records
 `main.converged=false`; no RNPE posterior or predictive result is valid.
 
 Authoritative pod artifact:
-`outputs/phase6_rnpe_direct_v7_l48_evidence_event_micro_diagnostics.json`
+`outputs/legacy/phase6_rnpe_direct_v7_l48_evidence_event_micro_diagnostics.json`
 (SHA-256 `a3fb2a9fc165740bfd46e06bb4343d7cde6fea6796cf8c658fa024d64b9c9534`).
 All earlier scientific RNPE rows and the v2--v7
 failed traces remain “do not cite” results.  Further RNPE tuning is closed

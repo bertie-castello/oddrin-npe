@@ -1,21 +1,26 @@
-# Script entry points
+# Public entry points
 
-Use these stable public commands:
+Public runners are grouped by scientific role:
 
-- `run_model.py`: list or run registered model iterations on CPU/CUDA.
-- `evaluate_models.py`: apply common mortality metrics and assemble comparison
-  tables for univariate and multivariate models.
-- `plot_models.py`: build all common comparison, predictive-check, and PIT
-  figures.
-- `organize_outputs.py`: rebuild model-centric categorized views using symlinks.
-- `audit_registry.py`: prove each registered model has a valid runner/artifact
-  contract, comparison row, and navigable model directory.
-- `audit_scripts.py`: classify public, registered, and frozen scripts and reject
-  byte-identical duplicates in the active layer.
-- `inventory_artifacts.py`: generate the data/artifact SHA-256 manifest.
-- `check_project.py`: validate portability and repository integrity.
+- `core_models/`: the four Gaussian/Student-t, univariate/multivariate models.
+- `modifications/`: direct simulator changes such as GRF covariance, nugget,
+  smooth MMI activation and reporting error. Every registered modification has
+  a semantic `run_*.py` entry point; see its local README for the index.
+- `alternative_strategies/`: RNPE, GBI, scoring-rule and Renyi inference.
+- `releases/`: deterministic GitHub Release asset construction and verified
+  downloading.
 
-The remaining `phase*.py`, `run_phase*.sh`, and R files are frozen experiment
-implementations. Their phase names are retained because output metadata records
-source hashes and completed runs depend on those names. `configs/models.json`
-maps those implementations and artifacts to stable, descriptive model ids.
+Repository-wide utilities provide one path for each shared task:
+
+- `run_model.py`: compatibility wrapper for `oddrin-npe run`.
+- `evaluate_models.py`: standardized metrics and comparison tables.
+- `plot_models.py`: standardized model and cross-model figures.
+- `organize_outputs.py`: categorized model views without data duplication.
+- `audit_registry.py`, `audit_scripts.py`, `check_project.py`: reproducibility
+  and portability gates.
+- `build_bank.py`: shared simulation-bank builder.
+- `upload_pod.sh`, `download_pod.sh`: remote CUDA transfer helpers.
+
+Phase-era implementations are frozen in `../legacy/`. New work must not create
+another numbered phase script; add package code, a semantic runner and a model
+registry entry instead.

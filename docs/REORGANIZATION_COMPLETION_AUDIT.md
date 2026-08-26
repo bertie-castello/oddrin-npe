@@ -1,4 +1,9 @@
-# Reorganization completion audit
+# Historical first-pass reorganization audit
+
+> Superseded by the standalone-package refactor begun on 2026-08-26. Counts
+> and paths below describe commit `c58f2ee`, not the current public layout. The
+> current architecture and verification commands are documented in
+> `ARCHITECTURE.md` and the repository README.
 
 Audit date: 2026-08-24. This document maps each requested outcome to current,
 machine-checkable evidence. It distinguishes preserved historical artifacts

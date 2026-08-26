@@ -22,7 +22,7 @@ from npe_oddrin.phase31_multivariate import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-RUNNER_PATH = ROOT / "scripts/phase31_multivariate_candidates.py"
+RUNNER_PATH = ROOT / "legacy/phase31_multivariate_candidates.py"
 SPEC = importlib.util.spec_from_file_location("phase31_multivariate_candidates",
                                               RUNNER_PATH)
 RUNNER = importlib.util.module_from_spec(SPEC)
