@@ -17,8 +17,8 @@
       "runnable_stages": "",
       "scientific_status": "reference",
       "scope": "reference",
-      "scorecard_sha256": "d4a27fd8733ea6526e2375a93a09b71e92e2710d454a7abc67f5e836a7ce0665",
-      "standardized_metrics_sha256": "1f5737b62b2fae3fb7e60ad7d33f038d30d53118505fcc0ff707315b6b2ea92a"
+      "scorecard_sha256": "585039ddcff8c2fb4bd0aadb6d01ad0daa51746ba7cfbc78b976417d9dd1d269",
+      "standardized_metrics_sha256": "fe8ab56153db6a41b7c03e052422ce22f3c9098e9b8d26953ac0ba594cca715f"
     },
     {
       "artifact_categories": "checkpoints,data,metadata,metrics,plots,posteriors,predictions",
@@ -37,8 +37,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "baseline",
       "scope": "univariate",
-      "scorecard_sha256": "e588ae574341513d873d48752e34ee8964e331f35a0818f2f1b571aa8bc497e6",
-      "standardized_metrics_sha256": "500c838f4f58760a60a6d126e8422a26b630ba4df40352965669dc060afc2bf1"
+      "scorecard_sha256": "1c8bc5de118da536ef0b79beda7c9597b59da15e1f4a7c0b885123820702f0a7",
+      "standardized_metrics_sha256": "617bfb501caffb036d5d374f5e341689d668f073655ffa6ed8a48468a0174544"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -57,8 +57,8 @@
       "runnable_stages": "all,train",
       "scientific_status": "diagnostic",
       "scope": "univariate",
-      "scorecard_sha256": "7c00d7a8599d1e4ad744fe9997b87e07bb3241d6501de2105f89ad1fb6736b96",
-      "standardized_metrics_sha256": "f2b06f394ccf90f5fcfd98929dae0767beec644cb8ed2d0b05f637293241b47f"
+      "scorecard_sha256": "2ee62a15c08a94734e93c81ab7d6d6f9c06402f18d6a5a0b628e9983ae7c5a92",
+      "standardized_metrics_sha256": "3cd76323bbfe157e96911d2821b8fcad1b65a4b6869ed4f4a6eccc7019c1ee52"
     },
     {
       "artifact_categories": "checkpoints,data,logs,metadata,metrics,plots,posteriors,predictions,simulations",
@@ -77,8 +77,8 @@
       "runnable_stages": "all,train",
       "scientific_status": "selected",
       "scope": "univariate",
-      "scorecard_sha256": "8132fa476327d34b6f85ad12d654b8f883bbbc202c6fcd1dfb44c9daec93b509",
-      "standardized_metrics_sha256": "6ccc4e3ad5585d4b631a0ac2a4a0660573bf0a9f00b3b3f569a79308471594ce"
+      "scorecard_sha256": "45555913e87b768962210c8abadca4d75c5ebc4cf17fa93d8922afe17ac5ac96",
+      "standardized_metrics_sha256": "0d51a1b8c45194bab79235cacc6625e1414f90c1c4e8f2797d26d1c399e23432"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors,predictions",
@@ -97,8 +97,8 @@
       "runnable_stages": "all",
       "scientific_status": "control",
       "scope": "univariate",
-      "scorecard_sha256": "656ba5c0cd20e5efa30f7862911c5eb71b535bc3297ebb9ec6b8a0492e1135d0",
-      "standardized_metrics_sha256": "6ee336d3849f5d4caac3a53dad6fb55455d85259b99006f73d150d9d7ee202cd"
+      "scorecard_sha256": "2f233da507b7a1d960d2d8b89638ef5d14bab0821280b0d673b580f252070799",
+      "standardized_metrics_sha256": "55465a5d43c1de33a824bbf0533c6f962cf744959a78ce33caa5df04639c3ba3"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -117,8 +117,8 @@
       "runnable_stages": "all,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "cf4cf7701aa7481a8ed1e037beea3056c046145fbbf26ee380a6e371d2e90b64",
-      "standardized_metrics_sha256": "e43dc35e77a31a8ea759c2eb9c1569988f3172964bbbf2ce61ae3b067bef1259"
+      "scorecard_sha256": "b1a70eb982315c813ebeae70efa21207f9dce200766f673babfa4c2bc056dc5d",
+      "standardized_metrics_sha256": "a544233daaf7ab98afaa5d99a55fee11793c07bc328cf3711c062ab9fd7ce865"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -137,8 +137,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "775e70eae574ddfded484d8bca1ad1086f34a0ae0fe98db96245750ea9b654f8",
-      "standardized_metrics_sha256": "bd12a20d0fd97bb4e759039ba8cf0f72802ea52cb6d38e04944304b388212360"
+      "scorecard_sha256": "bdae0308cae684b3f8cd4c7af244eb4098bdf199587f224ad369d73d2616be5a",
+      "standardized_metrics_sha256": "6dab514c19e50361588c63b16d3fdab14e363dd917868f6bbfc57c0800b04842"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -157,8 +157,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "27d23fb88106482299a23457b8311e4f4e5854211b29c40757e6750fcbf31c66",
-      "standardized_metrics_sha256": "21bfc19b1304eaee53319b2ed44ba2708007a1aeb1e81faa413a7e0c97af2b4c"
+      "scorecard_sha256": "c73704432962e5e7462ab4f4a6e3240cfcdbf4631c213ac3127770b3f202e0f7",
+      "standardized_metrics_sha256": "ef77575966aa9651eee78006f23be6b4e65737a2c1fdf6ffd71171564c9131e6"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,predictions",
@@ -177,8 +177,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "3e68b20b6ab24cdc85d4c6a1e68e286ea057f366cbde49d2b52cae0a42202418",
-      "standardized_metrics_sha256": "8bf648658563ad49a90109500957bca254fed859772c8a820815f24ac99bf73d"
+      "scorecard_sha256": "d2bc197811d68bd16a5829fce23d687f9522242d8045c2187940780880471737",
+      "standardized_metrics_sha256": "706c1e9e411a690cba0f035ef7b2e641817baeef8cd4981c8634c5c142abd179"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -197,8 +197,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "e066e48e37f3a4e0de657a4dee02c38d6dd024e179383cc510d342b820949a51",
-      "standardized_metrics_sha256": "a6dca881291b968f8a31b84cb560d54efb9ef3946cec8656bc769e5f3e1a04f1"
+      "scorecard_sha256": "8275681712ca83f660a303b4dd551da8121e7a1360dc50cd76b1e3d70ab1e4ce",
+      "standardized_metrics_sha256": "eec92514adde57c60667e9578707f9e7daab5b4b378b2011be3e348e33f9831c"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -217,8 +217,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "3f016d04664536a47d4a3b6590dd6cc65e2503f809b172498cb859b3aba75af4",
-      "standardized_metrics_sha256": "126c30c4a08ca513b1250be18b9cd8ce07e85fdb08b9e132742ef095159ae83f"
+      "scorecard_sha256": "adc20d08a98575dac913c953ce5bae259a4b54e6cb34793d9fb567c082889da8",
+      "standardized_metrics_sha256": "d446bdd46ecf1a6b7263669431bfd5ded5a1660053587a39ec09347a5b10cfdb"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -237,8 +237,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "9bfd563c854434f30788ec62441f47696b51ad850fb50137bfa58b858bd181b4",
-      "standardized_metrics_sha256": "0a4ff1b7ea1d0271c72bcbf80f7c2573c4a76fde8714a396d4ee9e583d865c41"
+      "scorecard_sha256": "bb16fcd4f33497186244155a0e9db6d7004afa037b77b1d0e2c89125b4c5db85",
+      "standardized_metrics_sha256": "9d0c7d36ec2dadcc378aa3316e845728cde24150e661779426e92c267a029ded"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -257,8 +257,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "07eeebbafc40240fd4fe1eaffaca84c100158b9d26069c69dae534135844a362",
-      "standardized_metrics_sha256": "ee8ded8b5ec1304320a5ed5953b2aee158420d66b6f8db8b5c14915cb43ee4cb"
+      "scorecard_sha256": "1e14c72169bc00b449e922692516ec9f35c54191f53803f96ed5d7b1b62028fb",
+      "standardized_metrics_sha256": "539a30b0e43c23b6c0cfff2df0d5a6f4573b7981e60bcd8999962927a116f02f"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,predictions",
@@ -277,8 +277,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "42f5fce53ff47eb0f2edd9f18ac21bfe7446415bc89dd522cd1e6125d2310c1f",
-      "standardized_metrics_sha256": "87daa089d3d24664d9e9562989833be21b74a4a6b85f73960137d2cf7562998a"
+      "scorecard_sha256": "bff46a51c17ab3950c3a18f8f9999ccb1f4242881c0d673b83286a4746dd88fc",
+      "standardized_metrics_sha256": "ac3a73f22b26afad9c022c18ef2a6ffbd7a813e00f939b7e0113db5ef19676fb"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,predictions",
@@ -297,8 +297,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "0d8817df0388269d58a1df2f84ca6462f4bd44cafcc011237e3740cf44ca6b06",
-      "standardized_metrics_sha256": "7a8673134dd3a75988eb562b516942569df04628da0821766d6a961bd5afc699"
+      "scorecard_sha256": "0f9d9d7207ef2141279027221e330d18f6922e739c42d51e3442488a06ded658",
+      "standardized_metrics_sha256": "3b4a2fb8ac73585c3097a53c0dcf75a672d4b0ab22ad29f2dbc5477fb4896490"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,predictions",
@@ -317,8 +317,8 @@
       "runnable_stages": "all",
       "scientific_status": "diagnostic",
       "scope": "univariate",
-      "scorecard_sha256": "0d2f3ef54f5ab5da9def9221bacd4921f75e8bec0cc2f136b2845f177f7d0bcb",
-      "standardized_metrics_sha256": "e1235cf19da4860d1a9219eeacc7eca736f206d88d41789e0e29f8d7796a4dd1"
+      "scorecard_sha256": "93bc67ca13f91ea7632cd0afb1602b497d928482ab46325e76836e18e9d20eb5",
+      "standardized_metrics_sha256": "da03bccc10374014a5aba7b49e23ec2e0b9f7a8c6a675394588bec7ae67201ba"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,predictions",
@@ -337,8 +337,8 @@
       "runnable_stages": "all",
       "scientific_status": "diagnostic",
       "scope": "univariate",
-      "scorecard_sha256": "80caf651bba835f1cccc01f50b768f9e64f27d3a9cc98f15340779f89ba381c7",
-      "standardized_metrics_sha256": "db71952863141cd2ee43983ec8184956a5e60fd0e8f4553016b70e6f1b7bd10f"
+      "scorecard_sha256": "2065d819dbd8104dcc4dee2fe0f91ab9a32247e7b9259f862c4a20c89ebe63f8",
+      "standardized_metrics_sha256": "3a8e32646da5d19ee79a098b5cbf67b0dab87e25a562fa8a9a173ad3c2f0d296"
     },
     {
       "artifact_categories": "checkpoints,data,metrics,plots,posteriors,predictions",
@@ -357,8 +357,8 @@
       "runnable_stages": "all",
       "scientific_status": "diagnostic",
       "scope": "univariate",
-      "scorecard_sha256": "debdd0348456ea713389d59939ed476f91e5bee9f6219fb779b89914f68ee96a",
-      "standardized_metrics_sha256": "6993a4593973e672075b88f43264148345414cd9b8cbfee11636021c26e28336"
+      "scorecard_sha256": "1b1e91eb262f53732032ffea7320f4cd7813f02577d7849376986e43fb7be529",
+      "standardized_metrics_sha256": "6c2bc584049e9c8247e9364b73f5e1ab70bb31a49c3413b1685eac6c4d585048"
     },
     {
       "artifact_categories": "checkpoints,data,logs,metadata,metrics,predictions,simulations",
@@ -377,8 +377,8 @@
       "runnable_stages": "all,evaluate,prepare,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "2ecfe2391394ea660eb80d0550870e41429931c73030cc5f59e69bbd7f2e5dfc",
-      "standardized_metrics_sha256": "708a27a697d7dd8d4595c61094f2858b78c00e0356031c54fa46fb073ad198eb"
+      "scorecard_sha256": "d41f5ad18d64b57937b139afb551a7eff302bd94968fe35a3847dd0d941049b1",
+      "standardized_metrics_sha256": "ac6c304b0a71147c9f682909bd4e8e6b6d4cefe35450c712e523e458c06c9361"
     },
     {
       "artifact_categories": "checkpoints,data,logs,metadata,metrics,plots,posteriors,predictions",
@@ -397,8 +397,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "invalid",
       "scope": "univariate",
-      "scorecard_sha256": "c3f247379693396ed8c69bee462646f4c15c08069c68fe3f4625acdad1b44399",
-      "standardized_metrics_sha256": "67f2d3748361b6d42ef6e490b2971594dcd382ad69c895088b071a74b8725067"
+      "scorecard_sha256": "6651ff7dcdde990579d1e511e3c824b7196b078b079b7bb2f5d93a78ea5b56d1",
+      "standardized_metrics_sha256": "4e46fabe9328ff34c5c4e60920862c402a354edeff4fb1acfb565dbd441e26b1"
     },
     {
       "artifact_categories": "metrics,plots,posteriors,predictions",
@@ -417,8 +417,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "30fd5608646ede02c9db3a8990574580d32e9fd3a886b21c4e923c78a3cd98db",
-      "standardized_metrics_sha256": "6120f02feaaad63803412f2c8a13205056c6a9f37948d70c4842ca82a39ea817"
+      "scorecard_sha256": "0046b377b249cd9ece29cda3d1664239c532a43bd6772bce5a74698c7446aead",
+      "standardized_metrics_sha256": "e67cc9f1fc2b99f67daa383563dbee9591918e0ae0154b95962391d9a8226ded"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -437,8 +437,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "a2d0dbcc79e9d52cc859edc6ea80e82346107e70523e867cce3278d8d0c1b6b4",
-      "standardized_metrics_sha256": "2cee4d4372f3d8c2386ab166bc468a63237b265a9fa676cea21fcb88bd28d268"
+      "scorecard_sha256": "660488b179ebd44c9c15cacfa4a272e52ad18d954464c1784957a9dbae290e45",
+      "standardized_metrics_sha256": "94f98eca090bc3e5ff325f7786a987d6d864e55db28a91853723792a48c74a95"
     },
     {
       "artifact_categories": "checkpoints,data,metrics,plots,posteriors,predictions",
@@ -457,8 +457,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "f74e2fafc0ba36c9dbff0017c2671d2e1a72abc9196b2ad42bfb829200f70a97",
-      "standardized_metrics_sha256": "299920f0d0d36fb10eac96c79ab6541af26d61316a279ae83a706dc983cfe26f"
+      "scorecard_sha256": "61e14b6ed21690f7a1b4dcd4600881569d6044c06dcd05067f7c9f9ccd57294e",
+      "standardized_metrics_sha256": "beda2f4c3ded8757184aea08f20ccb4bd105c2b52151f9c23de18b391927e64d"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -477,8 +477,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "b030c808f6bd7c679359b4719849127f7473b0ad51c9a3cc79de696c1572ad86",
-      "standardized_metrics_sha256": "c15ef029291b1b5b78d1feda9a1fe6785180e77c8656fb290613c6760ea6f052"
+      "scorecard_sha256": "ee35173fbc5f0b5d0fdc005c46a04b37f4bd3c87cec12b8d5ce0a6f808070cc1",
+      "standardized_metrics_sha256": "82700c082f340c44a1b6862bf446fa02b00ae0d206747aa2eaf4b733520ea72c"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -497,8 +497,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "diagnostic",
       "scope": "multivariate",
-      "scorecard_sha256": "fa1c8580c13485542feb5112afb4d6848d51341130d97acc364cbbdb7ef7ef4a",
-      "standardized_metrics_sha256": "b2cb8255836a2228da411942d67618940dc85fcb7ca15279c06fed523f22639a"
+      "scorecard_sha256": "08d3d7d546f053ebd6ce93a8a1dd9e0df7a052e452547ec45f9073d43df071e0",
+      "standardized_metrics_sha256": "e37b4f32afdf6d43a84e8500ca8e4e0cc24013f10eae4a146442e863c955f143"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -517,8 +517,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "diagnostic",
       "scope": "multivariate",
-      "scorecard_sha256": "3daf0148b12a660183758167c6af4a4f64fce21ccacace138977340948551c4e",
-      "standardized_metrics_sha256": "cc769d818f63cd7d373a91c0f85bb428e5baac344d8aaad204dc9deb4e56291d"
+      "scorecard_sha256": "4c67ec634f6de29e06cd6f548e51dbb2fcafb403ebfc2764204d980edb6e2f7f",
+      "standardized_metrics_sha256": "046c79aefc36121c80af6f409df008215d8cb95980404625cfb840e4a4c11656"
     },
     {
       "artifact_categories": "checkpoints,metrics,plots,posteriors,predictions",
@@ -537,8 +537,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "diagnostic",
       "scope": "multivariate",
-      "scorecard_sha256": "b32861b73b61324df6135d125e5054c24b52f6a17376883ca5cf304cce4f55db",
-      "standardized_metrics_sha256": "c48b6574de37e9e82c066b1b68712732520c5f913ec54421e139036d703ef90a"
+      "scorecard_sha256": "832f712bd7c70b774e57b744fde5833028d191fd942e2bd61473be86b49ce0fc",
+      "standardized_metrics_sha256": "c84ff569d2c3991e48ff3dd8aee3ceaad4a63b0d3fdb3407bad5ce010c75fc60"
     },
     {
       "artifact_categories": "checkpoints,logs,metrics,other,plots,posteriors,predictions",
@@ -557,8 +557,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "invalid",
       "scope": "multivariate",
-      "scorecard_sha256": "dc2e0ed056ab73e5269c26e3efc2a84155581200c83707d5fb99181ca2afa509",
-      "standardized_metrics_sha256": "7d156247f7908972da46cd54d0af806735cc30e86f5ef6967b1998f8a35d29ff"
+      "scorecard_sha256": "77beaf139a4405fa432589f2d37692f8f014bc06e22d0684d418175e9812ea70",
+      "standardized_metrics_sha256": "3686418d1e7fe11d2b972383da1ddeac6be6f7aeda8e29b461e3ef0dd877a9f2"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,posteriors,simulations",
@@ -577,8 +577,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "afe5dfafce90b8478ecad108cf5645e72aa7c5ad836629151088f566be7cdbab",
-      "standardized_metrics_sha256": "1b69a48402789618e7646136285f5670cc24b5f82cc66044afe92387790f0eca"
+      "scorecard_sha256": "2ba128b335da44bc16fe9b65ef117abb77d2c19b5651c956f353112fefda1a4e",
+      "standardized_metrics_sha256": "2a5875c7d18c890fcb70aeb9408772f6b7315ed5102213f0dec5524d61376705"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,posteriors,predictions",
@@ -597,8 +597,8 @@
       "runnable_stages": "all",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "7416981d9f2ea4af3525f0b90a20956ee2ad2d8fc40ce35dadf2de20d6467fcb",
-      "standardized_metrics_sha256": "c54dc6d6de65105be88325f7874340df013481ba82b14302ca7cbfcd079b9c42"
+      "scorecard_sha256": "ab3ebcb417041a79979279d7183cd3c002740c47aa997f28c68a6b76255bdda4",
+      "standardized_metrics_sha256": "618583d1cf168946ec9dff576f14417e803ba1141cf03b5c0e8b53a48f08edd5"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -617,8 +617,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "c50cdb9f4050ad74271e797a2dc105e455e4dca6507432dfb51b4c8335bba0c0",
-      "standardized_metrics_sha256": "8ca36eda6c977a258ef122c6e72e3507de6a484a40e3d06838539c114f93cc62"
+      "scorecard_sha256": "f91a26fd5b5eba096828eaa3dcf6171234549d6a8535c066d79fe0f3835e6d7e",
+      "standardized_metrics_sha256": "67752c0db8bec2f3833e7cc81de95914f54247b3f1db3ea565bfd72ab2b9d7e9"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -637,8 +637,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "959a368b097badecdf150df745aa643608d0106ae7075f4f4209814875376f8d",
-      "standardized_metrics_sha256": "da3f718ada7a26366cfcd0fd2261471e9fff414be19f63596a4bc0e2d6c08463"
+      "scorecard_sha256": "5a88023ae88c519b129d59094d2984e8fc08917dd33da3c3f0f990298db10d2e",
+      "standardized_metrics_sha256": "1e058c0276e30d36ee544ef1b4c80c52e8333a0c2fb7bbcca57d8abf0d679451"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -657,8 +657,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "148aeddf4512098559d847cae9a029b461ee410a14047b83c8ecb1b524d3e8d1",
-      "standardized_metrics_sha256": "ab83aaca712213d3b753d72aee28507b3d6b487b63782ad816723327c8a05df6"
+      "scorecard_sha256": "9af1092cedec1aa88c67c1b15ed3d8bbcebd3b502529c53acb6e27d470810892",
+      "standardized_metrics_sha256": "1999cfa66afc4ceb1be5323c343bded01aeea2892e4d0431e234e283b7ece45e"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -677,8 +677,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "6468f95ef5d93ff44104d052d68637afb444c1e5c4ea12a3403980aba5c57be3",
-      "standardized_metrics_sha256": "27199ce7550ab4912ecd933694b86c323e0cc45bc5012b9dcb81d17417d627d8"
+      "scorecard_sha256": "68f09e32526568607292aef4030a0cccda666562fcc8f1e27bb07e0aa7b1e080",
+      "standardized_metrics_sha256": "f0dc9b41c9c7df79a19f9ce5a320158b474fc6fde14030867f4b529b6b2e78d3"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -697,8 +697,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "94e2f59eed847b55e0b3970b3d128a8733593ec81e14ea6950c3d9d0aac8db33",
-      "standardized_metrics_sha256": "30ba03ea9587a60e5c3c6135464b726e7f54a3139163ba26e487341c71c565b7"
+      "scorecard_sha256": "fc259587b910df02d2555d399e04a79bcceeefeadd0e0fdffcec514a2853aac1",
+      "standardized_metrics_sha256": "589d69d6090ce4297807f0dc09247881101dadf84a2d0727d241735439f02172"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors",
@@ -717,8 +717,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "160d145fe3cea4b454344d4e8d209050c27ebd5b198c84f73fcf38d97895fcba",
-      "standardized_metrics_sha256": "7dc70fffa47dc24d2eae6b29256e9106d721fb70ca6cc4e9c15c3c4fbaf862cb"
+      "scorecard_sha256": "b6c6a6d733ff39422f820c5f2c47ffe0c93a37f52cf5bfc3ca092b0ff91ba985",
+      "standardized_metrics_sha256": "53f2f08bb4a51fe969568afe9646883442c1f116dea172bc547002d067a36ebe"
     },
     {
       "artifact_categories": "checkpoints,data,metadata,metrics,plots,posteriors",
@@ -737,8 +737,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "192aa77c66ac4bb1f3165f9cf3f077034210c809fd9791f66c120e4c09f022bf",
-      "standardized_metrics_sha256": "09a4aec595b7850114ecef45f8a9986ddb24b9a075cb40d1ee8316ca4af00ebb"
+      "scorecard_sha256": "2c1e9c70fe0b0142ce2cb2a9e4ec9c760ea547658640cf5a3da0d594d4179ccc",
+      "standardized_metrics_sha256": "3bfaa5ae0c84b99a71acd1bc47a167e07698aa705f1fd84486cd4dee10a1e855"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -757,8 +757,8 @@
       "runnable_stages": "all",
       "scientific_status": "exploratory",
       "scope": "univariate",
-      "scorecard_sha256": "d6de56528bf620619b00b6353349221bde9cf38de80a537bbbdb7a18a1e2f8a5",
-      "standardized_metrics_sha256": "5b990fa12cb876a0074bc35a53e2fb4e1a6ddea3bb5d67159197ddb247389a32"
+      "scorecard_sha256": "2c2002a0efe18508f4e1de199c39336a48c955ef266574ea72bdb4c3844c0d01",
+      "standardized_metrics_sha256": "8b94442847d89b16a93b6c28823db24756f213164b6e95804c65ccb1a6f41d55"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -777,8 +777,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "04533fc1fb226e7e8a4a5d59970af07aac7c85a8012c5f64acde8040f3305d92",
-      "standardized_metrics_sha256": "ee932273e4dab32b472f8db82da150839e2e071dfce63f59ef8c9dbe556bd39c"
+      "scorecard_sha256": "2d5e8f2c4048c991c631d2e34f5cf0ace03e5e5138cf243c8c382e200d65588d",
+      "standardized_metrics_sha256": "2c967e01e2d6fed9d4478606b30fb7d9d4dd39af8f5b4ac923bdb66afe5ae51c"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -797,8 +797,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "986afb043bc67e38bc1d119e448ea2f1a471be0e30d74db9c08e4b23a1f64165",
-      "standardized_metrics_sha256": "7b423f390558a3206cbd16ca584b3696dd2ca583f47713b60dc54ac62529b2f2"
+      "scorecard_sha256": "d6c6ab1a856709d8c94262ddc6d2df43c5e93eb8332e4705a24955e936e380ad",
+      "standardized_metrics_sha256": "209daf2a4bdc5ca052fdd3606539ba297c9cb8ee648f5a6d5720ffbd04a78e93"
     },
     {
       "artifact_categories": "checkpoints,logs,metadata,metrics,plots,posteriors,simulations",
@@ -817,8 +817,8 @@
       "runnable_stages": "all",
       "scientific_status": "rejected",
       "scope": "univariate",
-      "scorecard_sha256": "d3a9ec8563fa66052f356bfacbea5a37f437c4531aab0ce9f73f94644e0e140c",
-      "standardized_metrics_sha256": "f2283a8188a91c2ef562630dfe0bd677b658db73d24ae3d3a76b0f415e5cd9b5"
+      "scorecard_sha256": "0772f5b63750b990e7a4ffc7fc8999b75dff08ccc0f1361c516fd146d5eb28cc",
+      "standardized_metrics_sha256": "8d3b07dec1fd077694e0a2f5ee50f23dd5f2175f35a7d2332b19cfa1f1e0e243"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -837,8 +837,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "2c68798db250991bc00e4212101d9b92b18d4101a8fb75f82b9e1a1d6bdbc61f",
-      "standardized_metrics_sha256": "2afdd1fb9b573f3d7fe60072251af48ba0aac34abbde536c57b69ae3be5c742c"
+      "scorecard_sha256": "787c433054457b3056fb751940d9207252046718fa57473ce525099108310075",
+      "standardized_metrics_sha256": "80abf878c8bf850da1cc648f95f481288d87d88afbb7fa96b83af04d04cc72ac"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -857,8 +857,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "af3cc9ab760ba2c5dd637850e68ddc22290212286f514d3fdc8eab7bcd6de342",
-      "standardized_metrics_sha256": "c1748dd469ec283ae152958d9f799e01dca8c15f6a8dbcf8abfef1d5236237ff"
+      "scorecard_sha256": "29d5bc561c8343fa5f05e5feccab7b582943cded3463ab6041850028818c9d30",
+      "standardized_metrics_sha256": "e9d6e863f320d7a8b8a1caf0e8fa7d776c68def95d75a18ebdccbf222f627a95"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -877,8 +877,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "a624910024111cc7dac7edec2508737e69f0b048b7675434b0cd03b5d07916d0",
-      "standardized_metrics_sha256": "1cd4428616c24ef1e960c8b316fba0ffcf8fd736a9e074d40dcff54d132db01e"
+      "scorecard_sha256": "b13384041634aa5d7de949c3c6b6300becb9a9a04cf84e9be66a458089f75ea8",
+      "standardized_metrics_sha256": "116fbb2b5a3e1b75a196c17c227c1599d960a67e785732867c3f0db4e582e4d9"
     },
     {
       "artifact_categories": "checkpoints,metadata,metrics,plots,posteriors,simulations",
@@ -897,8 +897,8 @@
       "runnable_stages": "all,bank,evaluate,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "f72e729ded46ef2d5f1acc372d27733c378e5aa482157d5d2362659bcaf04178",
-      "standardized_metrics_sha256": "e1e4688d9b6c6bde908abdb2f1af37e770076e251305757da4f4fd1e82ce89c9"
+      "scorecard_sha256": "f4a2d1960a022fb45be25597a454aaf50e7dfc9d11580f0f1d7393e8aa270691",
+      "standardized_metrics_sha256": "cdeed81f1cdc95c5c1f73bf732060287c56c1eb953c3bc9f9bb2c9f31c92780b"
     },
     {
       "artifact_categories": "checkpoints,data,metadata,metrics,plots,posteriors",
@@ -917,8 +917,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "62ff231730d134ec656f957092296a6342526b0009bc322896c2227fcf1168c1",
-      "standardized_metrics_sha256": "c29fedded3f8e7879b46420bfdc658aa4c660a75b13c3d3ee9d6e5ac99d125f5"
+      "scorecard_sha256": "33929a230a06cdd6ef7ce10ae2ba14c7571c681a0ed4923972c97a344f633024",
+      "standardized_metrics_sha256": "ea797f44b9f9cc94d9ccbd286784988f13c306c652258c3fa8cca780c562f643"
     },
     {
       "artifact_categories": "checkpoints,data,logs,metadata,metrics,plots,posteriors",
@@ -937,8 +937,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "bc9f5f24c5f04613b8b9d8748f1b5a11be1dc9c77fc05d6b6efebbbe8af45c10",
-      "standardized_metrics_sha256": "0932ca42dbd1f2061116f262b1235b8c7f80692c26e9aa589398848b03e00715"
+      "scorecard_sha256": "8df5dd44546e950fef72834bfd80e863a4144843bffb7eb84fa3ed9f41986f1e",
+      "standardized_metrics_sha256": "a51ea6b2bb0d92c27b57a3c27d88688a33e361f84c719a2084e5282e6aa4b28e"
     },
     {
       "artifact_categories": "checkpoints,data,metadata,metrics,plots,posteriors",
@@ -957,8 +957,8 @@
       "runnable_stages": "all,bank,train",
       "scientific_status": "rejected",
       "scope": "multivariate",
-      "scorecard_sha256": "ed1f4cc9e95320e8478d1978abbd53618d23913a69c9057301fdfaeaaa1d5c1f",
-      "standardized_metrics_sha256": "f44ca3abdc21e218e18efc9624c84b984d303ebfd1eb4d8b856bba7c5a47949b"
+      "scorecard_sha256": "20a0f182856573baf8ad88aeaec36bcc179f1afe7eeb595762ffc740ae21ad1e",
+      "standardized_metrics_sha256": "81bb736f7543c74e5377570ef948400438d4cc43398726ba24b923b32af948f0"
     }
   ],
   "summary": {
@@ -967,7 +967,7 @@
     "models": 48,
     "passed": 48,
     "preserved_artifact_links": 2060,
-    "registry_sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907",
+    "registry_sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105",
     "schema_version": 1,
     "unique_preserved_sources": 2060
   }

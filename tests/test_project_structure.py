@@ -52,6 +52,29 @@ class ProjectStructureTests(unittest.TestCase):
             {row["model_id"] for row in rows}, set(load_registry()["by_id"]))
         self.assertFalse(any(row["metric_source"] == "not available" for row in rows))
 
+        abc = next(row for row in rows if row["model_id"] == "abc_smc")
+        self.assertEqual(abc["metric_source"], "standardized predictive re-evaluation")
+        self.assertEqual(abc["comparison_eligible"], "True")
+        self.assertEqual(abc["evaluation_protocol"], "mortality-v2-nonempty-polygons")
+        self.assertEqual(int(float(abc["event_n"])), 57)
+        self.assertEqual(int(float(abc["polygon_n"])), 579)
+        self.assertEqual(int(float(abc["structurally_empty_polygons"])), 70)
+        self.assertIn("displacement", abc["conditioning_outcomes"])
+
+        comparable = [row for row in rows if row["comparison_eligible"] == "True"]
+        self.assertGreater(len(comparable), 1)
+        self.assertEqual({row["evaluation_seed"] for row in comparable}, {"20260821"})
+        self.assertEqual(
+            {row["evaluation_protocol"] for row in comparable},
+            {"mortality-v2-nonempty-polygons"},
+        )
+        self.assertEqual({int(float(row["event_n"])) for row in comparable}, {57})
+        self.assertEqual({int(float(row["polygon_n"])) for row in comparable}, {579})
+        self.assertEqual(
+            {int(float(row["structurally_empty_polygons"])) for row in comparable},
+            {70},
+        )
+
     def test_reproduction_audit_and_per_model_provenance_are_complete(self):
         path = PROJECT_ROOT / "outputs" / "comparison" / "reproduction_audit.csv"
         with path.open(newline="") as stream:

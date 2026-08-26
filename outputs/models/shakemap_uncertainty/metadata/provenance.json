@@ -91,7 +91,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -140,11 +140,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/shakemap_uncertainty/metrics/standardized_metrics.csv",
-      "sha256": "09a4aec595b7850114ecef45f8a9986ddb24b9a075cb40d1ee8316ca4af00ebb"
+      "sha256": "3bfaa5ae0c84b99a71acd1bc47a167e07698aa705f1fd84486cd4dee10a1e855"
     },
     "standardized_scorecard": {
       "path": "outputs/models/shakemap_uncertainty/plots/standardized/scorecard.png",
-      "sha256": "192aa77c66ac4bb1f3165f9cf3f077034210c809fd9791f66c120e4c09f022bf"
+      "sha256": "2c1e9c70fe0b0142ce2cb2a9e4ec9c760ea547658640cf5a3da0d594d4179ccc"
     }
   },
   "verification": {

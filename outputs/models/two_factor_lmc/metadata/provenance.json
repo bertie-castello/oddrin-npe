@@ -245,7 +245,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -318,11 +318,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/two_factor_lmc/metrics/standardized_metrics.csv",
-      "sha256": "e1e4688d9b6c6bde908abdb2f1af37e770076e251305757da4f4fd1e82ce89c9"
+      "sha256": "cdeed81f1cdc95c5c1f73bf732060287c56c1eb953c3bc9f9bb2c9f31c92780b"
     },
     "standardized_scorecard": {
       "path": "outputs/models/two_factor_lmc/plots/standardized/scorecard.png",
-      "sha256": "f72e729ded46ef2d5f1acc372d27733c378e5aa482157d5d2362659bcaf04178"
+      "sha256": "f4a2d1960a022fb45be25597a454aaf50e7dfc9d11580f0f1d7393e8aa270691"
     }
   },
   "verification": {

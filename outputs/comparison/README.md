@@ -7,6 +7,16 @@ held-out split and `log(y+10)` scale. Older runs without compatible predictive
 arrays retain their common historical scores or frozen current-split gate
 metrics, with `metric_source` and `source_artifacts` identifying provenance.
 
+Rows with `comparison_eligible=true` are the only like-for-like headline
+comparison: they use evaluation protocol `mortality-v2-nonempty-polygons`, the
+same 57 held-out event totals, and the same 579 structurally non-empty held-out
+polygons. The comparison plots use only these rows. In particular, the ABC-SMC
+row is regenerated from `data/reference/abc_smc_reference.rds` through the
+fixed public Python mortality simulator; it is not copied from the older table
+whose 649-polygon average included 70 structurally empty polygons. The ABC-SMC
+posterior was conditioned jointly on mortality, displacement and building
+damage, although the table scores its mortality marginal.
+
 Supporting tables:
 
 - `metric_definitions.csv`: definition and optimization direction of every

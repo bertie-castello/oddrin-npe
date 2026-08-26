@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from scripts.evaluate_models import _prediction_candidates  # noqa: E402
-from oddrin_npe.core.config import COMPARISON_DIR, OUTPUT_DIR  # noqa: E402
+from oddrin_npe.core.config import ABCSMC_FILE, COMPARISON_DIR, OUTPUT_DIR  # noqa: E402
 from oddrin_npe.core.model_registry import load_registry, model_output_dir  # noqa: E402
 
 
@@ -31,6 +31,14 @@ def _command_target(command: list[str]) -> Path | None:
 def _prediction_files(model: dict) -> list[Path]:
     prediction = model.get("prediction") or {}
     files: list[Path] = []
+    if prediction.get("abc_smc_reference"):
+        if ABCSMC_FILE.is_file():
+            files.append(ABCSMC_FILE)
+        files.extend(
+            model_output_dir(model["id"]).glob(
+                "raw/abc_smc_mortality_predictive_*.pt"
+            )
+        )
     for key in ("counts_glob", "total", "polygon"):
         specification = prediction.get(key)
         if not specification:

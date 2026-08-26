@@ -379,7 +379,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -436,11 +436,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/multivariate_rnpe/metrics/standardized_metrics.csv",
-      "sha256": "7d156247f7908972da46cd54d0af806735cc30e86f5ef6967b1998f8a35d29ff"
+      "sha256": "3686418d1e7fe11d2b972383da1ddeac6be6f7aeda8e29b461e3ef0dd877a9f2"
     },
     "standardized_scorecard": {
       "path": "outputs/models/multivariate_rnpe/plots/standardized/scorecard.png",
-      "sha256": "dc2e0ed056ab73e5269c26e3efc2a84155581200c83707d5fb99181ca2afa509"
+      "sha256": "77beaf139a4405fa432589f2d37692f8f014bc06e22d0684d418175e9812ea70"
     }
   },
   "verification": {

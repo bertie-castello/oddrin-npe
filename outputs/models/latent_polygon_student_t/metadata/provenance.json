@@ -196,7 +196,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -221,11 +221,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/latent_polygon_student_t/metrics/standardized_metrics.csv",
-      "sha256": "db71952863141cd2ee43983ec8184956a5e60fd0e8f4553016b70e6f1b7bd10f"
+      "sha256": "3a8e32646da5d19ee79a098b5cbf67b0dab87e25a562fa8a9a173ad3c2f0d296"
     },
     "standardized_scorecard": {
       "path": "outputs/models/latent_polygon_student_t/plots/standardized/scorecard.png",
-      "sha256": "80caf651bba835f1cccc01f50b768f9e64f27d3a9cc98f15340779f89ba381c7"
+      "sha256": "2065d819dbd8104dcc4dee2fe0f91ab9a32247e7b9259f862c4a20c89ebe63f8"
     }
   },
   "verification": {

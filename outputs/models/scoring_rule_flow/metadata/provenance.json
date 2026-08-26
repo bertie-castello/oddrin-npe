@@ -76,7 +76,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -121,11 +121,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/scoring_rule_flow/metrics/standardized_metrics.csv",
-      "sha256": "2cee4d4372f3d8c2386ab166bc468a63237b265a9fa676cea21fcb88bd28d268"
+      "sha256": "94f98eca090bc3e5ff325f7786a987d6d864e55db28a91853723792a48c74a95"
     },
     "standardized_scorecard": {
       "path": "outputs/models/scoring_rule_flow/plots/standardized/scorecard.png",
-      "sha256": "a2d0dbcc79e9d52cc859edc6ea80e82346107e70523e867cce3278d8d0c1b6b4"
+      "sha256": "660488b179ebd44c9c15cacfa4a272e52ad18d954464c1784957a9dbae290e45"
     }
   },
   "verification": {

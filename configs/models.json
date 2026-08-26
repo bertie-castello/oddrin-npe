@@ -17,7 +17,14 @@
         "commit": "8f58ffb4216ae0b24787f296363d7711518d2229",
         "entrypoint": "RCode/HPC_Main_ABCSMC.R"
       },
-      "notes": "Scoring-rule ABC-SMC reference from the ODDRIN thesis."
+      "prediction": {
+        "abc_smc_reference": {
+          "posterior_draws": 1000,
+          "posterior_seed": 0,
+          "predictive_seed": 99
+        }
+      },
+      "notes": "Joint mortality, displacement, and building-damage ABC-SMC posterior from the ODDRIN thesis; the comparison row scores its mortality marginal with the common fixed Python simulator."
     },
     {
       "id": "gaussian_npe",

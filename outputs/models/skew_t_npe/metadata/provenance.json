@@ -125,7 +125,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -144,11 +144,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/skew_t_npe/metrics/standardized_metrics.csv",
-      "sha256": "bd12a20d0fd97bb4e759039ba8cf0f72802ea52cb6d38e04944304b388212360"
+      "sha256": "6dab514c19e50361588c63b16d3fdab14e363dd917868f6bbfc57c0800b04842"
     },
     "standardized_scorecard": {
       "path": "outputs/models/skew_t_npe/plots/standardized/scorecard.png",
-      "sha256": "775e70eae574ddfded484d8bca1ad1086f34a0ae0fe98db96245750ea9b654f8"
+      "sha256": "bdae0308cae684b3f8cd4c7af244eb4098bdf199587f224ad369d73d2616be5a"
     }
   },
   "verification": {

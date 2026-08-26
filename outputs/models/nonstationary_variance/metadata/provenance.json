@@ -141,7 +141,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -190,11 +190,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/nonstationary_variance/metrics/standardized_metrics.csv",
-      "sha256": "27199ce7550ab4912ecd933694b86c323e0cc45bc5012b9dcb81d17417d627d8"
+      "sha256": "f0dc9b41c9c7df79a19f9ce5a320158b474fc6fde14030867f4b529b6b2e78d3"
     },
     "standardized_scorecard": {
       "path": "outputs/models/nonstationary_variance/plots/standardized/scorecard.png",
-      "sha256": "6468f95ef5d93ff44104d052d68637afb444c1e5c4ea12a3403980aba5c57be3"
+      "sha256": "68f09e32526568607292aef4030a0cccda666562fcc8f1e27bb07e0aa7b1e080"
     }
   },
   "verification": {

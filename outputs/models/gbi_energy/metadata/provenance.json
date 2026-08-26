@@ -138,7 +138,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -191,11 +191,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/gbi_energy/metrics/standardized_metrics.csv",
-      "sha256": "6120f02feaaad63803412f2c8a13205056c6a9f37948d70c4842ca82a39ea817"
+      "sha256": "e67cc9f1fc2b99f67daa383563dbee9591918e0ae0154b95962391d9a8226ded"
     },
     "standardized_scorecard": {
       "path": "outputs/models/gbi_energy/plots/standardized/scorecard.png",
-      "sha256": "30fd5608646ede02c9db3a8990574580d32e9fd3a886b21c4e923c78a3cd98db"
+      "sha256": "0046b377b249cd9ece29cda3d1664239c532a43bd6772bce5a74698c7446aead"
     }
   },
   "verification": {

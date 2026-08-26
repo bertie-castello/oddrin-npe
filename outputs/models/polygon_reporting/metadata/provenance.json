@@ -785,7 +785,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -834,11 +834,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/polygon_reporting/metrics/standardized_metrics.csv",
-      "sha256": "30ba03ea9587a60e5c3c6135464b726e7f54a3139163ba26e487341c71c565b7"
+      "sha256": "589d69d6090ce4297807f0dc09247881101dadf84a2d0727d241735439f02172"
     },
     "standardized_scorecard": {
       "path": "outputs/models/polygon_reporting/plots/standardized/scorecard.png",
-      "sha256": "94e2f59eed847b55e0b3970b3d128a8733593ec81e14ea6950c3d9d0aac8db33"
+      "sha256": "fc259587b910df02d2555d399e04a79bcceeefeadd0e0fdffcec514a2853aac1"
     }
   },
   "verification": {

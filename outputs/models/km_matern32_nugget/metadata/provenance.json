@@ -245,7 +245,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -263,11 +263,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/km_matern32_nugget/metrics/standardized_metrics.csv",
-      "sha256": "7b423f390558a3206cbd16ca584b3696dd2ca583f47713b60dc54ac62529b2f2"
+      "sha256": "209daf2a4bdc5ca052fdd3606539ba297c9cb8ee648f5a6d5720ffbd04a78e93"
     },
     "standardized_scorecard": {
       "path": "outputs/models/km_matern32_nugget/plots/standardized/scorecard.png",
-      "sha256": "986afb043bc67e38bc1d119e448ea2f1a471be0e30d74db9c08e4b23a1f64165"
+      "sha256": "d6c6ab1a856709d8c94262ddc6d2df43c5e93eb8332e4705a24955e936e380ad"
     }
   },
   "verification": {

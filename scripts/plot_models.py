@@ -42,11 +42,24 @@ def _legend_handles(statuses, *, include_scope: bool = False):
     if include_scope:
         handles.extend([
             Line2D([0], [0], marker="o", linestyle="", color="#555555",
-                   label="Univariate/reference"),
+                   label="Mortality-only conditioning"),
             Line2D([0], [0], marker="s", linestyle="", color="#555555",
-                   label="Multivariate"),
+                   label="Joint three-impact conditioning"),
         ])
     return handles
+
+
+def _comparison_eligible(frame: pd.DataFrame) -> pd.DataFrame:
+    """Keep only rows produced by the current common predictive protocol."""
+    if "comparison_eligible" not in frame:
+        return frame.iloc[0:0].copy()
+    eligible = frame["comparison_eligible"].astype(str).str.lower().eq("true")
+    return frame.loc[eligible].copy()
+
+
+def _conditioning_marker(row: pd.Series) -> str:
+    outcomes = str(row.get("conditioning_outcomes", "mortality"))
+    return "s" if "+" in outcomes else "o"
 
 
 def _counts(log_values: np.ndarray) -> np.ndarray:
@@ -60,13 +73,15 @@ def _pseudo_log(counts: np.ndarray) -> np.ndarray:
 def _comparison_plots(frame: pd.DataFrame) -> None:
     plot_dir = COMPARISON_DIR / "plots"
     plot_dir.mkdir(parents=True, exist_ok=True)
-    scored = frame.dropna(subset=["event_crps", "polygon_crps"]).copy()
+    scored = _comparison_eligible(frame).dropna(
+        subset=["event_crps", "polygon_crps"]
+    )
     scored = scored.sort_values(["event_crps", "polygon_crps"]).head(32)
 
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.8))
     for ax in axes:
         for _, row in scored.iterrows():
-            marker = "s" if row["scope"] == "multivariate" else "o"
+            marker = _conditioning_marker(row)
             ax.scatter(
                 row["event_crps"], row["polygon_crps"], marker=marker, s=55,
                 color=COLORS.get(row["status"], "#777777"), alpha=0.9,
@@ -74,7 +89,7 @@ def _comparison_plots(frame: pd.DataFrame) -> None:
         ax.set_xlabel("Event-total CRPS")
         ax.grid(alpha=0.2)
     axes[0].set_ylabel("Polygon CRPS")
-    axes[0].set_title("All scored models")
+    axes[0].set_title("Standardized comparable models")
     axes[1].set_title("Competitive region")
     axes[1].set_xlim(0.305, 0.405)
     axes[1].set_ylim(0.052, 0.085)
@@ -88,7 +103,11 @@ def _comparison_plots(frame: pd.DataFrame) -> None:
                 xytext=label_offsets.get(row["model_id"], (5, 5)),
                 textcoords="offset points", fontsize=8,
             )
-    fig.suptitle("Mortality predictive accuracy on log(y+10)", y=0.98)
+    fig.suptitle(
+        "Mortality predictive accuracy on log(y+10)\n"
+        "Common held-out events and structurally non-empty polygon mask",
+        y=0.99,
+    )
     fig.legend(
         handles=_legend_handles(scored["status"], include_scope=True),
         loc="lower center", ncol=5, fontsize=8, frameon=False)
@@ -96,7 +115,9 @@ def _comparison_plots(frame: pd.DataFrame) -> None:
     fig.savefig(plot_dir / "crps_frontier.png", dpi=180)
     plt.close(fig)
 
-    coverage = frame.dropna(subset=["event_coverage90", "polygon_coverage90"]).copy()
+    coverage = _comparison_eligible(frame).dropna(
+        subset=["event_coverage90", "polygon_coverage90"]
+    )
     coverage = coverage.sort_values("event_crps").head(28)
     y = np.arange(len(coverage))
     fig, ax = plt.subplots(figsize=(10, max(6, 0.3 * len(coverage))))
@@ -114,7 +135,9 @@ def _comparison_plots(frame: pd.DataFrame) -> None:
     fig.savefig(plot_dir / "coverage90.png", dpi=180)
     plt.close(fig)
 
-    budget = frame.dropna(subset=["budget_fraction_of_abc", "event_crps"]).copy()
+    budget = _comparison_eligible(frame).dropna(
+        subset=["budget_fraction_of_abc", "event_crps"]
+    )
     fig, ax = plt.subplots(figsize=(9, 5.5))
     for _, row in budget.iterrows():
         ax.scatter(
@@ -295,7 +318,8 @@ def _scorecard(model: dict, row: pd.Series) -> None:
         f"Scope: {model['scope']}   •   Status: {model['status']}   •   "
         f"Parameters: {model.get('n_parameters', 'not recorded')}   •   "
         f"Budget/ABC: {'—' if budget is None else f'{budget:.2%}'}\n"
-        f"Metric source: {row.get('metric_source', 'not recorded')}"
+        f"Metric source: {row.get('metric_source', 'not recorded')}\n"
+        f"Protocol: {row.get('evaluation_protocol', 'not recorded')}"
     )
     fig.suptitle(model["label"], fontsize=16, fontweight="bold", y=0.98)
     fig.text(0.5, 0.02, metadata, ha="center", va="bottom", fontsize=9,

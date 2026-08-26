@@ -785,7 +785,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -834,11 +834,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/mortality_nugget/metrics/standardized_metrics.csv",
-      "sha256": "8ca36eda6c977a258ef122c6e72e3507de6a484a40e3d06838539c114f93cc62"
+      "sha256": "67752c0db8bec2f3833e7cc81de95914f54247b3f1db3ea565bfd72ab2b9d7e9"
     },
     "standardized_scorecard": {
       "path": "outputs/models/mortality_nugget/plots/standardized/scorecard.png",
-      "sha256": "c50cdb9f4050ad74271e797a2dc105e455e4dca6507432dfb51b4c8335bba0c0"
+      "sha256": "f91a26fd5b5eba096828eaa3dcf6171234549d6a8535c066d79fe0f3835e6d7e"
     }
   },
   "verification": {

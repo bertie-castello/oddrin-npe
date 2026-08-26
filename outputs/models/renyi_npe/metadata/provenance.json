@@ -1007,7 +1007,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commands": {
@@ -1060,11 +1060,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/renyi_npe/metrics/standardized_metrics.csv",
-      "sha256": "c15ef029291b1b5b78d1feda9a1fe6785180e77c8656fb290613c6760ea6f052"
+      "sha256": "82700c082f340c44a1b6862bf446fa02b00ae0d206747aa2eaf4b733520ea72c"
     },
     "standardized_scorecard": {
       "path": "outputs/models/renyi_npe/plots/standardized/scorecard.png",
-      "sha256": "b030c808f6bd7c679359b4719849127f7473b0ad51c9a3cc79de696c1572ad86"
+      "sha256": "ee35173fbc5f0b5d0fdc005c46a04b37f4bd3c87cec12b8d5ce0a6f808070cc1"
     }
   },
   "verification": {

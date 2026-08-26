@@ -5,7 +5,7 @@
     "id": "abc_smc",
     "label": "ABC-SMC reference",
     "n_parameters": 19,
-    "notes": "Scoring-rule ABC-SMC reference from the ODDRIN thesis.",
+    "notes": "Joint mortality, displacement, and building-damage ABC-SMC posterior from the ODDRIN thesis; the comparison row scores its mortality marginal with the common fixed Python simulator.",
     "scope": "reference",
     "simulation_budget": 2500000,
     "status": "reference"
@@ -43,7 +43,7 @@
   },
   "registry": {
     "path": "configs/models.json",
-    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+    "sha256": "45f9230f546c36b6a8f1adae3bb55449ea5c5ed0f789b21a60ef0d3e7dd9e105"
   },
   "reproduction": {
     "commit": "8f58ffb4216ae0b24787f296363d7711518d2229",
@@ -55,11 +55,11 @@
   "standardized_evidence": {
     "standardized_metrics": {
       "path": "outputs/models/abc_smc/metrics/standardized_metrics.csv",
-      "sha256": "1f5737b62b2fae3fb7e60ad7d33f038d30d53118505fcc0ff707315b6b2ea92a"
+      "sha256": "fe8ab56153db6a41b7c03e052422ce22f3c9098e9b8d26953ac0ba594cca715f"
     },
     "standardized_scorecard": {
       "path": "outputs/models/abc_smc/plots/standardized/scorecard.png",
-      "sha256": "d4a27fd8733ea6526e2375a93a09b71e92e2710d454a7abc67f5e836a7ce0665"
+      "sha256": "585039ddcff8c2fb4bd0aadb6d01ad0daa51746ba7cfbc78b976417d9dd1d269"
     }
   },
   "verification": {

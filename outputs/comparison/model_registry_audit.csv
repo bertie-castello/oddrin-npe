@@ -1,5 +1,5 @@
 model_id,scope,scientific_status,runner_contract,runnable_stages,implementation,implementation_exists,command_targets_exist,reproduction_contract_valid,prediction_declared,prediction_artifacts_found,prediction_artifacts_available,comparison_rows,metric_source,indexed_artifacts,provenance_available,provenance_status,model_directory_exists,audit_status
-abc_smc,reference,reference,upstream-reference,,,True,True,True,False,0,True,1,legacy common comparison,3,True,PASS,True,PASS
+abc_smc,reference,reference,upstream-reference,,,True,True,True,True,2,True,1,standardized predictive re-evaluation,3,True,PASS,True,PASS
 gaussian_npe,univariate,baseline,runnable,"all,bank,train",legacy/phase2_train.py,True,True,True,True,2,True,1,standardized predictive re-evaluation,31,True,PASS,True,PASS
 total_only_npe,univariate,diagnostic,runnable,"all,train",legacy/phase2_train.py,True,True,True,False,0,True,1,legacy common comparison,8,True,PASS,True,PASS
 student_t_npe,univariate,selected,runnable,"all,train",legacy/phase2_student.py,True,True,True,True,4,True,1,standardized predictive re-evaluation,71,True,PASS,True,PASS

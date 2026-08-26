@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import glob
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -18,12 +19,14 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from oddrin_npe.core.config import (  # noqa: E402
+    ABCSMC_FILE,
     ARTIFACT_DIR,
     COMPARISON_DIR,
     DATA_DIR,
     LEGACY_OUTPUT_DIR,
     LOG_OFFSET,
     OUTPUT_DIR,
+    resolve_sim_device,
 )
 from oddrin_npe.core.data import (  # noqa: E402
     load_events_cached,
@@ -35,6 +38,13 @@ from oddrin_npe.core.evaluation import (  # noqa: E402
     score_mortality_predictions,
 )
 from oddrin_npe.core.model_registry import load_registry, model_output_dir  # noqa: E402
+from oddrin_npe.core.reference import load_abc_smc_mortality_posterior  # noqa: E402
+from oddrin_npe.models import get_core_model  # noqa: E402
+
+
+STANDARDIZED_PROTOCOL = "mortality-v2-nonempty-polygons"
+ABC_CACHE_SCHEMA = "abc-smc-mortality-predictive-v1"
+EVALUATION_SEED = 20260821
 
 
 def _read_tensor_parquet(path: Path) -> np.ndarray:
@@ -56,6 +66,84 @@ def _display_path(path: Path) -> str:
         except ValueError:
             continue
     return str(path)
+
+
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def _load_abc_reference_predictions(
+    model: dict,
+    events,
+    *,
+    rebuild: bool = False,
+) -> tuple[np.ndarray, np.ndarray, list[str]] | None:
+    """Build/cache ABC mortality forecasts with the public fixed simulator."""
+    specification = model.get("prediction", {}).get("abc_smc_reference")
+    if not specification:
+        return None
+    if not ABCSMC_FILE.is_file():
+        raise FileNotFoundError(
+            f"ABC-SMC reference evaluation requires {ABCSMC_FILE}; restore the "
+            "reference bundle or set ODDRIN_ABCSMC_FILE."
+        )
+
+    posterior_draws = int(specification.get("posterior_draws", 1000))
+    posterior_seed = int(specification.get("posterior_seed", 0))
+    predictive_seed = int(specification.get("predictive_seed", 99))
+    device = resolve_sim_device(specification.get("device"))
+    source_sha256 = _sha256(ABCSMC_FILE)
+    cache = (
+        model_output_dir(model["id"])
+        / "raw"
+        / f"abc_smc_mortality_predictive_{device.type}.pt"
+    )
+    expected = {
+        "schema": ABC_CACHE_SCHEMA,
+        "source_sha256": source_sha256,
+        "posterior_draws": posterior_draws,
+        "posterior_seed": posterior_seed,
+        "predictive_seed": predictive_seed,
+        "device": str(device),
+    }
+    if cache.is_file() and not rebuild:
+        payload = torch.load(cache, map_location="cpu", weights_only=True)
+        metadata = payload.get("metadata", {})
+        if all(metadata.get(key) == value for key, value in expected.items()):
+            return (
+                payload["total_log"].numpy(),
+                payload["polygon_log"].numpy(),
+                [_display_path(ABCSMC_FILE), _display_path(cache)],
+            )
+
+    posterior, posterior_metadata = load_abc_smc_mortality_posterior(
+        path=ABCSMC_FILE, draws=posterior_draws, seed=posterior_seed
+    )
+    simulator = get_core_model("univariate_gaussian").build_simulator(
+        events, device=device
+    )
+    predictive = simulator.simulate(
+        posterior, subset="All", seed=predictive_seed, log_scale=True
+    )
+    metadata = {**expected, **posterior_metadata}
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    torch.save(
+        {
+            "total_log": predictive["total"],
+            "polygon_log": predictive["poly"],
+            "metadata": metadata,
+        },
+        cache,
+    )
+    return (
+        predictive["total"].numpy(),
+        predictive["poly"].numpy(),
+        [_display_path(ABCSMC_FILE), _display_path(cache)],
+    )
 
 
 def _prediction_candidates(model: dict, specification: str) -> list[Path]:
@@ -103,10 +191,17 @@ def _load_count_files(
     )
 
 
-def load_predictions(model: dict, events=None) -> tuple[np.ndarray, np.ndarray, list[str]] | None:
+def load_predictions(
+    model: dict, events=None, *, rebuild_reference: bool = False
+) -> tuple[np.ndarray, np.ndarray, list[str]] | None:
     prediction = model.get("prediction")
     if not prediction:
         return None
+    if prediction.get("abc_smc_reference"):
+        events = events or load_events_cached()
+        return _load_abc_reference_predictions(
+            model, events, rebuild=rebuild_reference
+        )
     if prediction.get("counts_glob"):
         loaded = _load_count_files(model, prediction["counts_glob"])
         if loaded is not None:
@@ -373,6 +468,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", nargs="*", default=[], help="model ids; default: all")
     parser.add_argument("--split", choices=["Train", "Test"], default="Test")
+    parser.add_argument(
+        "--rebuild-reference",
+        action="store_true",
+        help="ignore the cached ABC-SMC predictive and regenerate it",
+    )
     args = parser.parse_args()
 
     registry = load_registry()
@@ -400,18 +500,34 @@ def main() -> None:
             "budget_fraction_of_abc": (
                 budget / registry["abc_smc_budget"] if budget is not None else None),
             "metric_source": "not available", "source_artifacts": "",
+            "comparison_eligible": False,
+            "evaluation_protocol": "not standardized",
+            "evaluation_split": args.split,
+            "evaluation_seed": EVALUATION_SEED,
+            "evaluation_target": "mortality marginal",
+            "conditioning_outcomes": (
+                "mortality + displacement + building damage"
+                if model["id"] == "abc_smc" or model["scope"] == "multivariate"
+                else "mortality"
+            ),
+            "polygon_mask": "not recorded",
             "notes": model.get("notes", ""),
         }
-        prediction = load_predictions(model, events)
+        prediction = load_predictions(
+            model, events, rebuild_reference=args.rebuild_reference
+        )
         gates = _gate_reports(model)
         if prediction is not None:
             total, polygon, sources = prediction
             score = score_mortality_predictions(
                 events, total, polygon, split=args.split,
-                seed=20260821 + len(rows) * 17)
+                seed=EVALUATION_SEED)
             row.update(_flatten_score(score))
             row["metric_source"] = "standardized predictive re-evaluation"
             row["source_artifacts"] = "; ".join(sources)
+            row["comparison_eligible"] = True
+            row["evaluation_protocol"] = STANDARDIZED_PROTOCOL
+            row["polygon_mask"] = "held-out structurally non-empty polygons"
             raw_scores[model["id"]] = score
         else:
             match = _legacy_for_model(model, legacy)
@@ -420,6 +536,7 @@ def main() -> None:
                 _add_legacy_values(row, values, phase3.get(legacy_name))
                 row["metric_source"] = "legacy common comparison"
                 row["source_artifacts"] = "outputs/legacy/phase5_comparison.csv"
+                row["polygon_mask"] = "legacy mask; structurally empty polygons included"
             elif model["id"] == "renyi_npe" and not renyi.empty:
                 # The registry row represents a family. Use its best held-out
                 # event CRPS only as a headline, while retaining every alpha in
@@ -477,6 +594,10 @@ def main() -> None:
         "model_registry": _display_path(Path(registry["path"])),
         "rows": len(rows),
         "standardized_models": sorted(raw_scores),
+        "standardized_protocol": STANDARDIZED_PROTOCOL,
+        "comparison_eligible_models": sorted(
+            row["model_id"] for row in rows if row["comparison_eligible"]
+        ),
         "legacy_source": "outputs/legacy/phase5_comparison.csv",
         "metric_definitions": "outputs/comparison/metric_definitions.csv",
         "per_model_metrics": "outputs/models/<model_id>/metrics/standardized_metrics.csv",
