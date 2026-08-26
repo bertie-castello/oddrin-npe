@@ -28,7 +28,7 @@ include = ["oddrin_npe*", "npe_oddrin*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = [".", "src"]
 
 [tool.ruff]
 line-length = 100
