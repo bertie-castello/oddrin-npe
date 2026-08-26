@@ -137,7 +137,9 @@ def _write_archive(plan: AssetPlan, destination: Path) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix(destination.suffix + ".partial")
     with temporary.open("wb") as raw:
-        with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as compressed:
+        with gzip.GzipFile(
+            filename="", mode="wb", fileobj=raw, compresslevel=1, mtime=0
+        ) as compressed:
             with tarfile.open(fileobj=compressed, mode="w") as archive:
                 for source in plan.files:
                     info = archive.gettarinfo(str(source.path), arcname=source.archive_name)

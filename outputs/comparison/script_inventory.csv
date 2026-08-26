@@ -201,7 +201,7 @@ scripts/organize_outputs.py,public-entry-point,,9582,9e1f1220fb06aa6d046465cb877
 scripts/plot_models.py,public-entry-point,,14454,9ee6153230b03ae05e3687ffaec717894eb40d7cec8ea95c786f5a429a764fec,0,
 scripts/recover_gpu_banks.py,public-entry-point,,5717,63f57025af1b051264aa69b996540d8d870f4829f2319eaae38333b9b668b316,0,
 scripts/releases/__init__.py,shared-script-support,,57,939811a3834a970d074098c4bfa01bd84cdcc7873c989d3306e5b4a5fd6fd4ce,0,
-scripts/releases/build_assets.py,shared-script-support,,7891,5fed8cb856e57b5343356cc3d015eb85f1e83504f919751c47822b5e4079880a,0,
+scripts/releases/build_assets.py,shared-script-support,,7930,b54e81507193d4ed40c0bad78744d82491fc5f05cf61595a35af189042e7b5c6,0,
 scripts/releases/fetch_assets.py,shared-script-support,,3364,68f4f057c720ecd89e175f6aaac733be485ef352aa497acbed961fa82612ccb3,0,
 scripts/releases/publish_assets.py,shared-script-support,,3460,787246f1841b7b28189bd6e8de0762f79e6e86b1f777e4de2c750fff1cbe6c21,0,
 scripts/run_model.py,public-entry-point,,165,49caa68da73075fc03c1e8dba673846bded7db0caba374d6edfe4cb42ad4b7fa,0,
