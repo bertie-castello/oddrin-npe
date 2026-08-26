@@ -39,6 +39,7 @@ VARIANTS = {
     "robit": (RobitSimulator, "nu_link", "uniform", (2.0, 30.0), (2.0, 30.0)),
     "pool": (PooledScaleSimulator, "gamma_mag", "laplace", (0.0, 0.2), None),
 }
+VARIANT_BANK_SEEDS = {"magx": 13100, "robit": 13200, "pool": 13300}
 
 
 def main():
@@ -59,7 +60,7 @@ def main():
 
     bank_dir = CACHE_DIR / f"simbank_{args.variant}"
     simbank.build(args.bank_target, events, sim=sim, prior=prior,
-                  bank_dir=bank_dir, seed0=13000 + hash(args.variant) % 1000)
+                  bank_dir=bank_dir, seed0=VARIANT_BANK_SEEDS[args.variant])
     bank = simbank.load(bank_dir=bank_dir)
     n_bank = bank["theta"].shape[0]
     print(f"{args.variant} bank: {n_bank} sims", flush=True)
@@ -79,7 +80,10 @@ def main():
                      max_epochs=args.epochs, patience=args.patience)
     train_time = time.time() - t0
     print(f"training done in {train_time/60:.1f} min, best val {hist['best_val']:.4f}")
-    save_model(model, name, meta={"n_sims": n_bank})
+    save_model(model, name, meta={
+        "n_sims": n_bank,
+        "bank_seed0": VARIANT_BANK_SEEDS[args.variant],
+    })
 
     fig, ax = plt.subplots(figsize=(6, 4))
     ax.plot(hist["train"], label="train"); ax.plot(hist["val"], label="val")

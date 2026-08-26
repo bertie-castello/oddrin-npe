@@ -39,7 +39,8 @@ def _safe_extract(archive_path: Path, destination: Path) -> None:
                 raise ValueError(f"unsafe archive member: {member.name}")
             if member.issym() or member.islnk():
                 raise ValueError(f"links are not permitted in release assets: {member.name}")
-        archive.extractall(destination)
+        extract_options = {"filter": "data"} if hasattr(tarfile, "data_filter") else {}
+        archive.extractall(destination, **extract_options)
 
 
 def main(argv: list[str] | None = None) -> None:

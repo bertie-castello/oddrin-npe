@@ -134,6 +134,7 @@ def _write_archive(plan: AssetPlan, destination: Path) -> None:
                     info.uid = info.gid = 0
                     info.uname = info.gname = ""
                     info.mtime = 0
+                    info.mode = 0o644
                     with source.path.open("rb") as stream:
                         archive.addfile(info, stream)
     temporary.replace(destination)

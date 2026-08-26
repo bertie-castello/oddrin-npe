@@ -2,15 +2,29 @@
 
 from __future__ import annotations
 
+import io
+import os
+import subprocess
+import sys
+import tarfile
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 
 from oddrin_npe.core.config import PROJECT_ROOT
 from oddrin_npe.core.model_registry import load_registry
 from oddrin_npe.models import CORE_MODELS, get_core_model
+from oddrin_npe.pipelines.runner import _seed_python_command, _source_hashes
 from oddrin_npe.simulation.mortality import MortalitySimulator
-from scripts.releases.build_assets import build_plan
+from scripts.releases.build_assets import (
+    AssetPlan,
+    SourceFile,
+    _sha256 as release_sha256,
+    _write_archive,
+    build_plan,
+)
+from scripts.releases.fetch_assets import _safe_extract
 
 
 class PublicPackageTests(unittest.TestCase):
@@ -39,6 +53,18 @@ class PublicPackageTests(unittest.TestCase):
         from npe_oddrin.simulator import MortalitySimulator as LegacySimulator
 
         self.assertIs(LegacySimulator, MortalitySimulator)
+
+    def test_legacy_wrappers_preserve_referenced_private_helpers(self):
+        from npe_oddrin.gbi import _seg_sum as legacy_seg_sum
+        from npe_oddrin.npe import _device as legacy_device
+        from npe_oddrin.rnpe import _determined_by as legacy_determined_by
+        from oddrin_npe.strategies.gbi import _seg_sum
+        from oddrin_npe.strategies.npe import _device
+        from oddrin_npe.strategies.rnpe import _determined_by
+
+        self.assertIs(legacy_seg_sum, _seg_sum)
+        self.assertIs(legacy_device, _device)
+        self.assertIs(legacy_determined_by, _determined_by)
 
     def test_public_script_tree_contains_no_phase_entry_points(self):
         scripts = PROJECT_ROOT / "scripts"
@@ -83,6 +109,80 @@ class PublicPackageTests(unittest.TestCase):
                 self.assertTrue(targets, model["id"])
                 self.assertTrue(all(target.is_file() for target in targets), targets)
 
+    def test_reproducible_launcher_controls_all_process_rngs(self):
+        source = """
+import random
+import numpy as np
+import torch
+print(random.random(), np.random.random(), torch.rand(1).item(), hash('variant'))
+"""
+        with tempfile.TemporaryDirectory() as temporary:
+            probe = Path(temporary) / "probe.py"
+            probe.write_text(source)
+
+            def run(seed: int) -> str:
+                environment = os.environ.copy()
+                environment["PYTHONHASHSEED"] = str(seed)
+                return subprocess.check_output(
+                    [
+                        sys.executable,
+                        str(PROJECT_ROOT / "scripts" / "execute_reproducibly.py"),
+                        "--seed",
+                        str(seed),
+                        "--",
+                        str(probe),
+                    ],
+                    cwd=PROJECT_ROOT,
+                    env=environment,
+                    text=True,
+                ).strip()
+
+            self.assertEqual(run(7301), run(7301))
+            self.assertNotEqual(run(7301), run(7302))
+
+    def test_runner_wraps_and_hashes_python_entry_points(self):
+        command = [sys.executable, "legacy/phase2_train.py", "--help"]
+        wrapped = _seed_python_command(command, 811)
+        self.assertEqual(
+            wrapped[1:5],
+            ["scripts/execute_reproducibly.py", "--seed", "811", "--"],
+        )
+        hashes = _source_hashes([wrapped], "legacy/phase2_train.py")
+        self.assertEqual(
+            set(hashes),
+            {"scripts/execute_reproducibly.py", "legacy/phase2_train.py"},
+        )
+        self.assertTrue(all(len(digest) == 64 for digest in hashes.values()))
+
+    def test_structural_variant_bank_seeds_are_fixed(self):
+        from scripts.build_bank import VARIANTS
+
+        legacy_path = str(PROJECT_ROOT / "legacy")
+        sys.path.insert(0, legacy_path)
+        try:
+            from legacy.phase2_structural import VARIANT_BANK_SEEDS
+        finally:
+            sys.path.remove(legacy_path)
+        expected = {"magx": 13100, "robit": 13200, "pool": 13300}
+        self.assertEqual(VARIANT_BANK_SEEDS, expected)
+        self.assertEqual(
+            {name: VARIANTS[name][3] for name in expected},
+            expected,
+        )
+
+    def test_install_requirements_match_package_metadata(self):
+        project = tomllib.loads((PROJECT_ROOT / "pyproject.toml").read_text())
+        package_requirements = set(project["project"]["dependencies"])
+        file_requirements = {
+            line.strip()
+            for line in (PROJECT_ROOT / "requirements.txt").read_text().splitlines()
+            if line.strip() and not line.lstrip().startswith("#")
+        }
+        # Strip the sole explanatory inline comment before comparing.
+        file_requirements = {line.split("#", 1)[0].rstrip() for line in file_requirements}
+        self.assertEqual(package_requirements, file_requirements)
+        self.assertFalse(any(requirement.startswith("sbi") for requirement in package_requirements))
+
     def test_release_planner_fails_closed_on_broken_bank_link(self):
         spec = {
             "archive_format": "tar.gz",
@@ -106,6 +206,48 @@ class PublicPackageTests(unittest.TestCase):
         self.assertEqual(plans[0].group, "simulation_banks")
         self.assertEqual(len(missing), 1)
         self.assertIn("simbank_missing", missing[0])
+
+    def test_release_archive_is_deterministic_and_round_trips(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source = root / "source"
+            source.mkdir()
+            first = source / "a.bin"
+            second = source / "nested" / "z.json"
+            second.parent.mkdir()
+            first.write_bytes(b"\x00simulation-bank\xff")
+            second.write_text('{"metric": 1.25}\n')
+            plan = AssetPlan(
+                "test",
+                "fixture.tar.gz",
+                (
+                    SourceFile(first, "artifacts/a.bin", first.stat().st_size),
+                    SourceFile(second, "outputs/z.json", second.stat().st_size),
+                ),
+            )
+            archive_one = root / "one.tar.gz"
+            archive_two = root / "two.tar.gz"
+            _write_archive(plan, archive_one)
+            _write_archive(plan, archive_two)
+            self.assertEqual(release_sha256(archive_one), release_sha256(archive_two))
+
+            destination = root / "restored"
+            _safe_extract(archive_one, destination)
+            self.assertEqual((destination / "artifacts" / "a.bin").read_bytes(), first.read_bytes())
+            self.assertEqual((destination / "outputs" / "z.json").read_bytes(), second.read_bytes())
+
+    def test_release_extractor_rejects_path_traversal(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            archive_path = root / "unsafe.tar.gz"
+            payload = b"must-not-escape"
+            with tarfile.open(archive_path, "w:gz") as archive:
+                info = tarfile.TarInfo("../escaped.txt")
+                info.size = len(payload)
+                archive.addfile(info, io.BytesIO(payload))
+            with self.assertRaisesRegex(ValueError, "unsafe archive member"):
+                _safe_extract(archive_path, root / "destination")
+            self.assertFalse((root / "escaped.txt").exists())
 
 
 if __name__ == "__main__":

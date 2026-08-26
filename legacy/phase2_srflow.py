@@ -11,6 +11,7 @@ diffuse/high-CRPS regime of the MCMC'd GBI posteriors.
 
 Usage: .venv/bin/python legacy/phase2_srflow.py
 """
+import argparse
 import sys
 import time
 from pathlib import Path
@@ -73,7 +74,9 @@ def sbc_coverage(flow, sim, poly_is_train, ev_mask, n_obs=80, n_draw=400, seed=2
     return c50 / n_obs, c90 / n_obs
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.parse_args(argv)
     events = load_events_cached()
     sim = MortalitySimulator(events)
 

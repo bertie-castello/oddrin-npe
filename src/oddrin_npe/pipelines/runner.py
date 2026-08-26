@@ -18,6 +18,7 @@ import shlex
 import subprocess
 import sys
 from datetime import datetime, timezone
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 
 import torch
@@ -63,8 +64,50 @@ def _format_command(command: list[str], values: dict[str, object]) -> list[str]:
     return [part.format(**values) for part in command]
 
 
+def _seed_python_command(command: list[str], seed: int) -> list[str]:
+    """Route Python scripts through the shared reproducibility boundary."""
+    if len(command) >= 2 and command[1].endswith(".py"):
+        return [
+            command[0],
+            "scripts/execute_reproducibly.py",
+            "--seed",
+            str(seed),
+            "--",
+            *command[1:],
+        ]
+    return command
+
+
 def _sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _installed_version(distribution: str) -> str | None:
+    try:
+        return version(distribution)
+    except PackageNotFoundError:
+        return None
+
+
+def _source_hashes(commands: list[list[str]], implementation: str | None) -> dict[str, str]:
+    """Hash repository entry points used by a rendered run contract."""
+    candidates = {
+        token
+        for command in commands
+        for token in command
+        if token.endswith((".py", ".sh", ".R"))
+    }
+    if implementation:
+        candidates.add(implementation)
+    hashes = {}
+    for candidate in sorted(candidates):
+        path = Path(candidate)
+        if not path.is_absolute():
+            path = ROOT / path
+        path = path.resolve()
+        if path.is_file() and path.is_relative_to(ROOT.resolve()):
+            hashes[path.relative_to(ROOT.resolve()).as_posix()] = _sha256(path)
+    return hashes
 
 
 def _git_commit() -> str | None:
@@ -147,7 +190,10 @@ def main(argv: list[str] | None = None) -> None:
         "legacy_output_dir": str(LEGACY_OUTPUT_DIR),
         "output_dir": str(artifact_root),
     }
-    rendered = [_format_command(command, values) for command in commands]
+    rendered = [
+        _seed_python_command(_format_command(command, values), args.seed)
+        for command in commands
+    ]
     extra = list(extra)
     if extra and extra[0] == "--":
         extra = extra[1:]
@@ -184,10 +230,18 @@ def main(argv: list[str] | None = None) -> None:
         "ODDRIN_SIM_DEVICE": sim_device,
         "ODDRIN_TRAIN_DEVICE": train_device,
         "PY": values["python"],
+        "PYTHONHASHSEED": str(args.seed),
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
         "PYTHONUNBUFFERED": "1",
     })
 
     registry_path = PROJECT_ROOT / "configs" / "models.json"
+    dependency_files = (
+        "pyproject.toml",
+        "requirements.txt",
+        "requirements-lock.txt",
+        "requirements-gpu-cu128.txt",
+    )
     manifest = {
         "schema_version": 1,
         "status": "running",
@@ -204,9 +258,39 @@ def main(argv: list[str] | None = None) -> None:
         "created_utc": datetime.now(timezone.utc).isoformat(),
         "git_commit": _git_commit(),
         "registry_sha256": _sha256(registry_path),
+        "source_sha256": _source_hashes(rendered, model.get("implementation")),
+        "dependency_sha256": {
+            relative: _sha256(ROOT / relative)
+            for relative in dependency_files
+            if (ROOT / relative).is_file()
+        },
         "package_version": __version__,
         "python": platform.python_version(),
         "torch": torch.__version__,
+        "environment": {
+            "platform": platform.platform(),
+            "python": platform.python_version(),
+            "packages": {
+                distribution: _installed_version(distribution)
+                for distribution in (
+                    "torch",
+                    "numpy",
+                    "pandas",
+                    "pyarrow",
+                    "scipy",
+                    "scikit-learn",
+                    "matplotlib",
+                    "rdata",
+                )
+            },
+            "determinism": {
+                "PYTHONHASHSEED": env["PYTHONHASHSEED"],
+                "CUBLAS_WORKSPACE_CONFIG": env["CUBLAS_WORKSPACE_CONFIG"],
+                "torch_deterministic_algorithms": False,
+                "cudnn_benchmark": False,
+                "cudnn_deterministic": True,
+            },
+        },
         "artifact_directory": str(artifact_root.relative_to(PROJECT_ROOT)),
         "log": str(log_path.relative_to(PROJECT_ROOT)),
     }

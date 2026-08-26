@@ -19,10 +19,18 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -e .
 ```
 
+`requirements-lock.txt` records the exact macOS/Python 3.13 environment used
+for the local regression audit. `requirements-gpu-cu128.txt` reconstructs the
+Python 3.12.3/PyTorch 2.8.0+cu128/CUDA 12.8 identity recorded by the production
+artifacts and pins the remaining direct dependencies to audited versions.
+Every run records its OS, dependency versions, deterministic-process settings,
+dependency-file hashes, and entry-point source hashes in `run.json`.
+
 Validate a source-only checkout before downloading large artifacts:
 
 ```bash
 .venv/bin/python scripts/check_project.py --source-only
+.venv/bin/python scripts/check_entrypoints.py
 .venv/bin/oddrin-npe list models
 ```
 

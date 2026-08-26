@@ -32,6 +32,9 @@ jobs:
       - name: Compile public and compatibility modules
         run: python -m compileall -q src scripts legacy tests
 
+      - name: Initialize every registered implementation
+        run: python scripts/check_entrypoints.py
+
       - name: Exercise public CLI and runners
         run: |
           oddrin-npe list models

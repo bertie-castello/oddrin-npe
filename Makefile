@@ -1,6 +1,6 @@
 PYTHON ?= .venv/bin/python
 
-.PHONY: setup test list list-core source-check release-plan catalog evaluate plots audit verify verify-portable
+.PHONY: setup test list list-core source-check entrypoint-check release-plan catalog evaluate plots audit verify verify-portable
 
 setup:
 	$(PYTHON) -m pip install -e .
@@ -16,6 +16,9 @@ list-core:
 
 source-check:
 	$(PYTHON) scripts/check_project.py --source-only
+
+entrypoint-check:
+	$(PYTHON) scripts/check_entrypoints.py
 
 release-plan:
 	$(PYTHON) scripts/releases/build_assets.py --dry-run

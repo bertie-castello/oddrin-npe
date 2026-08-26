@@ -62,10 +62,8 @@ VARIANTS = {
     "t":     (_cls(StudentTSimulator),    StudentTPrior,                 "simbank_t",      7000),
     "skt":   (_cls(SkewTSimulator),       SkewTPrior,                    "simbank_skt",    9000),
     "mag":   (_cls(MagStudentTSimulator), MagStudentTPrior,              "simbank_mag",   11000),
-    # the structural variants share ExtraParamPrior with different hyperparams.
-    # phase2_structural.py seeds these with `13000 + hash(variant) % 1000`,
-    # which is NOT reproducible across processes (PYTHONHASHSEED is random by
-    # default); fixed seeds here instead.
+    # The structural variants share ExtraParamPrior with different hyperparams.
+    # These fixed seeds are also used by legacy/phase2_structural.py.
     "magx":  (_cls(MagXSimulator),
               lambda: ExtraParamPrior("laplace", 0.0, 0.2), "simbank_magx", 13100),
     "robit": (_cls(RobitSimulator),

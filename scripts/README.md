@@ -18,6 +18,9 @@ Repository-wide utilities provide one path for each shared task:
 - `organize_outputs.py`: categorized model views without data duplication.
 - `audit_registry.py`, `audit_scripts.py`, `check_project.py`: reproducibility
   and portability gates.
+- `check_entrypoints.py`: initializes every registered implementation without
+  starting training, catching stale imports after refactors.
+- `execute_reproducibly.py`: shared RNG initialization used by model runners.
 - `build_bank.py`: shared simulation-bank builder.
 - `upload_pod.sh`, `download_pod.sh`: remote CUDA transfer helpers.
 

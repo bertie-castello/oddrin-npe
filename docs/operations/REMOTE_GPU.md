@@ -153,10 +153,11 @@ Gotchas:
 | `t`, `skt`, `mag`, `magx`, `pool` | own bank each |
 | `mrep` | reuses `simbank_t` — **no new sims** |
 
-`phase2_structural.py` seeds banks with `13000 + hash(variant) % 1000`, which
-is not reproducible across processes (random `PYTHONHASHSEED`). Prefer
-`build_bank.py`, which uses fixed seeds (magx 13100, robit 13200, pool 13300).
-The local July `simbank_magx`/`simbank_pool` came from the hash-seeded path.
+The historical `phase2_structural.py` originally used
+`13000 + hash(variant) % 1000`, which varied with `PYTHONHASHSEED`. The public
+runner and bank builder now use fixed seeds (magx 13100, robit 13200, pool
+13300). The local July `simbank_magx`/`simbank_pool` came from the earlier
+hash-seeded path and are retained as historical artifacts.
 
 ---
 

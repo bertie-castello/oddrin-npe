@@ -24,12 +24,16 @@ from oddrin_npe.core.config import (  # noqa: E402
 
 PROJECT_REQUIRED_FILES = (
     "pyproject.toml",
+    "requirements-lock.txt",
+    "requirements-gpu-cu128.txt",
     "configs/models.json",
     "src/oddrin_npe/__init__.py",
     "src/oddrin_npe/models/core.py",
     "src/oddrin_npe/pipelines/runner.py",
     "scripts/core_models/run_univariate_gaussian.py",
     "scripts/core_models/run_multivariate_student_t.py",
+    "scripts/check_entrypoints.py",
+    "scripts/execute_reproducibly.py",
     "release/assets.json",
 )
 RUNTIME_REQUIRED_FILES = (
