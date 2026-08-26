@@ -64,7 +64,7 @@ independently stores SHA-256 for every bank chunk.
 
 ## Verification
 
-- 197 CPU unit/regression tests pass with the complete local artifact set.
+- 198 CPU unit/regression tests pass with the complete local artifact set.
 - All 47 local registry recipes render successfully through the shared dry-run
   launcher.
 - All 30 unique referenced implementation targets initialize successfully.

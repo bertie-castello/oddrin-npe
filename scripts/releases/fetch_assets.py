@@ -6,7 +6,11 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
+import shutil
+import subprocess
 import tarfile
+import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -24,10 +28,44 @@ def _sha256(path: Path) -> str:
 def _download(url: str, destination: Path) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix(destination.suffix + ".partial")
-    with urllib.request.urlopen(url) as response, temporary.open("wb") as stream:
+    request = urllib.request.Request(url)
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(request) as response, temporary.open("wb") as stream:
         while block := response.read(8 << 20):
             stream.write(block)
     temporary.replace(destination)
+
+
+def _download_release_asset(
+    repository: str, tag: str, name: str, destination: Path
+) -> None:
+    """Download atomically, using authenticated ``gh`` for private repos."""
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if shutil.which("gh") is None:
+        base = f"https://github.com/{repository}/releases/download/{tag}"
+        _download(f"{base}/{name}", destination)
+        return
+
+    with tempfile.TemporaryDirectory(
+        prefix=f".{name}.download-", dir=destination.parent
+    ) as temporary_directory:
+        subprocess.run(
+            [
+                "gh", "release", "download", tag,
+                "--repo", repository,
+                "--pattern", name,
+                "--dir", temporary_directory,
+            ],
+            check=True,
+        )
+        downloaded = Path(temporary_directory) / name
+        if not downloaded.is_file():
+            raise RuntimeError(f"GitHub CLI did not download expected asset: {name}")
+        partial = destination.with_suffix(destination.suffix + ".partial")
+        downloaded.replace(partial)
+        partial.replace(destination)
 
 
 def _safe_extract(archive_path: Path, destination: Path) -> None:
@@ -53,9 +91,10 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--no-extract", action="store_true")
     args = parser.parse_args(argv)
 
-    base = f"https://github.com/{args.repository}/releases/download/{args.tag}"
     manifest_path = args.cache / args.tag / "artifact-manifest.json"
-    _download(f"{base}/artifact-manifest.json", manifest_path)
+    _download_release_asset(
+        args.repository, args.tag, "artifact-manifest.json", manifest_path
+    )
     manifest = json.loads(manifest_path.read_text())
     selected = [
         asset
@@ -69,7 +108,9 @@ def main(argv: list[str] | None = None) -> None:
         destination = manifest_path.parent / asset["name"]
         if not destination.is_file() or _sha256(destination) != asset["sha256"]:
             print(f"downloading {asset['name']}", flush=True)
-            _download(f"{base}/{asset['name']}", destination)
+            _download_release_asset(
+                args.repository, args.tag, asset["name"], destination
+            )
         actual = _sha256(destination)
         if actual != asset["sha256"]:
             raise SystemExit(f"checksum mismatch for {asset['name']}")

@@ -12,6 +12,7 @@ import tempfile
 import tomllib
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import torch
 
@@ -31,7 +32,7 @@ from scripts.releases.build_assets import (
     _write_archive,
     build_plan,
 )
-from scripts.releases.fetch_assets import _safe_extract
+from scripts.releases.fetch_assets import _download_release_asset, _safe_extract
 from scripts.organize_outputs import _destination
 from scripts.verify_banks import audit_bank
 
@@ -332,6 +333,30 @@ print(random.random(), np.random.random(), torch.rand(1).item(), hash('variant')
             _safe_extract(archive_one, destination)
             self.assertEqual((destination / "artifacts" / "a.bin").read_bytes(), first.read_bytes())
             self.assertEqual((destination / "outputs" / "z.json").read_bytes(), second.read_bytes())
+
+    def test_release_downloader_uses_authenticated_cli_atomically(self):
+        payload = b"private-release-asset"
+
+        def fake_run(command, *, check):
+            self.assertTrue(check)
+            self.assertEqual(command[:3], ["gh", "release", "download"])
+            download_dir = Path(command[command.index("--dir") + 1])
+            asset_name = command[command.index("--pattern") + 1]
+            (download_dir / asset_name).write_bytes(payload)
+            return subprocess.CompletedProcess(command, 0)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            destination = Path(temporary) / "cache" / "asset.tar.gz"
+            with (
+                patch("scripts.releases.fetch_assets.shutil.which", return_value="/usr/bin/gh"),
+                patch("scripts.releases.fetch_assets.subprocess.run", side_effect=fake_run),
+            ):
+                _download_release_asset(
+                    "owner/private-repository", "artifacts-v0.2.0",
+                    "asset.tar.gz", destination,
+                )
+            self.assertEqual(destination.read_bytes(), payload)
+            self.assertFalse(destination.with_suffix(".gz.partial").exists())
 
     def test_release_extractor_rejects_path_traversal(self):
         with tempfile.TemporaryDirectory() as temporary:

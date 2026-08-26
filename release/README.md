@@ -47,4 +47,7 @@ make verify
 ```
 
 The fetcher verifies SHA-256 checksums before extraction and rejects unsafe
-archive paths and links. `release/dist/` and `release/downloads/` are ignored.
+archive paths and links. It uses the authenticated GitHub CLI when available,
+which is required while the repository is private; `GH_TOKEN` or
+`GITHUB_TOKEN` is the HTTP fallback. `release/dist/` and
+`release/downloads/` are ignored.
