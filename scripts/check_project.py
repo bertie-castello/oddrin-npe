@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from oddrin_npe.core.config import (  # noqa: E402
-    ABCSMC_FILE, COMPARISON_DIR, DATA_DIR, MODEL_OUTPUT_DIR,
+    ABCSMC_FILE, CACHE_DIR, COMPARISON_DIR, DATA_DIR, MODEL_OUTPUT_DIR, OUTPUT_DIR,
 )
 
 
@@ -32,8 +32,12 @@ PROJECT_REQUIRED_FILES = (
     "src/oddrin_npe/pipelines/runner.py",
     "scripts/core_models/run_univariate_gaussian.py",
     "scripts/core_models/run_multivariate_student_t.py",
+    "scripts/build_provenance.py",
     "scripts/check_entrypoints.py",
     "scripts/execute_reproducibly.py",
+    "scripts/recover_gpu_banks.py",
+    "scripts/verify_banks.py",
+    "scripts/verify_models.py",
     "release/assets.json",
 )
 RUNTIME_REQUIRED_FILES = (
@@ -43,6 +47,12 @@ RUNTIME_REQUIRED_FILES = (
     COMPARISON_DIR / "all_models.csv",
     COMPARISON_DIR / "metric_definitions.csv",
     COMPARISON_DIR / "model_registry_audit.csv",
+    COMPARISON_DIR / "reproduction_audit.csv",
+    COMPARISON_DIR / "reproduction_audit.json",
+    COMPARISON_DIR / "execution_smoke_audit.csv",
+    COMPARISON_DIR / "execution_smoke_audit.json",
+    COMPARISON_DIR / "simulation_bank_audit.csv",
+    COMPARISON_DIR / "simulation_bank_audit.json",
 )
 REQUIRED_LINKS = {
     "npe_oddrin": "src/oddrin_npe/_legacy",
@@ -152,7 +162,8 @@ def main() -> None:
             failures.append(f"compatibility link missing: {relative}")
         elif Path(os.readlink(path)) != Path(target):
             failures.append(
-                f"compatibility link {relative!r} targets {os.readlink(path)!r}, expected {target!r}")
+                f"compatibility link {relative!r} targets {os.readlink(path)!r}, "
+                f"expected {target!r}")
 
     models = []
     try:
@@ -184,6 +195,88 @@ def main() -> None:
                 "per-model scorecard coverage mismatch: "
                 f"missing={sorted(expected - scorecard_models)}, "
                 f"extra={sorted(scorecard_models - expected)}")
+        provenance_paths = {
+            path.parent.parent.name
+            for path in MODEL_OUTPUT_DIR.glob("*/metadata/provenance.json")
+        }
+        if provenance_paths != expected:
+            failures.append(
+                "per-model provenance coverage mismatch: "
+                f"missing={sorted(expected - provenance_paths)}, "
+                f"extra={sorted(provenance_paths - expected)}")
+        for provenance_path in MODEL_OUTPUT_DIR.glob("*/metadata/provenance.json"):
+            try:
+                provenance_record = json.loads(provenance_path.read_text())
+            except (OSError, json.JSONDecodeError) as exc:
+                failures.append(f"invalid provenance file {provenance_path}: {exc}")
+                continue
+            model_id = provenance_path.parent.parent.name
+            if provenance_record.get("verification", {}).get("status") != "PASS":
+                failures.append(f"model provenance is not PASS: {model_id}")
+            for evidence in provenance_record.get("standardized_evidence", {}).values():
+                evidence_path = ROOT / evidence["path"]
+                if not evidence_path.is_file():
+                    failures.append(f"provenance evidence missing: {evidence['path']}")
+                elif _sha256(evidence_path) != evidence.get("sha256"):
+                    failures.append(f"provenance evidence hash mismatch: {evidence['path']}")
+        reproduction_audit = COMPARISON_DIR / "reproduction_audit.csv"
+        if reproduction_audit.is_file():
+            with reproduction_audit.open(newline="") as stream:
+                provenance_rows = list(csv.DictReader(stream))
+            provenance_models = {row["model_id"] for row in provenance_rows}
+            failed_provenance = [
+                row["model_id"] for row in provenance_rows
+                if row.get("provenance_status") != "PASS"
+            ]
+            if provenance_models != expected or len(provenance_rows) != len(expected):
+                failures.append("reproduction audit does not cover every model exactly once")
+            if failed_provenance:
+                failures.append(
+                    f"failed model provenance rows: {', '.join(sorted(failed_provenance))}")
+
+        execution_audit = COMPARISON_DIR / "execution_smoke_audit.csv"
+        if execution_audit.is_file():
+            with execution_audit.open(newline="") as stream:
+                execution_rows = list(csv.DictReader(stream))
+            execution_models = {row["model_id"] for row in execution_rows}
+            failed_execution = [
+                row["model_id"] for row in execution_rows
+                if row.get("verification_status") != "PASS"
+            ]
+            replayed_core = sum(row.get("core_seed_replay") == "PASS" for row in execution_rows)
+            if execution_models != expected or len(execution_rows) != len(expected):
+                failures.append("execution smoke audit does not cover every model exactly once")
+            if failed_execution:
+                failures.append(
+                    f"failed model execution rows: {', '.join(sorted(failed_execution))}")
+            if replayed_core != 4:
+                failures.append(
+                    f"execution smoke audit replays {replayed_core} core models; expected 4")
+
+        artifact_index = OUTPUT_DIR / "artifact_index.csv"
+        if artifact_index.is_file():
+            with artifact_index.open(newline="") as stream:
+                index_rows = list(csv.DictReader(stream))
+            view_keys = [(row["model_id"], row["view_path"]) for row in index_rows]
+            if len(view_keys) != len(set(view_keys)):
+                failures.append("artifact index contains duplicate model/view mappings")
+
+        bank_audit = COMPARISON_DIR / "simulation_bank_audit.csv"
+        if bank_audit.is_file():
+            with bank_audit.open(newline="") as stream:
+                bank_rows = list(csv.DictReader(stream))
+            failed_banks = [row["bank"] for row in bank_rows if row["status"] == "FAIL"]
+            reported_missing = {row["bank"] for row in bank_rows if row["status"] == "MISSING"}
+            actual_missing = {
+                path.name for path in CACHE_DIR.glob("simbank*")
+                if path.is_symlink() and not path.exists()
+            }
+            if failed_banks:
+                failures.append(f"failed simulation banks: {', '.join(sorted(failed_banks))}")
+            if reported_missing != actual_missing:
+                failures.append(
+                    "simulation-bank audit missing set disagrees with the current cache: "
+                    f"reported={sorted(reported_missing)}, actual={sorted(actual_missing)}")
 
     failures.extend(_portable_path_failures())
 

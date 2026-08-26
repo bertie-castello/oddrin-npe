@@ -1,0 +1,110 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_mrep.py",
+    "sha256": "4ec964d56881eae1fd360a76f2422b50796bd9915849f450abf5e2ca28b906b7"
+  },
+  "model": {
+    "family": "observation-error NPE",
+    "id": "multiplicative_reporting",
+    "label": "Multiplicative reporting-error NPE",
+    "n_parameters": 15,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 3498764,
+    "categories": {
+      "checkpoints": 1,
+      "metrics": 1,
+      "plots": 3,
+      "posteriors": 1,
+      "predictions": 1
+    },
+    "count": 7,
+    "records": [
+      {
+        "bytes": 2231543,
+        "category": "checkpoints",
+        "sha256": "c45c672ad408582dfd0efeaa5ab343eb793b8775ce69b89e92ec163b3947f79f",
+        "source_path": "artifacts/cache/local/npe_mrep.pt",
+        "view_path": "outputs/models/multiplicative_reporting/checkpoints/npe_mrep.pt"
+      },
+      {
+        "bytes": 1579,
+        "category": "metrics",
+        "sha256": "cf4880dac131bb8c0644d8a33ceea956868f3b8cd44b4b02bec32decd586b05f",
+        "source_path": "outputs/legacy/phase2_npe_mrep_metrics.txt",
+        "view_path": "outputs/models/multiplicative_reporting/metrics/phase2_npe_mrep_metrics.txt"
+      },
+      {
+        "bytes": 37952,
+        "category": "plots",
+        "sha256": "04ca47f68305fce24ae88be7b6e2749522cb706531d5af196b61496249c07a98",
+        "source_path": "outputs/legacy/phase2_npe_mrep_loss.png",
+        "view_path": "outputs/models/multiplicative_reporting/plots/phase2_npe_mrep_loss.png"
+      },
+      {
+        "bytes": 126322,
+        "category": "plots",
+        "sha256": "711e762ee6ccf39cd5ce862e3384e4233582d86ab86591157e91481932127a3f",
+        "source_path": "outputs/legacy/phase2_npe_mrep_posteriors.png",
+        "view_path": "outputs/models/multiplicative_reporting/plots/phase2_npe_mrep_posteriors.png"
+      },
+      {
+        "bytes": 129535,
+        "category": "plots",
+        "sha256": "34ad731fe86455de8c5a73b9fa0d0ec2bd8af046ca0360b53e88578237f51a9d",
+        "source_path": "outputs/legacy/phase2_npe_mrep_predcheck.png",
+        "view_path": "outputs/models/multiplicative_reporting/plots/phase2_npe_mrep_predcheck.png"
+      },
+      {
+        "bytes": 244129,
+        "category": "posteriors",
+        "sha256": "6beaf7d7771f999c4f1ece711d3dc6fc003f72c1f299934c54624b4cd9ebe2c8",
+        "source_path": "outputs/legacy/phase2_npe_mrep_posterior.parquet",
+        "view_path": "outputs/models/multiplicative_reporting/posteriors/phase2_npe_mrep_posterior.parquet"
+      },
+      {
+        "bytes": 727704,
+        "category": "predictions",
+        "sha256": "e896ba0df5d119f0bb51825fbb71515bc1348d190e5c524a83c169debc90f4b5",
+        "source_path": "outputs/legacy/phase2_npe_mrep_predictive_poly.parquet",
+        "view_path": "outputs/models/multiplicative_reporting/predictions/phase2_npe_mrep_predictive_poly.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase2_mrep.py",
+          "--name",
+          "npe_mrep"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/multiplicative_reporting/metrics/standardized_metrics.csv",
+      "sha256": "0a4ff1b7ea1d0271c72bcbf80f7c2573c4a76fde8714a396d4ee9e583d865c41"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/multiplicative_reporting/plots/standardized/scorecard.png",
+      "sha256": "9bfd563c854434f30788ec62441f47696b51ad850fb50137bfa58b858bd181b4"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

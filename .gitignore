@@ -27,6 +27,24 @@ outputs/*
 !outputs/artifact_index.csv
 !outputs/comparison/
 !outputs/comparison/**
+# Keep the compact checksum-backed provenance record beside each model while
+# continuing to ignore generated model views and large linked artifacts.
+!outputs/models/
+outputs/models/*
+!outputs/models/*/
+outputs/models/*/*
+!outputs/models/*/README.md
+!outputs/models/*/metrics/
+outputs/models/*/metrics/*
+!outputs/models/*/metrics/standardized_metrics.csv
+!outputs/models/*/plots/
+outputs/models/*/plots/*
+!outputs/models/*/plots/standardized/
+outputs/models/*/plots/standardized/*
+!outputs/models/*/plots/standardized/*.png
+!outputs/models/*/metadata/
+outputs/models/*/metadata/*
+!outputs/models/*/metadata/provenance.json
 
 # Root-level compatibility links resolve only when the corresponding artifact
 # bundle is present.

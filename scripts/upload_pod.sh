@@ -42,8 +42,10 @@ rsync -rlptzvR "${DRY_ARGS[@]}" --progress --no-o --no-g -e "$SSH_CMD" \
   --exclude '*.pyc' \
   --exclude '*.pt' \
   --exclude '.DS_Store' \
-  ./shared ./npe_oddrin ./scripts ./configs ./data/processed/oddrin \
-  ./requirements.txt ./requirements-dev.txt ./pyproject.toml ./README.md \
+  ./src ./legacy ./npe_oddrin ./scripts ./configs ./release \
+  ./data/processed/oddrin \
+  ./requirements.txt ./requirements-dev.txt ./requirements-gpu-cu128.txt \
+  ./pyproject.toml ./README.md \
   ./Makefile ./artifacts/README.md ./data/README.md \
   "$REMOTE:$POD_DEST/"
 
@@ -56,7 +58,7 @@ if [[ "${#DRY_ARGS[@]}" -gt 0 ]]; then
   exit 0
 fi
 
-$SSH_CMD "$REMOTE" "chmod +x '$POD_DEST'/scripts/*.sh"
+$SSH_CMD "$REMOTE" "chmod +x '$POD_DEST'/scripts/*.sh '$POD_DEST'/legacy/*.sh"
 
 cat <<EOF
 

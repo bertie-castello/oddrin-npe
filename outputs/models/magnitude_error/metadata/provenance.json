@@ -1,0 +1,316 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_mag.py",
+    "sha256": "f902ab89e81d813778009e6d175e6232b8180b588231bf27042c2c35d0ab997c"
+  },
+  "model": {
+    "family": "latent-error NPE",
+    "id": "magnitude_error",
+    "label": "Magnitude-dependent error NPE",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 18102530,
+    "categories": {
+      "checkpoints": 6,
+      "metadata": 2,
+      "metrics": 4,
+      "plots": 14,
+      "posteriors": 4,
+      "predictions": 6
+    },
+    "count": 36,
+    "records": [
+      {
+        "bytes": 2177560,
+        "category": "checkpoints",
+        "sha256": "64189ac56539c49c1badb7f5bf053909f287be0601513b0ef8f421f436d2eef2",
+        "source_path": "artifacts/cache/cuda/npe_mag.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_mag.pt"
+      },
+      {
+        "bytes": 2177560,
+        "category": "checkpoints",
+        "sha256": "64189ac56539c49c1badb7f5bf053909f287be0601513b0ef8f421f436d2eef2",
+        "source_path": "artifacts/cache/local/npe_mag.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_mag__cache__local.pt"
+      },
+      {
+        "bytes": 2071853,
+        "category": "checkpoints",
+        "sha256": "29ada3fceaa9bc1a8cadf5faa4cabeb27d0fa53cb718636c7a34cd606b385982",
+        "source_path": "artifacts/cache/cuda/npe_magrho0150b050.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_magrho0150b050.pt"
+      },
+      {
+        "bytes": 2071853,
+        "category": "checkpoints",
+        "sha256": "29ada3fceaa9bc1a8cadf5faa4cabeb27d0fa53cb718636c7a34cd606b385982",
+        "source_path": "artifacts/cache/local/npe_magrho0150b050.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_magrho0150b050__cache__local.pt"
+      },
+      {
+        "bytes": 2071853,
+        "category": "checkpoints",
+        "sha256": "654f168239700aeed9f1d671be3550d70fd18cca1d24872d0bb45438e58a0443",
+        "source_path": "artifacts/cache/cuda/npe_magrho0400b050.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_magrho0400b050.pt"
+      },
+      {
+        "bytes": 2071853,
+        "category": "checkpoints",
+        "sha256": "654f168239700aeed9f1d671be3550d70fd18cca1d24872d0bb45438e58a0443",
+        "source_path": "artifacts/cache/local/npe_magrho0400b050.pt",
+        "view_path": "outputs/models/magnitude_error/checkpoints/npe_magrho0400b050__cache__local.pt"
+      },
+      {
+        "bytes": 1138,
+        "category": "metadata",
+        "sha256": "939219f769a7a93c704401ead28c8560c12a3fce91e0a0445faa1d33275db76c",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_meta.json",
+        "view_path": "outputs/models/magnitude_error/metadata/phase7_npe_magrho0150b050_meta.json"
+      },
+      {
+        "bytes": 1138,
+        "category": "metadata",
+        "sha256": "939219f769a7a93c704401ead28c8560c12a3fce91e0a0445faa1d33275db76c",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_meta.json",
+        "view_path": "outputs/models/magnitude_error/metadata/phase7_npe_magrho0150b050_meta__outputs__legacy_cuda.json"
+      },
+      {
+        "bytes": 1525,
+        "category": "metrics",
+        "sha256": "60ad3f990040d4f82444f90115bc5ebdfc183db9045b92262ba686ac9799717b",
+        "source_path": "outputs/legacy/phase2_npe_mag_metrics.txt",
+        "view_path": "outputs/models/magnitude_error/metrics/phase2_npe_mag_metrics.txt"
+      },
+      {
+        "bytes": 1525,
+        "category": "metrics",
+        "sha256": "60ad3f990040d4f82444f90115bc5ebdfc183db9045b92262ba686ac9799717b",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_metrics.txt",
+        "view_path": "outputs/models/magnitude_error/metrics/phase2_npe_mag_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 2332,
+        "category": "metrics",
+        "sha256": "979ca86099b74ca38a57951491ade8f9773bd09d0fe231120cecacca79f77018",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_metrics.txt",
+        "view_path": "outputs/models/magnitude_error/metrics/phase7_npe_magrho0150b050_metrics.txt"
+      },
+      {
+        "bytes": 2332,
+        "category": "metrics",
+        "sha256": "979ca86099b74ca38a57951491ade8f9773bd09d0fe231120cecacca79f77018",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_metrics.txt",
+        "view_path": "outputs/models/magnitude_error/metrics/phase7_npe_magrho0150b050_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 38433,
+        "category": "plots",
+        "sha256": "a5d49699bcb44f8519c75f4830543a7dc710ebad2601c7f40a509609da47ebc2",
+        "source_path": "outputs/legacy/phase2_npe_mag_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_loss.png"
+      },
+      {
+        "bytes": 38433,
+        "category": "plots",
+        "sha256": "a5d49699bcb44f8519c75f4830543a7dc710ebad2601c7f40a509609da47ebc2",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 131678,
+        "category": "plots",
+        "sha256": "6d2314cf13584055f11763b7e8fc8b6fcf4e86cbb89b3361799b6d16f4cd551d",
+        "source_path": "outputs/legacy/phase2_npe_mag_posteriors.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_posteriors.png"
+      },
+      {
+        "bytes": 131678,
+        "category": "plots",
+        "sha256": "6d2314cf13584055f11763b7e8fc8b6fcf4e86cbb89b3361799b6d16f4cd551d",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_posteriors.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 135599,
+        "category": "plots",
+        "sha256": "d5306f0509b4393168f158766e0e57898875cc06a27a9c501f36e623c314f0af",
+        "source_path": "outputs/legacy/phase2_npe_mag_predcheck.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_predcheck.png"
+      },
+      {
+        "bytes": 135599,
+        "category": "plots",
+        "sha256": "d5306f0509b4393168f158766e0e57898875cc06a27a9c501f36e623c314f0af",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_predcheck.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase2_npe_mag_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 41982,
+        "category": "plots",
+        "sha256": "daab2b2d477d4a8ba6a3ddfaeb57b5720170c04f6f5107abf858a9f0f01a3390",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_loss.png"
+      },
+      {
+        "bytes": 41982,
+        "category": "plots",
+        "sha256": "daab2b2d477d4a8ba6a3ddfaeb57b5720170c04f6f5107abf858a9f0f01a3390",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 98289,
+        "category": "plots",
+        "sha256": "5c3538ba0df5e34b99c50ff204495e802207f408147ced7015c1243fc66e015a",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_posteriors.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_posteriors.png"
+      },
+      {
+        "bytes": 98289,
+        "category": "plots",
+        "sha256": "5c3538ba0df5e34b99c50ff204495e802207f408147ced7015c1243fc66e015a",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_posteriors.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 138616,
+        "category": "plots",
+        "sha256": "cdabe7b2fe8cf42adf7422aa66a841018584e5fbdd456372524c5624378c8646",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_predcheck.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_predcheck.png"
+      },
+      {
+        "bytes": 138616,
+        "category": "plots",
+        "sha256": "cdabe7b2fe8cf42adf7422aa66a841018584e5fbdd456372524c5624378c8646",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_predcheck.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0150b050_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 42478,
+        "category": "plots",
+        "sha256": "eeacb012afb631181e5114abbd5b079ee8168e59c8ae58017b154e90c761a099",
+        "source_path": "outputs/legacy/phase7_npe_magrho0400b050_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0400b050_loss.png"
+      },
+      {
+        "bytes": 42478,
+        "category": "plots",
+        "sha256": "eeacb012afb631181e5114abbd5b079ee8168e59c8ae58017b154e90c761a099",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0400b050_loss.png",
+        "view_path": "outputs/models/magnitude_error/plots/phase7_npe_magrho0400b050_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 228288,
+        "category": "posteriors",
+        "sha256": "09fd988bb21c7c3c3c61db214ab3a935a32dac8bbffe32a1bb32aa7c2205e3ca",
+        "source_path": "outputs/legacy/phase2_npe_mag_posterior.parquet",
+        "view_path": "outputs/models/magnitude_error/posteriors/phase2_npe_mag_posterior.parquet"
+      },
+      {
+        "bytes": 228288,
+        "category": "posteriors",
+        "sha256": "09fd988bb21c7c3c3c61db214ab3a935a32dac8bbffe32a1bb32aa7c2205e3ca",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_posterior.parquet",
+        "view_path": "outputs/models/magnitude_error/posteriors/phase2_npe_mag_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 195293,
+        "category": "posteriors",
+        "sha256": "332b8e4ae9d96ba0bca5518dcfe7f8373f4d20e8c780bacee76cf9069e80f459",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_posterior.parquet",
+        "view_path": "outputs/models/magnitude_error/posteriors/phase7_npe_magrho0150b050_posterior.parquet"
+      },
+      {
+        "bytes": 195293,
+        "category": "posteriors",
+        "sha256": "332b8e4ae9d96ba0bca5518dcfe7f8373f4d20e8c780bacee76cf9069e80f459",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_posterior.parquet",
+        "view_path": "outputs/models/magnitude_error/posteriors/phase7_npe_magrho0150b050_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 733482,
+        "category": "predictions",
+        "sha256": "01cb55f1f2eff087cb771db57d5e0d6896f76b13919e567000f70f2724d0b572",
+        "source_path": "outputs/legacy/phase2_npe_mag_predictive_poly.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase2_npe_mag_predictive_poly.parquet"
+      },
+      {
+        "bytes": 733482,
+        "category": "predictions",
+        "sha256": "01cb55f1f2eff087cb771db57d5e0d6896f76b13919e567000f70f2724d0b572",
+        "source_path": "outputs/legacy_cuda/phase2_npe_mag_predictive_poly.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase2_npe_mag_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 683687,
+        "category": "predictions",
+        "sha256": "6201a7310d2ba1b8acbf40b2f6549c051149bde011189240ae715f02b3f999c9",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_predictive_poly.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase7_npe_magrho0150b050_predictive_poly.parquet"
+      },
+      {
+        "bytes": 683687,
+        "category": "predictions",
+        "sha256": "6201a7310d2ba1b8acbf40b2f6549c051149bde011189240ae715f02b3f999c9",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_predictive_poly.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase7_npe_magrho0150b050_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 257179,
+        "category": "predictions",
+        "sha256": "4b518e4f735654b6dadfc29bd762c327364497d96f31e44ac4eeeb809df0fc62",
+        "source_path": "outputs/legacy/phase7_npe_magrho0150b050_predictive_total.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase7_npe_magrho0150b050_predictive_total.parquet"
+      },
+      {
+        "bytes": 257179,
+        "category": "predictions",
+        "sha256": "4b518e4f735654b6dadfc29bd762c327364497d96f31e44ac4eeeb809df0fc62",
+        "source_path": "outputs/legacy_cuda/phase7_npe_magrho0150b050_predictive_total.parquet",
+        "view_path": "outputs/models/magnitude_error/predictions/phase7_npe_magrho0150b050_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase2_mag.py",
+          "--name",
+          "npe_mag",
+          "--bank-target",
+          "{budget}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/magnitude_error/metrics/standardized_metrics.csv",
+      "sha256": "8bf648658563ad49a90109500957bca254fed859772c8a820815f24ac99bf73d"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/magnitude_error/plots/standardized/scorecard.png",
+      "sha256": "3e68b20b6ab24cdc85d4c6a1e68e286ea057f366cbde49d2b52cae0a42202418"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

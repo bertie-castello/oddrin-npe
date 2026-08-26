@@ -1,0 +1,315 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_train.py",
+    "sha256": "e1c78e0eef32aa3404f4e0a785ecd26363fc5093f1416bd5a4243b4e0bb82928"
+  },
+  "model": {
+    "canonical_id": "univariate_gaussian",
+    "family": "ordinary NPE",
+    "id": "gaussian_npe",
+    "label": "Gaussian mortality NPE",
+    "n_parameters": 12,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "baseline"
+  },
+  "preserved_artifacts": {
+    "bytes": 15734198,
+    "categories": {
+      "checkpoints": 6,
+      "data": 5,
+      "metadata": 2,
+      "metrics": 5,
+      "plots": 7,
+      "posteriors": 2,
+      "predictions": 4
+    },
+    "count": 31,
+    "records": [
+      {
+        "bytes": 2070965,
+        "category": "checkpoints",
+        "sha256": "f9316b76609168b6e958d6bc3f0cffde0c63c904cf78e01b611154fc2c98ec55",
+        "source_path": "artifacts/cache/cuda/npe_subnat.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/npe_subnat.pt"
+      },
+      {
+        "bytes": 2070965,
+        "category": "checkpoints",
+        "sha256": "f9316b76609168b6e958d6bc3f0cffde0c63c904cf78e01b611154fc2c98ec55",
+        "source_path": "artifacts/cache/local/npe_subnat.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/npe_subnat__cache__local.pt"
+      },
+      {
+        "bytes": 2077308,
+        "category": "checkpoints",
+        "sha256": "79c9b5405ea9b51733b5b74b54faa2e308281325eba8d2676e31c51aca4c6382",
+        "source_path": "artifacts/cache/local/phase32_npe_gaussian_clean_245k_s31.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/phase32_npe_gaussian_clean_245k_s31.pt"
+      },
+      {
+        "bytes": 2077308,
+        "category": "checkpoints",
+        "sha256": "79c9b5405ea9b51733b5b74b54faa2e308281325eba8d2676e31c51aca4c6382",
+        "source_path": "artifacts/cache/local/phase32_npe_gaussian_clean_245k_s31_sbc_rep2.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/phase32_npe_gaussian_clean_245k_s31_sbc_rep2.pt"
+      },
+      {
+        "bytes": 2076833,
+        "category": "checkpoints",
+        "sha256": "38c57cee0a805d27cae1e14bcbab6561b8ce56103e75888c6131dae99cf453c9",
+        "source_path": "artifacts/cache/local/phase32_npe_gaussian_clean_s31.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/phase32_npe_gaussian_clean_s31.pt"
+      },
+      {
+        "bytes": 2076833,
+        "category": "checkpoints",
+        "sha256": "38c57cee0a805d27cae1e14bcbab6561b8ce56103e75888c6131dae99cf453c9",
+        "source_path": "artifacts/cache/local/phase32_npe_gaussian_clean_s31_sbc_rep2.pt",
+        "view_path": "outputs/models/gaussian_npe/checkpoints/phase32_npe_gaussian_clean_s31_sbc_rep2.pt"
+      },
+      {
+        "bytes": 7038,
+        "category": "data",
+        "sha256": "a7ee04caa864bfef86d70bc8fd534c1654b68bb88b5183bda3ea3409ef22d1c3",
+        "source_path": "outputs/legacy/phase11_sumscreen_post_npe_subnat.json",
+        "view_path": "outputs/models/gaussian_npe/data/phase11_sumscreen_post_npe_subnat.json"
+      },
+      {
+        "bytes": 7038,
+        "category": "data",
+        "sha256": "a7ee04caa864bfef86d70bc8fd534c1654b68bb88b5183bda3ea3409ef22d1c3",
+        "source_path": "outputs/legacy_cuda/phase11_sumscreen_post_npe_subnat.json",
+        "view_path": "outputs/models/gaussian_npe/data/phase11_sumscreen_post_npe_subnat__outputs__legacy_cuda.json"
+      },
+      {
+        "bytes": 14334,
+        "category": "data",
+        "sha256": "316810dce91f78a0d3994c4444d5c153d4c1226ff63b78b7c0c9e2f4e77f1a86",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_245k_s31_training.json",
+        "view_path": "outputs/models/gaussian_npe/data/phase32_phase32_npe_gaussian_clean_245k_s31_training.json"
+      },
+      {
+        "bytes": 12707,
+        "category": "data",
+        "sha256": "78c5f8236608a755c5ad08bd81e288034356ccf120d3f6f984c9c9bcbdec6e1c",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_s31_training.json",
+        "view_path": "outputs/models/gaussian_npe/data/phase32_phase32_npe_gaussian_clean_s31_training.json"
+      },
+      {
+        "bytes": 7055,
+        "category": "data",
+        "sha256": "d958fa2780cc305628f7fcf88c9ac124ccc65073ffaaa6fa422d90c10adfbabb",
+        "source_path": "outputs/legacy/phase6_sumscreen_post_npe_subnat.json",
+        "view_path": "outputs/models/gaussian_npe/data/phase6_sumscreen_post_npe_subnat.json"
+      },
+      {
+        "bytes": 13822,
+        "category": "metadata",
+        "sha256": "bab64746b76f310b56247828ebd9d8643696ed78aac5b2ac25f1bf083f4647ca",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_245k_s31_bank_plan.json",
+        "view_path": "outputs/models/gaussian_npe/metadata/phase32_phase32_npe_gaussian_clean_245k_s31_bank_plan.json"
+      },
+      {
+        "bytes": 13811,
+        "category": "metadata",
+        "sha256": "11f098d0781bc29f8dc48529c81a0db0553019fa9a707e1ca8fb595392afde03",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_s31_bank_plan.json",
+        "view_path": "outputs/models/gaussian_npe/metadata/phase32_phase32_npe_gaussian_clean_s31_bank_plan.json"
+      },
+      {
+        "bytes": 1640,
+        "category": "metrics",
+        "sha256": "195140a5a683894823882beb46625fe90bc2319badbddfcb247de48db019b6e9",
+        "source_path": "outputs/legacy/phase1_sbc_npe_subnat.txt",
+        "view_path": "outputs/models/gaussian_npe/metrics/phase1_sbc_npe_subnat.txt"
+      },
+      {
+        "bytes": 1951,
+        "category": "metrics",
+        "sha256": "ae681a3a40d698f9de92a75f7978621903f1d01301ae48fc4ca6c5197c98c7b9",
+        "source_path": "outputs/legacy/phase2_npe_subnat_metrics.txt",
+        "view_path": "outputs/models/gaussian_npe/metrics/phase2_npe_subnat_metrics.txt"
+      },
+      {
+        "bytes": 1951,
+        "category": "metrics",
+        "sha256": "ae681a3a40d698f9de92a75f7978621903f1d01301ae48fc4ca6c5197c98c7b9",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_metrics.txt",
+        "view_path": "outputs/models/gaussian_npe/metrics/phase2_npe_subnat_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 73547,
+        "category": "metrics",
+        "sha256": "2509ef007da630867d63a699327188469fcaef02da6a1004b62174faf85fcb6c",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_245k_s31_bank_audit.json",
+        "view_path": "outputs/models/gaussian_npe/metrics/phase32_phase32_npe_gaussian_clean_245k_s31_bank_audit.json"
+      },
+      {
+        "bytes": 27818,
+        "category": "metrics",
+        "sha256": "e7d7bd30bd50f58d612b46d466d428e63b0cf06f8dd3291d1d6dfc54bcd6f34e",
+        "source_path": "outputs/legacy/phase32_phase32_npe_gaussian_clean_s31_bank_audit.json",
+        "view_path": "outputs/models/gaussian_npe/metrics/phase32_phase32_npe_gaussian_clean_s31_bank_audit.json"
+      },
+      {
+        "bytes": 109002,
+        "category": "plots",
+        "sha256": "e2b833f689c707356a1cf7a9e81da54a9db3e7b8234a7362cd71bf06049d3f14",
+        "source_path": "outputs/legacy/phase1_sbc_npe_subnat.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase1_sbc_npe_subnat.png"
+      },
+      {
+        "bytes": 41424,
+        "category": "plots",
+        "sha256": "347ba843108bbe4413bb47861159fdc79e324a413d3af36ee614d96dab28dd6f",
+        "source_path": "outputs/legacy/phase2_npe_subnat_loss.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_loss.png"
+      },
+      {
+        "bytes": 41424,
+        "category": "plots",
+        "sha256": "347ba843108bbe4413bb47861159fdc79e324a413d3af36ee614d96dab28dd6f",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_loss.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 113860,
+        "category": "plots",
+        "sha256": "80e277bb270dac6097f94f35792aa1063866f700424afea44d764c093c8b71bb",
+        "source_path": "outputs/legacy/phase2_npe_subnat_posteriors.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_posteriors.png"
+      },
+      {
+        "bytes": 113860,
+        "category": "plots",
+        "sha256": "80e277bb270dac6097f94f35792aa1063866f700424afea44d764c093c8b71bb",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_posteriors.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 138944,
+        "category": "plots",
+        "sha256": "8c9f5e49d773fc9b147decd5100ba26f46a0e8d38566adf65d58061a58d148ce",
+        "source_path": "outputs/legacy/phase2_npe_subnat_predcheck.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_predcheck.png"
+      },
+      {
+        "bytes": 138944,
+        "category": "plots",
+        "sha256": "8c9f5e49d773fc9b147decd5100ba26f46a0e8d38566adf65d58061a58d148ce",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_predcheck.png",
+        "view_path": "outputs/models/gaussian_npe/plots/phase2_npe_subnat_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 195300,
+        "category": "posteriors",
+        "sha256": "28bc9f1f6766bdca93679c76566b74ab97be210e28277aae1748be1cd0b559a3",
+        "source_path": "outputs/legacy/phase2_npe_subnat_posterior.parquet",
+        "view_path": "outputs/models/gaussian_npe/posteriors/phase2_npe_subnat_posterior.parquet"
+      },
+      {
+        "bytes": 195300,
+        "category": "posteriors",
+        "sha256": "28bc9f1f6766bdca93679c76566b74ab97be210e28277aae1748be1cd0b559a3",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_posterior.parquet",
+        "view_path": "outputs/models/gaussian_npe/posteriors/phase2_npe_subnat_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 739529,
+        "category": "predictions",
+        "sha256": "955d426404e59579a5d7d4729bf68f3426b9a62c2f42f322e51a384c1244e27d",
+        "source_path": "outputs/legacy/phase2_npe_subnat_predictive_poly.parquet",
+        "view_path": "outputs/models/gaussian_npe/predictions/phase2_npe_subnat_predictive_poly.parquet"
+      },
+      {
+        "bytes": 739529,
+        "category": "predictions",
+        "sha256": "955d426404e59579a5d7d4729bf68f3426b9a62c2f42f322e51a384c1244e27d",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_predictive_poly.parquet",
+        "view_path": "outputs/models/gaussian_npe/predictions/phase2_npe_subnat_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 267079,
+        "category": "predictions",
+        "sha256": "43239b6f72074ebb254941d4db9243f83ae37264d08c727813ff8a76a5644c28",
+        "source_path": "outputs/legacy/phase2_npe_subnat_predictive_total.parquet",
+        "view_path": "outputs/models/gaussian_npe/predictions/phase2_npe_subnat_predictive_total.parquet"
+      },
+      {
+        "bytes": 267079,
+        "category": "predictions",
+        "sha256": "43239b6f72074ebb254941d4db9243f83ae37264d08c727813ff8a76a5644c28",
+        "source_path": "outputs/legacy_cuda/phase2_npe_subnat_predictive_total.parquet",
+        "view_path": "outputs/models/gaussian_npe/predictions/phase2_npe_subnat_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "base",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ],
+        [
+          "{python}",
+          "legacy/phase2_train.py",
+          "--target",
+          "subnat",
+          "--name",
+          "npe_subnat"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "base",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase2_train.py",
+          "--target",
+          "subnat",
+          "--name",
+          "npe_subnat"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/gaussian_npe/metrics/standardized_metrics.csv",
+      "sha256": "500c838f4f58760a60a6d126e8422a26b630ba4df40352965669dc060afc2bf1"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/gaussian_npe/plots/standardized/scorecard.png",
+      "sha256": "e588ae574341513d873d48752e34ee8964e331f35a0818f2f1b571aa8bc497e6"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

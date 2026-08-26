@@ -1,0 +1,849 @@
+{
+  "implementation": {
+    "path": "legacy/phase30_eta_models.py",
+    "sha256": "4eb30b35daeaf94d714a3d5dec991d62af41bcc33e6370e92be293cf2a4e726f"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "mortality_nugget",
+    "label": "Mortality GRF nugget",
+    "n_parameters": 14,
+    "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics.",
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "exploratory"
+  },
+  "preserved_artifacts": {
+    "bytes": 54294443,
+    "categories": {
+      "checkpoints": 21,
+      "logs": 2,
+      "metadata": 22,
+      "metrics": 40,
+      "plots": 2,
+      "posteriors": 21
+    },
+    "count": 108,
+    "records": [
+      {
+        "bytes": 2181677,
+        "category": "checkpoints",
+        "sha256": "146dbdf878a71d4a8d48f8236c797dbf3703205ba4cf5968292eecef599d758e",
+        "source_path": "artifacts/cache/local/phase30_nugget_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30_nugget_s31.pt"
+      },
+      {
+        "bytes": 2181677,
+        "category": "checkpoints",
+        "sha256": "5de9558057d793bca93d056c8a399dc804cedbaf8f03bff10bf0124e3625549c",
+        "source_path": "artifacts/cache/local/phase30_nugget_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30_nugget_s32.pt"
+      },
+      {
+        "bytes": 2181677,
+        "category": "checkpoints",
+        "sha256": "f0a59780c7a5d2970025c11158a8536f464a865874b95983ebdfd23899825868",
+        "source_path": "artifacts/cache/local/phase30_nugget_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30_nugget_s33.pt"
+      },
+      {
+        "bytes": 2200675,
+        "category": "checkpoints",
+        "sha256": "24fcd5204f4ce6d27a419829440cd5b03694616c948b9f9504a6635b2ca03199",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f0_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f0_s31.pt"
+      },
+      {
+        "bytes": 2200675,
+        "category": "checkpoints",
+        "sha256": "09da71fd3873b0ce069d74aee63328ee427a0694cf5268a91f41cf6b73907135",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f0_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f0_s32.pt"
+      },
+      {
+        "bytes": 2200675,
+        "category": "checkpoints",
+        "sha256": "506d9db22a4c4213113d8615648adc6f226d432a7c359e8efb59e7c0eaceec6b",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f0_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f0_s33.pt"
+      },
+      {
+        "bytes": 2196323,
+        "category": "checkpoints",
+        "sha256": "c084d58410fd3b42b333a55d9e2b0324342e97dd18fbbd6f52c5ccc3e918c621",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f1_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f1_s31.pt"
+      },
+      {
+        "bytes": 2196323,
+        "category": "checkpoints",
+        "sha256": "2db4e65d63379a1f4d6b96dfc3cea4bd642cd4e5a8df0460f391eb5aab26fd66",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f1_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f1_s32.pt"
+      },
+      {
+        "bytes": 2196323,
+        "category": "checkpoints",
+        "sha256": "0d5341a7ec5fcd0e550b855d566021500a0b66e38e87dd9f58b10bcf38328a82",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f1_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f1_s33.pt"
+      },
+      {
+        "bytes": 2198307,
+        "category": "checkpoints",
+        "sha256": "43e0516100c60b5a96993903da3a49f2b4192e95d574d998dfb2c4c37a9380d4",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f2_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f2_s31.pt"
+      },
+      {
+        "bytes": 2198307,
+        "category": "checkpoints",
+        "sha256": "b47bb4f8977801849d074cf66e470013e11537bcfd7b18a6ebfe4a0a99be98fd",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f2_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f2_s32.pt"
+      },
+      {
+        "bytes": 2198307,
+        "category": "checkpoints",
+        "sha256": "079ed0c8eb2a83bed9eaacbaa1df733cd94d15c2fa7d78db089a837111c19b9b",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r0_f2_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r0_f2_s33.pt"
+      },
+      {
+        "bytes": 2198179,
+        "category": "checkpoints",
+        "sha256": "a11979dd7890302cf73cc9db5f0cd2e70958652c9ae62ba3e1e40ee523da5550",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f0_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f0_s31.pt"
+      },
+      {
+        "bytes": 2198179,
+        "category": "checkpoints",
+        "sha256": "075643d09617e1d4c742191ef9581da026e0f7b9a27503180d92b9f15b9b308a",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f0_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f0_s32.pt"
+      },
+      {
+        "bytes": 2198179,
+        "category": "checkpoints",
+        "sha256": "9b408c4dd24ef4209ca2cbf212371b6f3c43979909e473f46853684b6839fc0a",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f0_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f0_s33.pt"
+      },
+      {
+        "bytes": 2195939,
+        "category": "checkpoints",
+        "sha256": "c1289c7ccd833c8070d88477192248872a8b302288f2bdd5b8ce4db6e501e443",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f1_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f1_s31.pt"
+      },
+      {
+        "bytes": 2195939,
+        "category": "checkpoints",
+        "sha256": "76360795e32840064bdee6a8c99d66082fdc009a89db1c5f8c1da7c7f2887148",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f1_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f1_s32.pt"
+      },
+      {
+        "bytes": 2195939,
+        "category": "checkpoints",
+        "sha256": "eec7905b5e43f0d9f917fe6017d515016256251c10d5dd6310eeaabc8e4f2e49",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f1_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f1_s33.pt"
+      },
+      {
+        "bytes": 2201123,
+        "category": "checkpoints",
+        "sha256": "8912981107f1c13564d7ccd8c2af2bd3c2bcff748e9359572bee4ff22b517ad6",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f2_s31.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f2_s31.pt"
+      },
+      {
+        "bytes": 2201123,
+        "category": "checkpoints",
+        "sha256": "ecfb8cb06d80ccf11873d16b41d7075789a5a5fc441559484ad62682e83102d1",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f2_s32.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f2_s32.pt"
+      },
+      {
+        "bytes": 2201123,
+        "category": "checkpoints",
+        "sha256": "e6b7cc4e3ac4f5ac3a3a50eeb95e6321882f803d6a814f5af01c702d053f05ff",
+        "source_path": "artifacts/cache/local/phase30x_nugget_r1_f2_s33.pt",
+        "view_path": "outputs/models/mortality_nugget/checkpoints/phase30x_nugget_r1_f2_s33.pt"
+      },
+      {
+        "bytes": 51541,
+        "category": "logs",
+        "sha256": "799aa56b2bce1a4622ea04b509ef6a06026cbf23de5a94f8fc99a42ebd5834f4",
+        "source_path": "outputs/legacy/log_phase30_nugget_crosssplit.txt",
+        "view_path": "outputs/models/mortality_nugget/logs/log_phase30_nugget_crosssplit.txt"
+      },
+      {
+        "bytes": 6539,
+        "category": "logs",
+        "sha256": "cbbbec74067a0e1b86ba96aadb9e7a5535f84261fbe58cb8dfc2ef471c59c333",
+        "source_path": "outputs/legacy/log_phase30_nugget_replicates.txt",
+        "view_path": "outputs/models/mortality_nugget/logs/log_phase30_nugget_replicates.txt"
+      },
+      {
+        "bytes": 21318,
+        "category": "metadata",
+        "sha256": "d75137a1a74ceee0328f7aa9b7bfa9573d14c2b8265dd5975f6b6b41bd04ff91",
+        "source_path": "outputs/legacy/phase30_nugget_bank.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30_nugget_bank.json"
+      },
+      {
+        "bytes": 34842,
+        "category": "metadata",
+        "sha256": "5ff558900dcb0284189a684494f0665e21d64d9ff65136d392413556a7855827",
+        "source_path": "outputs/legacy/phase30_nugget_s31_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30_nugget_s31_meta.json"
+      },
+      {
+        "bytes": 34874,
+        "category": "metadata",
+        "sha256": "409564d9f70933ee4873c99894a0c4c4ac8713a1ceff3dfd14f43ce639066766",
+        "source_path": "outputs/legacy/phase30_nugget_s32_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30_nugget_s32_meta.json"
+      },
+      {
+        "bytes": 34830,
+        "category": "metadata",
+        "sha256": "446535d058335687fc388adf0ecb07183478cada9a2c47955d0e073582eb33ce",
+        "source_path": "outputs/legacy/phase30_nugget_s33_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30_nugget_s33_meta.json"
+      },
+      {
+        "bytes": 7410,
+        "category": "metadata",
+        "sha256": "0f684299e128fc1fc30cd59250abd47eec22f577075c082c57560967b982216a",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7430,
+        "category": "metadata",
+        "sha256": "9b4eaa834ab60fdeacf1c6a2249de73ae64cd4e38c8910b50a1a8ad826ac759b",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7396,
+        "category": "metadata",
+        "sha256": "53806654a4702c9776c5eec417c5dd4bc136d4e7cc754321c06c3b86eb456867",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7436,
+        "category": "metadata",
+        "sha256": "f5ba65f94dc2517e425195df42537198a8589a20ee38067cce469e02673d8be3",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7413,
+        "category": "metadata",
+        "sha256": "607d89f9659f45c5dd36a5a761ec16a980c4259ca0f2d2dd2a53ea39a88bdf55",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7388,
+        "category": "metadata",
+        "sha256": "2097f24f17b4f557d2d8e530b4335a5c964721130daae85f2862177ce8fdccc7",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7385,
+        "category": "metadata",
+        "sha256": "37edb7641abd07f99449e42e18d1747fbefa33fe2127a101d0bc84969e371fb1",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7405,
+        "category": "metadata",
+        "sha256": "034086d5bbf32a4043c553490abecd1c2c1cb690493b3027945b9e8443c16664",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7415,
+        "category": "metadata",
+        "sha256": "4f0238bd91140fdb9fbf91e48b464e2a1fc6f7ede81473a6df8f4ba997d4557e",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r0_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7413,
+        "category": "metadata",
+        "sha256": "592792b49145cebc2ec509ce93492ba48b88a7b8cc5dd17d7a19afd6f0b76105",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7442,
+        "category": "metadata",
+        "sha256": "01821b3f5b8cf54083f333bfa11e946f79d94f6bde56e0a687169e11c275d9ad",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7368,
+        "category": "metadata",
+        "sha256": "421500da1d73a4f0fb49699b225001bcebe6884fc1edf7c6e2694763dc231504",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7396,
+        "category": "metadata",
+        "sha256": "1d3d66785351d9d0fbbf62ce4c9bd158108eb8d30cff1b906aefba3dd8e6d112",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7411,
+        "category": "metadata",
+        "sha256": "72efe160c3de419c06d65169a04f00205b1e1bf2aa8eb79ba7b687cb6e6b1389",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7399,
+        "category": "metadata",
+        "sha256": "dd14bd60c938029ecbc93b8c1a6d08fe4e1bb2750a715a4c10cf10922122db3a",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7429,
+        "category": "metadata",
+        "sha256": "51db97447040e209e3b18f18fa4bf43a0d9f61c0082335528a537abb3a884935",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7436,
+        "category": "metadata",
+        "sha256": "d2692b15369b07a8624f914397355f8caee0cc80f9f6a40f585e4751a3623529",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7393,
+        "category": "metadata",
+        "sha256": "769ccb7b4595bf14c973b53da1d03e9e79118dfe1749dd13701ebe95fe2f56c0",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/mortality_nugget/metadata/phase30x_nugget_r1_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 79218,
+        "category": "metrics",
+        "sha256": "7af2d4f7f078bf3b5a162665de63a98aa230ba0fc154b57de76c73458b7b27c6",
+        "source_path": "outputs/legacy/phase30_nugget_s31_current_split_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30_nugget_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79037,
+        "category": "metrics",
+        "sha256": "bd4334f819490dab43695c07637a1faed2154709f961e6411d848dde2fd4a6c5",
+        "source_path": "outputs/legacy/phase30_nugget_s32_current_split_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30_nugget_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79252,
+        "category": "metrics",
+        "sha256": "5b800ab50cfa806b3ae3c4ff026658d1ba56693aef381cddbb9f99f0c7e2ed4d",
+        "source_path": "outputs/legacy/phase30_nugget_s33_current_split_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30_nugget_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 16584,
+        "category": "metrics",
+        "sha256": "9894e07f5dc5d254fed2a129e815e3f81c4ac447a356ffd54d444b46c77af5f4",
+        "source_path": "outputs/legacy/phase30x_nugget_aggregate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_aggregate.json"
+      },
+      {
+        "bytes": 4705,
+        "category": "metrics",
+        "sha256": "8f138c06b0193d6cb8e85315eb8c42368722e75a0e9d01b07dca5d454f3b63be",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55306,
+        "category": "metrics",
+        "sha256": "e96ffbdf5c43f5c15ab5bc0423ab5671747519c0d0d4cdcc5a46df5bdb4c0579",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s31_score.json"
+      },
+      {
+        "bytes": 4725,
+        "category": "metrics",
+        "sha256": "2b29f924bfad77b23b79722305dd1bbda6624336c2d5fcfe274b813c7ce6d565",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55198,
+        "category": "metrics",
+        "sha256": "01175e297df9176eb400725ae49f78a12328c629cfbd3c6bc9c94d94df010827",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s32_score.json"
+      },
+      {
+        "bytes": 4691,
+        "category": "metrics",
+        "sha256": "3c402a3acde69e8fa5961cf2c72d95012f6eafd44837a960e0bd81a3409c631e",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55341,
+        "category": "metrics",
+        "sha256": "c4aacce2df67a0ab1e85eab3bb8bdde9c43e31f677ed85324f9d86f367fedc8f",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f0_s33_score.json"
+      },
+      {
+        "bytes": 4731,
+        "category": "metrics",
+        "sha256": "a1b1cb81173f687da208d8d78f73be93629564ad2737d375d4d83dcbdb4f15ea",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55354,
+        "category": "metrics",
+        "sha256": "4fcec7d9f2c869eb6ba2a7ec647c472f2d1cb79eb671d060c34d46b5f09413bd",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s31_score.json"
+      },
+      {
+        "bytes": 4708,
+        "category": "metrics",
+        "sha256": "0e4a016d13d65c1b8813c852c982dff63f885b02e0f7d9272037667398198e26",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55487,
+        "category": "metrics",
+        "sha256": "6c0a8efaf20bfbb945941f5da0c45e394ef89a8f18451cca3bb23c4381220ece",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s32_score.json"
+      },
+      {
+        "bytes": 4683,
+        "category": "metrics",
+        "sha256": "0f78d5a7a29551a3e2b845e4de91ec4fcbd60b5f4986831eef36a008bc7821d2",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55464,
+        "category": "metrics",
+        "sha256": "6904d46a647cd0c8bd2750ace93c7524f079e2f8fa9f774eb30d66b0542c41cd",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f1_s33_score.json"
+      },
+      {
+        "bytes": 4680,
+        "category": "metrics",
+        "sha256": "3d5a5e82820d35fc6f284f481afa6cc3c8ee6fb38221f8b96e441b01061f3990",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54256,
+        "category": "metrics",
+        "sha256": "964386eeadca9b3965ed8e364a3177e2a712e9968e76ffc57271fb310e9c7df1",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s31_score.json"
+      },
+      {
+        "bytes": 4700,
+        "category": "metrics",
+        "sha256": "4aa534123e141eb6f1a57b9e3332abdfdba8f8f72887710e5b954e7ed78885e2",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54353,
+        "category": "metrics",
+        "sha256": "fe06c1bd4fe02de21c9cfd3386cf5b1dcc5409f113ef1cfed551e953685c8205",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s32_score.json"
+      },
+      {
+        "bytes": 4710,
+        "category": "metrics",
+        "sha256": "6d0cd3149d76317fcaae2c2e9c997408f41f30e39c17cd8e3384de3c64c034dd",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54248,
+        "category": "metrics",
+        "sha256": "89b89270198d9820c83caba1924cb5b8780cbb22829572ff3a917b031d643e7b",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r0_f2_s33_score.json"
+      },
+      {
+        "bytes": 4708,
+        "category": "metrics",
+        "sha256": "ab6f82afe23e7acb48b90dfb6fabd74318969bba84c1064939c43c2296cb24df",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55379,
+        "category": "metrics",
+        "sha256": "24c5bda87b9e6becfee57915f827129c15ae47d87c6ad8dda6440a9b6682b9bb",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s31_score.json"
+      },
+      {
+        "bytes": 4737,
+        "category": "metrics",
+        "sha256": "5176bf5ac022548591ac69cbce679963c23d13577b90348f9af07237f2fd3590",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55339,
+        "category": "metrics",
+        "sha256": "e5d1b35ac2df10ccd2d7505551b4cb8915fe21bbd7979155454694c2462c73d0",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s32_score.json"
+      },
+      {
+        "bytes": 4663,
+        "category": "metrics",
+        "sha256": "b45d11d4b78ae1a2c8e773548e66acc568d2b97121f9f0907469906eab9d5338",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55355,
+        "category": "metrics",
+        "sha256": "c4de7c7e4f16478b8caf994133d1d35109536f952889e7c2dd21f57017920302",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f0_s33_score.json"
+      },
+      {
+        "bytes": 4691,
+        "category": "metrics",
+        "sha256": "b2ca46cf5f3d969800932ecf02e6bf36297cdc2612aa67d8004f65d320c8ffa5",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55283,
+        "category": "metrics",
+        "sha256": "f5700cce120e9f1b853e94dc504044de6aa571207d751497e7a6475c11640763",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s31_score.json"
+      },
+      {
+        "bytes": 4706,
+        "category": "metrics",
+        "sha256": "571d5b1897557cf1f3f38ccd76af44155e541a44865ef1fbe3977fcd7dfe276c",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55461,
+        "category": "metrics",
+        "sha256": "b2780af06f9c549a5d494f11dea7e2c189866fe67b48b28b1323b6b9e865c957",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s32_score.json"
+      },
+      {
+        "bytes": 4694,
+        "category": "metrics",
+        "sha256": "c917ae3377b8daa9181b03229df4a758cd12e7ad8f6440e24931d87dcf2899bb",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55256,
+        "category": "metrics",
+        "sha256": "53f56f698b8e8049803146492925362fe749485cbb7b81f66f5db056c291d076",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f1_s33_score.json"
+      },
+      {
+        "bytes": 4724,
+        "category": "metrics",
+        "sha256": "4574ce492f8dcd44883214374777af53ff4af76ac83647862d9414ebda5d8d78",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54355,
+        "category": "metrics",
+        "sha256": "e9cb4d8783d836acebba617508e10d23e3aec5365f2855c35149b2b00a55d037",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s31_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s31_score.json"
+      },
+      {
+        "bytes": 4731,
+        "category": "metrics",
+        "sha256": "6c805e359a1afce26578d4951abbe4b74ce2f0bf50e44138c716a9a84ddeaff8",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54490,
+        "category": "metrics",
+        "sha256": "1d25a5a3bf46667a9236a2fa34d6e195218c4ebc9d74be7fbe01dbb250f0eede",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s32_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s32_score.json"
+      },
+      {
+        "bytes": 4688,
+        "category": "metrics",
+        "sha256": "3c3e6d83acd95674911fc1ee24a5351390ad26247d4b98249a23a944edefba6b",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54445,
+        "category": "metrics",
+        "sha256": "4be8c32f341cf865ad0e10e122588b060e4a6c0e2bce027b6198836f1b4c6faa",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s33_score.json",
+        "view_path": "outputs/models/mortality_nugget/metrics/phase30x_nugget_r1_f2_s33_score.json"
+      },
+      {
+        "bytes": 570267,
+        "category": "plots",
+        "sha256": "48578bae3659ed6a2bec01df13b0e5aa927b36b4e923e67bb3e34ea7ce699639",
+        "source_path": "outputs/legacy/phase30_figures/phase30_nugget_posterior.png",
+        "view_path": "outputs/models/mortality_nugget/plots/phase30_nugget_posterior.png"
+      },
+      {
+        "bytes": 407693,
+        "category": "plots",
+        "sha256": "9812758fb42069f0ea7dc032020370334998764955475930fe418dc746b8485c",
+        "source_path": "outputs/legacy/phase30_figures/phase30_nugget_predcheck.png",
+        "view_path": "outputs/models/mortality_nugget/plots/phase30_nugget_predcheck.png"
+      },
+      {
+        "bytes": 264549,
+        "category": "posteriors",
+        "sha256": "ffac445386c98c5fd5a8a41c3e5648cd1957e7a7d5ee990d94517bb4673f4701",
+        "source_path": "outputs/legacy/phase30_nugget_s31_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30_nugget_s31_posterior.pt"
+      },
+      {
+        "bytes": 264549,
+        "category": "posteriors",
+        "sha256": "55a1df940229c3bfac07b476a8bf4ba19b85f63a490c7e13654d4aa2dc556999",
+        "source_path": "outputs/legacy/phase30_nugget_s32_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30_nugget_s32_posterior.pt"
+      },
+      {
+        "bytes": 264549,
+        "category": "posteriors",
+        "sha256": "c2dcd7d8d24b1cb0f8898dd0e41546b50034a9a2a6dc4c60f772b69102d7d8ba",
+        "source_path": "outputs/legacy/phase30_nugget_s33_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30_nugget_s33_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "23846b53b3b1b67c477e2a9d50f935c9b7b5a6a636e89c005499f4423ae3a085",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "9c997b107474001c3c5b2c575905a26dc1940440176a8b2e12cd406ec1d81dbf",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "ee9c15f3a4aeb9011ce8491f1a66eeac8a6c307293a15325270981dab01242b4",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "5cb4aecfdc0effd01cdbc95d4c9c6c42e52ee937403e4362ffea29918bc2b66e",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "c27a9cdc2e48b98fc651fb953ee2c122ff93a09c9bded469a7345a88e6556ce7",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "4ab4955a863e8ee2d141549541a6d52a96e5862bcd28a89c4334ba9aa03e8668",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "a9d54166edc54617f762c1757e289026fab007a71309f0d3e4f4267acb597833",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "6446d49a0d72fe608856bc9b3bf2eb1aa1a8a964e309fe8d8995b769f03ba581",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "80aab229895ae348e816347887917923f6f19e8a33787993f6cf24e75c32a3b6",
+        "source_path": "outputs/legacy/phase30x_nugget_r0_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r0_f2_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "1327691eb729792b52350755a8dd7f6c5070d7fb608a1de84ae9212bb674bd29",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "304da0431d274de55e99037cd4c93c57176df1d72c4fa6fdc02d011a9a75e3e1",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "e0c57c6e3b0ecf03ce52b12af400d1df9516b39a0add74dbc647ddcba3d78a56",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "4ce5309536861143eb51a6757ad0638fd2c5a667bb31bbd058ca0d52b73ac098",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "0be6eb947aaa5d32fa4f57b2aa6c840f5940221fecfb026b99b4cb5a521c196f",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "d0b6eea87782a295525dfc91a365675fa8faff2b9fc6a8bb012078b006aeb68c",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "4cc81fe0f156b9746ce76b674b822246ba5a0669901d111e4b50ae6e2e98817c",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "b1915d6e0d8749c09a87f2ef7f02110202f4298b1bf52023256d3eb9f9bcf3fb",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264429,
+        "category": "posteriors",
+        "sha256": "736b853ffa30a48cd27d704cd4359031d75f4221839f418c3b1ecf700ea5b35a",
+        "source_path": "outputs/legacy/phase30x_nugget_r1_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/mortality_nugget/posteriors/phase30x_nugget_r1_f2_s33_candidate_posterior.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "bank",
+          "--variant",
+          "nugget"
+        ],
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "train",
+          "--variant",
+          "nugget",
+          "--seed",
+          "{seed}"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "bank",
+          "--variant",
+          "nugget"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "train",
+          "--variant",
+          "nugget",
+          "--seed",
+          "{seed}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/mortality_nugget/metrics/standardized_metrics.csv",
+      "sha256": "8ca36eda6c977a258ef122c6e72e3507de6a484a40e3d06838539c114f93cc62"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/mortality_nugget/plots/standardized/scorecard.png",
+      "sha256": "c50cdb9f4050ad74271e797a2dc105e455e4dca6507432dfb51b4c8335bba0c0"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

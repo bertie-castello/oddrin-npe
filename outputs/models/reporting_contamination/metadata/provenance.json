@@ -1,0 +1,167 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_contaminated.py",
+    "sha256": "454f639744542e5e2c270a003e90bc3eaa50a1dcbd1fc054d5f94d33daedb3b3"
+  },
+  "model": {
+    "family": "observation-error NPE",
+    "id": "reporting_contamination",
+    "label": "Reporting-contamination NPE",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 7263686,
+    "categories": {
+      "checkpoints": 2,
+      "metrics": 2,
+      "plots": 6,
+      "posteriors": 2,
+      "predictions": 2
+    },
+    "count": 14,
+    "records": [
+      {
+        "bytes": 2177973,
+        "category": "checkpoints",
+        "sha256": "955628bb11e68bf8c19aa3c8cbc359894daf161f2bb63764638a28296fb95225",
+        "source_path": "artifacts/cache/cuda/npe_contam.pt",
+        "view_path": "outputs/models/reporting_contamination/checkpoints/npe_contam.pt"
+      },
+      {
+        "bytes": 2177973,
+        "category": "checkpoints",
+        "sha256": "955628bb11e68bf8c19aa3c8cbc359894daf161f2bb63764638a28296fb95225",
+        "source_path": "artifacts/cache/local/npe_contam.pt",
+        "view_path": "outputs/models/reporting_contamination/checkpoints/npe_contam__cache__local.pt"
+      },
+      {
+        "bytes": 1980,
+        "category": "metrics",
+        "sha256": "41f26a8d64d87cd253275fb312d2057e70501ff0a4251d1507feaf43363bd013",
+        "source_path": "outputs/legacy/phase2_npe_contam_metrics.txt",
+        "view_path": "outputs/models/reporting_contamination/metrics/phase2_npe_contam_metrics.txt"
+      },
+      {
+        "bytes": 1980,
+        "category": "metrics",
+        "sha256": "41f26a8d64d87cd253275fb312d2057e70501ff0a4251d1507feaf43363bd013",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_metrics.txt",
+        "view_path": "outputs/models/reporting_contamination/metrics/phase2_npe_contam_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 40201,
+        "category": "plots",
+        "sha256": "b48a12e78c306e07ab4c80de1954b875ab5f0ad3f9aa30dd6d411ca883243b9a",
+        "source_path": "outputs/legacy/phase2_npe_contam_loss.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_loss.png"
+      },
+      {
+        "bytes": 40201,
+        "category": "plots",
+        "sha256": "b48a12e78c306e07ab4c80de1954b875ab5f0ad3f9aa30dd6d411ca883243b9a",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_loss.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 134708,
+        "category": "plots",
+        "sha256": "c93d58e78908233f1e8404ad5f84f6d59951d360d9da8b1eb301c2afca2f10a4",
+        "source_path": "outputs/legacy/phase2_npe_contam_posteriors.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_posteriors.png"
+      },
+      {
+        "bytes": 134708,
+        "category": "plots",
+        "sha256": "c93d58e78908233f1e8404ad5f84f6d59951d360d9da8b1eb301c2afca2f10a4",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_posteriors.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 277729,
+        "category": "plots",
+        "sha256": "afb9c7f23fc3d0e24312d5cdaa1db9bca5e3cb6cc571de3d0d8bd84f094f1a01",
+        "source_path": "outputs/legacy/phase2_npe_contam_predcheck.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_predcheck.png"
+      },
+      {
+        "bytes": 277729,
+        "category": "plots",
+        "sha256": "afb9c7f23fc3d0e24312d5cdaa1db9bca5e3cb6cc571de3d0d8bd84f094f1a01",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_predcheck.png",
+        "view_path": "outputs/models/reporting_contamination/plots/phase2_npe_contam_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 229587,
+        "category": "posteriors",
+        "sha256": "699f6fcdceb1432155d7f42d644fa2b9dc128e7271a2b8b05777ee45e7d5d697",
+        "source_path": "outputs/legacy/phase2_npe_contam_posterior.parquet",
+        "view_path": "outputs/models/reporting_contamination/posteriors/phase2_npe_contam_posterior.parquet"
+      },
+      {
+        "bytes": 229587,
+        "category": "posteriors",
+        "sha256": "699f6fcdceb1432155d7f42d644fa2b9dc128e7271a2b8b05777ee45e7d5d697",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_posterior.parquet",
+        "view_path": "outputs/models/reporting_contamination/posteriors/phase2_npe_contam_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 769665,
+        "category": "predictions",
+        "sha256": "279fd8d3aec3992388bb6707a933885ade52b69f334aa64759c337337541a7a1",
+        "source_path": "outputs/legacy/phase2_npe_contam_predictive_poly.parquet",
+        "view_path": "outputs/models/reporting_contamination/predictions/phase2_npe_contam_predictive_poly.parquet"
+      },
+      {
+        "bytes": 769665,
+        "category": "predictions",
+        "sha256": "279fd8d3aec3992388bb6707a933885ade52b69f334aa64759c337337541a7a1",
+        "source_path": "outputs/legacy_cuda/phase2_npe_contam_predictive_poly.parquet",
+        "view_path": "outputs/models/reporting_contamination/predictions/phase2_npe_contam_predictive_poly__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase2_contaminated.py",
+          "--name",
+          "npe_contam"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase2_contaminated.py",
+          "--name",
+          "npe_contam"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/reporting_contamination/metrics/standardized_metrics.csv",
+      "sha256": "e43dc35e77a31a8ea759c2eb9c1569988f3172964bbbf2ce61ae3b067bef1259"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/reporting_contamination/plots/standardized/scorecard.png",
+      "sha256": "cf4cf7701aa7481a8ed1e037beea3056c046145fbbf26ee380a6e371d2e90b64"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

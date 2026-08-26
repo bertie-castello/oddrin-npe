@@ -31,6 +31,7 @@ Validate a source-only checkout before downloading large artifacts:
 ```bash
 .venv/bin/python scripts/check_project.py --source-only
 .venv/bin/python scripts/check_entrypoints.py
+.venv/bin/python scripts/verify_models.py
 .venv/bin/oddrin-npe list models
 ```
 
@@ -42,7 +43,11 @@ as checksum-verified GitHub Release assets. After a release is published:
   --repository OWNER/oddrin-npe \
   --group simulation_banks \
   --group trained_models \
+  --group results \
   --group input_data
+
+# Rebuild model views and verify the restored artifact tree.
+make verify
 ```
 
 ## Public model interface
@@ -133,6 +138,21 @@ make plots
 make audit
 ```
 
+`scripts/build_provenance.py` writes
+`outputs/models/<model-id>/metadata/provenance.json` for every model. These
+records bind each reproduction recipe and implementation hash to every
+preserved result through `artifacts/manifest.csv`; the consolidated audit is
+`outputs/comparison/reproduction_audit.csv`.
+
+`scripts/verify_models.py` deterministically renders every recipe, initializes
+all referenced implementations, and can execute exact seeded replays of the
+four core simulators using `--simulate-core`. Its checked report is
+`outputs/comparison/execution_smoke_audit.csv`; it explicitly distinguishes
+bounded smoke verification from a full-budget retraining campaign.
+`scripts/verify_banks.py` separately checks contiguous chunk layout and any
+retained per-chunk checksums; its audit currently identifies the five offloaded
+banks that must be recovered before Release construction can pass.
+
 The consolidated comparison is
 [`outputs/comparison/all_models.csv`](outputs/comparison/all_models.csv), with
 definitions in
@@ -168,5 +188,6 @@ verified all 5,031 pre-existing data/model/result files byte-for-byte; current
 release preparation additionally fails closed when a declared bank is missing.
 
 See [the architecture guide](docs/ARCHITECTURE.md),
+[reproducibility contract](docs/REPRODUCIBILITY.md),
 [model-selection evidence](docs/MODEL_SELECTION_FINAL.md), and
 [remote GPU instructions](docs/operations/REMOTE_GPU.md).

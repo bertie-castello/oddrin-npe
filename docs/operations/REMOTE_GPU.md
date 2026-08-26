@@ -122,6 +122,18 @@ PY=python ./legacy/run_phase4.sh
 ./scripts/download_pod.sh
 ```
 
+To recover the five historical banks that were deliberately offloaded outside
+the checkout, first preview the exact paths and then opt into the copy:
+
+```bash
+POD_IP=<ip> POD_PORT=<port> python scripts/recover_gpu_banks.py
+POD_IP=<ip> POD_PORT=<port> python scripts/recover_gpu_banks.py --apply
+python scripts/verify_banks.py --full-hash
+```
+
+`NPE_REMOTE_OFFLOAD` can override the remote parent. If omitted, the recovery
+tool infers it from the preserved broken links.
+
 Gotchas:
 - The step-2 rsync excludes `*.pt`, so `artifacts/cache/local/events.pt` and
   `artifacts/cache/local/multi_impacts.pt` are rebuilt on the pod from
@@ -227,8 +239,9 @@ export POD_IP=<ip> POD_PORT=<port>      # from the RunPod Connect panel
 ./scripts/download_pod.sh               # -> artifacts/cache/cuda, outputs/legacy_cuda
 ```
 
-The Phase 5 modules and scripts live inside `npe_oddrin/` and `scripts/`, so
-they are covered by the existing sync -- no new paths to add. Banks are NOT
+The package, compatibility modules, and frozen executables live inside `src/`,
+`npe_oddrin/`, `legacy/`, and `scripts/`; the upload wrapper syncs all four.
+Banks are NOT
 uploaded: `run_phase5.sh`'s `bank` stage rebuilds them on the GPU in about a
 minute, and the ACE pair bank is built on demand by `phase5_ace.py`.
 

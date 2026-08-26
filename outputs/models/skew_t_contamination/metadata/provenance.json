@@ -1,0 +1,110 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_skewt.py",
+    "sha256": "e7d0444119cf220114493fbd6264931540712abe799e9cf0928aaabe720af61b"
+  },
+  "model": {
+    "family": "latent and observation-error NPE",
+    "id": "skew_t_contamination",
+    "label": "Skew-t plus contamination NPE",
+    "n_parameters": 16,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 3610058,
+    "categories": {
+      "checkpoints": 1,
+      "metrics": 1,
+      "plots": 3,
+      "posteriors": 1,
+      "predictions": 1
+    },
+    "count": 7,
+    "records": [
+      {
+        "bytes": 2286255,
+        "category": "checkpoints",
+        "sha256": "5b9c59abf9424f7d342d4cc738609bda4ab5b74c76f9ae7c58642479571af38b",
+        "source_path": "artifacts/cache/local/npe_skewt_contam.pt",
+        "view_path": "outputs/models/skew_t_contamination/checkpoints/npe_skewt_contam.pt"
+      },
+      {
+        "bytes": 1612,
+        "category": "metrics",
+        "sha256": "ab5a0169332d73a47c13d1190132e271464e3e3b00dea4e79c0444b2a1fd9c82",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_metrics.txt",
+        "view_path": "outputs/models/skew_t_contamination/metrics/phase2_npe_skewt_contam_metrics.txt"
+      },
+      {
+        "bytes": 36621,
+        "category": "plots",
+        "sha256": "57b7ee7aa2dd46ae2cf01e6cebb23b760e129833f2a9328cb605329bc1923282",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_loss.png",
+        "view_path": "outputs/models/skew_t_contamination/plots/phase2_npe_skewt_contam_loss.png"
+      },
+      {
+        "bytes": 138298,
+        "category": "plots",
+        "sha256": "0708f669c37b25c086d4ac50163f09b70332b7422327d6bfa38bbedcbe746cd4",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_posteriors.png",
+        "view_path": "outputs/models/skew_t_contamination/plots/phase2_npe_skewt_contam_posteriors.png"
+      },
+      {
+        "bytes": 127221,
+        "category": "plots",
+        "sha256": "93e4d1e8a6efaf491cb33964ff88d9e22bc72df142672a66665b7716d83c0156",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_predcheck.png",
+        "view_path": "outputs/models/skew_t_contamination/plots/phase2_npe_skewt_contam_predcheck.png"
+      },
+      {
+        "bytes": 262944,
+        "category": "posteriors",
+        "sha256": "e6b0743603ecf27ffd9ca7ff0b0de79d816f72758768083b402dfc9b21a130ee",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_posterior.parquet",
+        "view_path": "outputs/models/skew_t_contamination/posteriors/phase2_npe_skewt_contam_posterior.parquet"
+      },
+      {
+        "bytes": 757107,
+        "category": "predictions",
+        "sha256": "061b8d72ddcff48cb91a951a980687b887ea7226fc35048e2522bce5b33defb3",
+        "source_path": "outputs/legacy/phase2_npe_skewt_contam_predictive_poly.parquet",
+        "view_path": "outputs/models/skew_t_contamination/predictions/phase2_npe_skewt_contam_predictive_poly.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase2_skewt.py",
+          "--variant",
+          "contam"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/skew_t_contamination/metrics/standardized_metrics.csv",
+      "sha256": "21bfc19b1304eaee53319b2ed44ba2708007a1aeb1e81faa413a7e0c97af2b4c"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/skew_t_contamination/plots/standardized/scorecard.png",
+      "sha256": "27d23fb88106482299a23457b8311e4f4e5854211b29c40757e6750fcbf31c66"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

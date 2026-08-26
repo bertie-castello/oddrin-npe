@@ -1,0 +1,1226 @@
+{
+  "implementation": {
+    "path": "legacy/phase17_contamination.py",
+    "sha256": "2f3db85b511a010443b768f261b32e59bdea9fd8d5cc2237788b8f34880c53ca"
+  },
+  "model": {
+    "family": "observation-error NPE",
+    "id": "covariate_contamination",
+    "label": "Covariate-dependent contamination",
+    "n_parameters": 17,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "exploratory"
+  },
+  "preserved_artifacts": {
+    "bytes": 113928444,
+    "categories": {
+      "checkpoints": 39,
+      "metadata": 39,
+      "metrics": 42,
+      "posteriors": 39,
+      "predictions": 6
+    },
+    "count": 165,
+    "records": [
+      {
+        "bytes": 2371778,
+        "category": "checkpoints",
+        "sha256": "cbb57e7ceb4a25822a9f0b69b1ff79b487efae310c31b5fba95520593afa5a1c",
+        "source_path": "artifacts/cache/local/phase17_tcontam_covariate_s31.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase17_tcontam_covariate_s31.pt"
+      },
+      {
+        "bytes": 2371778,
+        "category": "checkpoints",
+        "sha256": "85ed884e68b424125cfc2ca731c8fcc863a9cafdd655fbfa2ba8772f27406e2e",
+        "source_path": "artifacts/cache/local/phase17_tcontam_covariate_s32.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase17_tcontam_covariate_s32.pt"
+      },
+      {
+        "bytes": 2371778,
+        "category": "checkpoints",
+        "sha256": "c3a8863da78eba8d0bd979c597b9d269d6aafbd214e722bd7f2109c8d1ad1e38",
+        "source_path": "artifacts/cache/local/phase17_tcontam_covariate_s33.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase17_tcontam_covariate_s33.pt"
+      },
+      {
+        "bytes": 2363807,
+        "category": "checkpoints",
+        "sha256": "564f90c38b3dee0c2da7428a673cbb75f1544908367605dd5176670d9b4a1ddd",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s31_candidate.pt"
+      },
+      {
+        "bytes": 2147935,
+        "category": "checkpoints",
+        "sha256": "499c1c6f23e4894ccecf891d56a0dab324c102b7aea7946baa9e3b90b5d0c024",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s31_reference.pt"
+      },
+      {
+        "bytes": 2363807,
+        "category": "checkpoints",
+        "sha256": "568f025215d5e83f5093ede8866cd72ad36f277db5b03be73ba9b5c88e60327a",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s32_candidate.pt"
+      },
+      {
+        "bytes": 2147935,
+        "category": "checkpoints",
+        "sha256": "040b40e923f6491b45cb51fec6f1bff694b1e2f0f72e34fc35bc0f869d29e5e0",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s32_reference.pt"
+      },
+      {
+        "bytes": 2363807,
+        "category": "checkpoints",
+        "sha256": "a676081e8731a3b3b5ece406886b8e766f23b88952e7253202a726358afbcaa7",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s33_candidate.pt"
+      },
+      {
+        "bytes": 2147935,
+        "category": "checkpoints",
+        "sha256": "ab08a4c4e067fe92f3e3ebc7c448db0db3d895a5c7b4a67cbcd2478c4c43c4b5",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f0_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f0_s33_reference.pt"
+      },
+      {
+        "bytes": 2359455,
+        "category": "checkpoints",
+        "sha256": "f908666497a7f71268d13774059737811dd425800b3e1bed041bd676a565d225",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s31_candidate.pt"
+      },
+      {
+        "bytes": 2143583,
+        "category": "checkpoints",
+        "sha256": "8f8759b9aae69ee06f43f57467ea53953d74e603736dca22a888962928132163",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s31_reference.pt"
+      },
+      {
+        "bytes": 2359455,
+        "category": "checkpoints",
+        "sha256": "e9037250902b92dbde3c6514b6b393d15cbffc378f5ca3f0466059c7c1a8b2a0",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s32_candidate.pt"
+      },
+      {
+        "bytes": 2143583,
+        "category": "checkpoints",
+        "sha256": "f9d7fda7f7080dfe789ce40683d801044eef031460215e9d3f95762d437b7bad",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s32_reference.pt"
+      },
+      {
+        "bytes": 2359455,
+        "category": "checkpoints",
+        "sha256": "5fa92e53ed3ad829f0c12971ae583dfe1f47446dd39953c9fd0f6bbafd10a319",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s33_candidate.pt"
+      },
+      {
+        "bytes": 2143583,
+        "category": "checkpoints",
+        "sha256": "812941b7af54982d9feccc7cb2dbe632ff35cf44819df841c6a2340df3ebd436",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f1_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f1_s33_reference.pt"
+      },
+      {
+        "bytes": 2361439,
+        "category": "checkpoints",
+        "sha256": "e71635426e8e383df80c1c9e7903cf8efc1b6581bbcd225bca4e7ed87eaab1d8",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s31_candidate.pt"
+      },
+      {
+        "bytes": 2145567,
+        "category": "checkpoints",
+        "sha256": "b76ac8399fe7ca4d40655270163f1427ad84ff442bd4754d6d91c9473cb9a171",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s31_reference.pt"
+      },
+      {
+        "bytes": 2361439,
+        "category": "checkpoints",
+        "sha256": "2e0d69ae92c90bb287741aa3102c94ebbe24804207c6ba906bc8ec66242d2d23",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s32_candidate.pt"
+      },
+      {
+        "bytes": 2145567,
+        "category": "checkpoints",
+        "sha256": "a348be3203f6a8b885d1b80ae2cb684f202b59d19ebcb1fb012f0ba7e94646d5",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s32_reference.pt"
+      },
+      {
+        "bytes": 2361439,
+        "category": "checkpoints",
+        "sha256": "6b4e3b0f8a177de5111bff77907f34c0d26c12b5811d704c58512f20a0a7aca3",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s33_candidate.pt"
+      },
+      {
+        "bytes": 2145567,
+        "category": "checkpoints",
+        "sha256": "99c635a56d9e667ee2cd8710ff8b3caf46f61b53dac60655562abba5e55fabcd",
+        "source_path": "artifacts/cache/local/phase21v3_r0_f2_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r0_f2_s33_reference.pt"
+      },
+      {
+        "bytes": 2361375,
+        "category": "checkpoints",
+        "sha256": "4b7ceca8fb9dbd9b31ef230c03d060203761b4d2d8241ac0f806ece3642fbdb9",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s31_candidate.pt"
+      },
+      {
+        "bytes": 2145503,
+        "category": "checkpoints",
+        "sha256": "7a412899fbdd5cc1d76e376554c11fc9983cfa7fbbd18fdc68f091741acb4232",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s31_reference.pt"
+      },
+      {
+        "bytes": 2361375,
+        "category": "checkpoints",
+        "sha256": "c9dae33fad6e9c62d276452c7a1d1562dece9bd9aafb4020d71a3173d7fd1c2c",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s32_candidate.pt"
+      },
+      {
+        "bytes": 2145503,
+        "category": "checkpoints",
+        "sha256": "b1ee122efd0daa436dfcbeba906bc9bad9453814202e48683d4c389cc7e216ca",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s32_reference.pt"
+      },
+      {
+        "bytes": 2361375,
+        "category": "checkpoints",
+        "sha256": "842d041592404fe150cd09c58a23ea86c576247460c31b779dea2c5a19522802",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s33_candidate.pt"
+      },
+      {
+        "bytes": 2145503,
+        "category": "checkpoints",
+        "sha256": "f47f3a194bc48707e6c968b9c15c29d345346ac2e01f7cdc7ced22eece720fcf",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f0_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f0_s33_reference.pt"
+      },
+      {
+        "bytes": 2359071,
+        "category": "checkpoints",
+        "sha256": "a638dd022a70fc83b740c6b72e7d017082386de33df2b69f2543a9949ad62a42",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s31_candidate.pt"
+      },
+      {
+        "bytes": 2143199,
+        "category": "checkpoints",
+        "sha256": "f051218594f4911ca23052579f8d4b6e4510ef0c549baaef57fbe0af0c2e9557",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s31_reference.pt"
+      },
+      {
+        "bytes": 2359071,
+        "category": "checkpoints",
+        "sha256": "50285c562c08298bece89866c7632065c8ece1f4c8b98b5c843860ae5ad097cd",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s32_candidate.pt"
+      },
+      {
+        "bytes": 2143199,
+        "category": "checkpoints",
+        "sha256": "8f14bfcd6884b4e56088229a0c6eaa48e22e87c395f2b60b447105123a189cfa",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s32_reference.pt"
+      },
+      {
+        "bytes": 2359071,
+        "category": "checkpoints",
+        "sha256": "2b550bb525807a5a85a4757f5e6cce2964385d1e7e8bf31db2fcdd7979056c66",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s33_candidate.pt"
+      },
+      {
+        "bytes": 2143199,
+        "category": "checkpoints",
+        "sha256": "7ea9a9ccc69ec4d12a57fe648d0de590273c4bc0c48899de382f19bfa4707ad3",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f1_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f1_s33_reference.pt"
+      },
+      {
+        "bytes": 2364255,
+        "category": "checkpoints",
+        "sha256": "b1932a31277be6b2f6f4a258c184729cf9fa0c258ee65c7316eba37eab7be754",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s31_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s31_candidate.pt"
+      },
+      {
+        "bytes": 2148383,
+        "category": "checkpoints",
+        "sha256": "e1d44dedc66de270c9323b4105c064a1d9f363719a583dd2279913e8b9f02553",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s31_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s31_reference.pt"
+      },
+      {
+        "bytes": 2364255,
+        "category": "checkpoints",
+        "sha256": "4e3b5826206db0147cd968c358fc04a0e307758bcd8b8624d739cbc68fffe6e8",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s32_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s32_candidate.pt"
+      },
+      {
+        "bytes": 2148383,
+        "category": "checkpoints",
+        "sha256": "1d3f64fbc310fd4201155687e500123d708cd117b3cedca2a3ee98d20f9733a2",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s32_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s32_reference.pt"
+      },
+      {
+        "bytes": 2364255,
+        "category": "checkpoints",
+        "sha256": "d952141b68d42d8ddab57de642a3cdc3316ba6571e92cc4290279efa03b02073",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s33_candidate.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s33_candidate.pt"
+      },
+      {
+        "bytes": 2148383,
+        "category": "checkpoints",
+        "sha256": "8dd54c9200084eb2c0f416341eeaaf88aae4069a3c924afc0bd720c2a5605f89",
+        "source_path": "artifacts/cache/local/phase21v3_r1_f2_s33_reference.pt",
+        "view_path": "outputs/models/covariate_contamination/checkpoints/phase21v3_r1_f2_s33_reference.pt"
+      },
+      {
+        "bytes": 41198,
+        "category": "metadata",
+        "sha256": "da872a7aaafc401b486d1a4ba06836faf16fcca0cc0668332c9b64aec40ebcd5",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase17_tcontam_covariate_s31_meta.json"
+      },
+      {
+        "bytes": 41178,
+        "category": "metadata",
+        "sha256": "44b72f967e9787595b4605fcc81085c252eafc844d7f1a096805321ae8d05457",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase17_tcontam_covariate_s32_meta.json"
+      },
+      {
+        "bytes": 41161,
+        "category": "metadata",
+        "sha256": "c20fd6875df02b350d183bfe26277052d07442185d57fd951f266d6918b990a8",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase17_tcontam_covariate_s33_meta.json"
+      },
+      {
+        "bytes": 11834,
+        "category": "metadata",
+        "sha256": "72035a917570b9afd05e26086b5d759b9bd1051b8a8907c8b85eef03a04ce5e1",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10210,
+        "category": "metadata",
+        "sha256": "d1abcce07407ed5057b3a8bbb8cf9369e5544baae6b431d4ae6ae48f5b68aa43",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11906,
+        "category": "metadata",
+        "sha256": "08e81250757cb9b31f534196ba0b535dca781d200519cd29b5b84305fd9e1954",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10149,
+        "category": "metadata",
+        "sha256": "6de48ede20f24f5f49b4c9a9bb1d7563dd10fca43bf1af0e831b74ab889a6c84",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11871,
+        "category": "metadata",
+        "sha256": "bf0f8c57ed9903decb0b2f13442077bb7d5293c2294f212c6aaa3b802cb948ac",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10169,
+        "category": "metadata",
+        "sha256": "5396ecbd9a60ea4c9f8778cf79c6959469b9328c1baee6ad9ba651237718a0d2",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f0_s33_reference_meta.json"
+      },
+      {
+        "bytes": 11885,
+        "category": "metadata",
+        "sha256": "11da0ccc2dd5a2cb82d4a4cea9f9a492eb269f139281d49511c3f1d7d8f6548b",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10146,
+        "category": "metadata",
+        "sha256": "7d4a914aaa2d4cc1961762cab7444b0e881b5137df8a77c0c154c8d2679aa964",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11824,
+        "category": "metadata",
+        "sha256": "50a84cdefdfc1c4728022fe1b28cb08440f36c30ace42b78c249ad7d3e73af16",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10197,
+        "category": "metadata",
+        "sha256": "398fcc18f8a17737bf67c55ef97e8979ea0107f560fda9298bf5c73d21427952",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11871,
+        "category": "metadata",
+        "sha256": "221edea52d845c3dad81d00a1a4da8b360f9635976ecf4eabb3461b9a50c60e6",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10194,
+        "category": "metadata",
+        "sha256": "f69e8f622db8abd101d5a1a6815c25d9c697b0cf6e74cd00e9276c10d3dff9f8",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f1_s33_reference_meta.json"
+      },
+      {
+        "bytes": 11880,
+        "category": "metadata",
+        "sha256": "a7f9e3eb25703a71276895cf22890030584e23283481233767c86fe3d6742b0d",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10187,
+        "category": "metadata",
+        "sha256": "cfa318e7550ee6f2e1a5c5612efc9a4964b78ee56b866f59d5407f31b4c6067c",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11805,
+        "category": "metadata",
+        "sha256": "8d08069a54a529c099e7c53e7c3a39bab7e3e472fae4901a10d83ec1b641c9e0",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10200,
+        "category": "metadata",
+        "sha256": "77312df592758a96a12d4bd14678d9ca88f4c42e564981a0f405f544af57497a",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11834,
+        "category": "metadata",
+        "sha256": "9d18cd82788fd0fdb16d9d6f52c824476a50b96f37fe6c46431bcd063d58b7b8",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10161,
+        "category": "metadata",
+        "sha256": "bff3fb2bfdae655f4bf1ac19710d183dfba5e3c5c14b5f38c785a7b024192c3b",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r0_f2_s33_reference_meta.json"
+      },
+      {
+        "bytes": 11817,
+        "category": "metadata",
+        "sha256": "bf409d45296d31cd9e723f43750a8a508e64a929c83f52e02ba9c60dad54974a",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10152,
+        "category": "metadata",
+        "sha256": "3d7a60959105909dd605a7677a1e00737c0a5db7fbe1ca10bdd35a22a6d9d93e",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11831,
+        "category": "metadata",
+        "sha256": "3dad757e55d622f34b8c36daa666b267a4be622a85fc580d482b522d376b5a25",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10154,
+        "category": "metadata",
+        "sha256": "e6ba1d3dbb27355792e18c2216618afdabc759b3c3b263421c66fe904bc1e10d",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11852,
+        "category": "metadata",
+        "sha256": "7f8d25fcf95175e4d25bac87c1d990031a18fbcd33d6b7a43bfc682577e7e3fe",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10194,
+        "category": "metadata",
+        "sha256": "8a43a19bb9f75502e551cd5a890c0f93365a6d32f87131c3329de11a9b2b26f2",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f0_s33_reference_meta.json"
+      },
+      {
+        "bytes": 11897,
+        "category": "metadata",
+        "sha256": "e9c1cc568e0ad46ae25bcc9c344514bb2d8674772805cc1895e4a8b27dfd0505",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10158,
+        "category": "metadata",
+        "sha256": "16e1bc28e24a3684938a89e78f6bfa53b7e6d1b346decf5e3a5d113f28545331",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11893,
+        "category": "metadata",
+        "sha256": "a6522a4bfd7630463303c3aefe9754ffc582a9ad295836e0efed76b9d3aed45b",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10165,
+        "category": "metadata",
+        "sha256": "994b507db24c7f2c1cc5694ba306c8d83c2eaffae0cdccdc19a3986f64114a8e",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11863,
+        "category": "metadata",
+        "sha256": "8f14b1fd2192fdc3b7248e3536dbd0084c1e42d5f173a428a14f249fc7060323",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10169,
+        "category": "metadata",
+        "sha256": "73d02103b4ec10e73d76c9d9fb19a8ee10bf06297ce696dee6aad0831b16c868",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f1_s33_reference_meta.json"
+      },
+      {
+        "bytes": 11892,
+        "category": "metadata",
+        "sha256": "63a95241b7163d6c90f78acf8ac78bbc0aedbec3cf246de376783d69f79920b8",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 10152,
+        "category": "metadata",
+        "sha256": "d664149a0b5500fdd489d08e02ca9948835ef8eed666aefbb88a7dfc148d1209",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s31_reference_meta.json"
+      },
+      {
+        "bytes": 11877,
+        "category": "metadata",
+        "sha256": "7096b8a600f2fdeb2bf44ad3f03b1f797fc8e551e0f9aa91b171d0f359d08fd5",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 10170,
+        "category": "metadata",
+        "sha256": "791485706c8bce1a20fcb7577e084d575b31eb95f0a89fd0cecc050d6e3f3c97",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s32_reference_meta.json"
+      },
+      {
+        "bytes": 11890,
+        "category": "metadata",
+        "sha256": "9a6ff8832dae6d3cc5fb254c12db0faa6833c1a944153833cb266909bdd713ac",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 10134,
+        "category": "metadata",
+        "sha256": "71aba03de9240b7a379f20b67c7edde20342417094b4bea1f9784617e06ca2cd",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_reference_meta.json",
+        "view_path": "outputs/models/covariate_contamination/metadata/phase21v3_r1_f2_s33_reference_meta.json"
+      },
+      {
+        "bytes": 79205,
+        "category": "metrics",
+        "sha256": "292adf073c8110b160c88ad63b98c76d0a3d2cab4de6e2907a63be4f12476102",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_gate",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s31_gate"
+      },
+      {
+        "bytes": 5005,
+        "category": "metrics",
+        "sha256": "3cc58b2cf83dc3ec5f1dc2b80242dd8d9c0e39cfdc853d6b7c3f428f5777575e",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_pre_real_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s31_pre_real_gate.json"
+      },
+      {
+        "bytes": 79205,
+        "category": "metrics",
+        "sha256": "e394c3cceca93a1cc5b6aedc5b4a8d196349ba2193dd0d7becc4c0a956229f67",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_gate",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s32_gate"
+      },
+      {
+        "bytes": 4983,
+        "category": "metrics",
+        "sha256": "2271a7672af775cd4c69c7cbfbcd099ec3ce3719b40d8b8ca7bacb2b5b4b58d3",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_pre_real_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s32_pre_real_gate.json"
+      },
+      {
+        "bytes": 79183,
+        "category": "metrics",
+        "sha256": "a7ede8c08bcb0f0f480d418daacc9711d5ebd668a2c31bc8c3d09c623eecf5bf",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_gate",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s33_gate"
+      },
+      {
+        "bytes": 4965,
+        "category": "metrics",
+        "sha256": "159e5f9e82065a4a048f7190fe1fb4b3c54f00b9d1474281a16f9ec1a578e202",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_pre_real_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase17_tcontam_covariate_s33_pre_real_gate.json"
+      },
+      {
+        "bytes": 12365,
+        "category": "metrics",
+        "sha256": "b42d3d576227ea8b655d64e2300ba218e53a05d54a3fbbbdc9141f1e1ab7f435",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58283,
+        "category": "metrics",
+        "sha256": "3b188d64a4e8bc99a55827466a65cd1d2bc09953b4ab04fa70f3d8640a1bd608",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s31_score.json"
+      },
+      {
+        "bytes": 12376,
+        "category": "metrics",
+        "sha256": "867d11c7e4afb7d53c7937e83920825c3fb6be7f80e7834f3a6691b86d7c114a",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58247,
+        "category": "metrics",
+        "sha256": "cb9aed6b8ef4a46e69ae5c50ff03823b60c760775324f92e8b6b1248a59deaa7",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s32_score.json"
+      },
+      {
+        "bytes": 12361,
+        "category": "metrics",
+        "sha256": "846fb5417e932ed5b68ce49024aa5538929077167b835c10ce7aa71224c192df",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58225,
+        "category": "metrics",
+        "sha256": "e4682d092b62c0f9151aba29b1ee75451c62069f354bc7f2205244431f6d9ea0",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f0_s33_score.json"
+      },
+      {
+        "bytes": 12352,
+        "category": "metrics",
+        "sha256": "7026edaa7e89f1bb107bd84313b452911233b6ac562114e79e86f7b89a1ae314",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58512,
+        "category": "metrics",
+        "sha256": "24035c339622fe37455b1c6fe3e26c5fb5b870ce5b07be74cd72491da768ff6b",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s31_score.json"
+      },
+      {
+        "bytes": 12342,
+        "category": "metrics",
+        "sha256": "1c1de272d22d41ab3d87c21ab681b1896456cf2932d574a2c47e10f3f0b2b459",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58533,
+        "category": "metrics",
+        "sha256": "4bd70bb2935bb68af3604005a659701529936785d1f9be63623d82e83b8c788b",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s32_score.json"
+      },
+      {
+        "bytes": 12386,
+        "category": "metrics",
+        "sha256": "b347c63b84cd9fae6c43a3a3cb09f404a708a476a528b0f9cef437601b9de51c",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58512,
+        "category": "metrics",
+        "sha256": "6814d0ee25d718df3130f75cf8423ab7294eaae4ad88edbd3861814677c37a15",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f1_s33_score.json"
+      },
+      {
+        "bytes": 12388,
+        "category": "metrics",
+        "sha256": "77b4a0b378a2a1dfc192727c8e80cedb9dccfed9e1e300298628c4a4de39a177",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57333,
+        "category": "metrics",
+        "sha256": "17564281ba5eac043518039d15ed7d393b69e48d78e03c7a78271e252a6c4c79",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s31_score.json"
+      },
+      {
+        "bytes": 12326,
+        "category": "metrics",
+        "sha256": "5862ada7c3309c5ef2d4a50efcfd09610485181c567a6f05e1edff4ef53db6d1",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57262,
+        "category": "metrics",
+        "sha256": "45e2c52dd59ab1e5ea0e4b0ec2774da45f9041e85e11a53b7d4704d90aa37bb4",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s32_score.json"
+      },
+      {
+        "bytes": 12316,
+        "category": "metrics",
+        "sha256": "1a3b1e92fff28bbda2c9d39943cdfdc353d52f0d4aad10e8ea51ec4ac4d61c3b",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57281,
+        "category": "metrics",
+        "sha256": "074aff14c3f0c3ff135ed6aaa1be2e22542f39b2011cd63f771827f9d70832a2",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r0_f2_s33_score.json"
+      },
+      {
+        "bytes": 12290,
+        "category": "metrics",
+        "sha256": "99ea2d0ff3e65a90bb2449b7a3c0ba56ccbf4bd1da5ad41ca2c40c84bc7ed5b3",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58309,
+        "category": "metrics",
+        "sha256": "b09f66a6a3d0909d7aebaeb8c8940ea5762ae012c377ea306f552bb10e5d3bab",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s31_score.json"
+      },
+      {
+        "bytes": 12306,
+        "category": "metrics",
+        "sha256": "534b79a587469c8b3954d586bb7c5a10b98d5bae22f2e6a8ec1a39a35b3f21e3",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58379,
+        "category": "metrics",
+        "sha256": "0ae1b6e28d3cb61ee2ef00dba84cc298e9e40a58cc5ebe7e41783c4fa6eb21a3",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s32_score.json"
+      },
+      {
+        "bytes": 12367,
+        "category": "metrics",
+        "sha256": "b0b2241f331774985902bd0395577592f9eafcd032dd5df145c949c0528d9d03",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58370,
+        "category": "metrics",
+        "sha256": "16395a385ef76250b8cb25a81105eec0ce5d33c875bcf3f918c1f838567b822a",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f0_s33_score.json"
+      },
+      {
+        "bytes": 12376,
+        "category": "metrics",
+        "sha256": "dc9dc39d03600a73d9884ac48f15b651f99c33c3fec103d493e31fffc85a3f89",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58294,
+        "category": "metrics",
+        "sha256": "3535cf86c2bcf5f2b6dc484114c8c7fa391acd3c2678f62c6620d61397c51a6a",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s31_score.json"
+      },
+      {
+        "bytes": 12379,
+        "category": "metrics",
+        "sha256": "d3df81bba1be50683e660110bc8bfe2a3f5ae2bd7031fc756d79ace82786c3ba",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58298,
+        "category": "metrics",
+        "sha256": "984f56e67b18d112c30752e079f00d3dc8d283a1ab1b979c099dd428cea31352",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s32_score.json"
+      },
+      {
+        "bytes": 12353,
+        "category": "metrics",
+        "sha256": "4aa74bb8c61ccfce18b53d4827a495793aef7c2d4a6d0f9f0f86703253837050",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 58356,
+        "category": "metrics",
+        "sha256": "a590c119f152c7cd7ff1edfc03541b60fcb30b018cb8eb5ce9581df47ebc643e",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f1_s33_score.json"
+      },
+      {
+        "bytes": 12365,
+        "category": "metrics",
+        "sha256": "04ad66686b1c5c05c759bef79d854e931a0f06648dc495fcea98121abc357931",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57528,
+        "category": "metrics",
+        "sha256": "5a2dc670e2a7f2c6c74e1a6eb72d237960cf7d5061c4aa4f82b236f91281a0d9",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s31_score.json"
+      },
+      {
+        "bytes": 12368,
+        "category": "metrics",
+        "sha256": "e2949e3e0ad0d1d2ab6bc8958c8444938b5b408294f981f980aef079240835c3",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57585,
+        "category": "metrics",
+        "sha256": "c8b24aabb6aeb4c896b9d1f348428b5f0c53aa721b9e2541c5704c20caa92d36",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s32_score.json"
+      },
+      {
+        "bytes": 12345,
+        "category": "metrics",
+        "sha256": "3728bf72e8e133cf572ec05ab52170c000d7717b7309b1ab0b1243e7404f12bd",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 57590,
+        "category": "metrics",
+        "sha256": "a73c8c34437d1c04671dd78eb8af939f8bbf7e168034f55df980c174c0e1ae25",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_score.json",
+        "view_path": "outputs/models/covariate_contamination/metrics/phase21v3_r1_f2_s33_score.json"
+      },
+      {
+        "bytes": 585615,
+        "category": "posteriors",
+        "sha256": "e7f046ec1f99d1ea76b02920daab5863d206d0264a5b717ad468759274ea553b",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_posterior.parquet",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase17_tcontam_covariate_s31_posterior.parquet"
+      },
+      {
+        "bytes": 585325,
+        "category": "posteriors",
+        "sha256": "aa98a658ada2b38e6deb0fad0a87f05f313be25b4d3603b700902f31d11cf9fd",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_posterior.parquet",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase17_tcontam_covariate_s32_posterior.parquet"
+      },
+      {
+        "bytes": 584908,
+        "category": "posteriors",
+        "sha256": "8e45670279b1edadcc50cdadfea10a500ab3040e369b8c52d1c15a49ce434fa8",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_posterior.parquet",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase17_tcontam_covariate_s33_posterior.parquet"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "ed41a42e855c7a558469af4aab5753ace25ec71ac4e7b3557a475f06cfb79f52",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "5d04bf605da36b03548cd64b2714f5f27ccf475cbba159ce8508caf7e55433e3",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "79a6335d8b30d056f0ea04898e7805babd5a2b1f0fd4089caba21c71ed265d9c",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "e3ecbb37c4451bed8bb624b28204845cb9689847f3c6380ec9758a46b361d638",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "662292cdf5c3dbb2b8977462f0f5eab8903a3444ee8315de866fdd6ac44bb3fe",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "a98826ed4c1a45a2442277551135e2b928d6d91d3e83031e446cf65bd85917b7",
+        "source_path": "outputs/legacy/phase21v3_r0_f0_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f0_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "942a5123b53844d05b3a7c2a643050db39320f7d58eae0b221b4ecae6f1b767c",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "391eb06801f786282903ffcf76e0c60a402de3ad7774657a35d77c9962a62f81",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "10b50764f774c20f5bd2746775fc3cb57d824133fca19bc269a4ac2810953fae",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "e9d15d14d8480c1e9cbc2e97f45c8460a86fb20a2daf2eec17506383c55eb487",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "5bcfafb1d6f5cc9d7b994e4500d939a2879b1e3351b34b65e6025c06f694a308",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "49f02600a6cbfb6ac140c763878cd76033ede1653081c1d375ee02337daeab06",
+        "source_path": "outputs/legacy/phase21v3_r0_f1_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f1_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "9c976af90b24651d33f7bc08609862c5a736c538a9f1cfa2ef0505200f7db7b0",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "7efa5031a8b94edc7e82ada351cc101ab12730e104e04e7f05ed521060d639d1",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "26fc64b8d9492fe99bc2ae442c98ac0bd0aaafff93e8026dfc306ed60d0cdbab",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "d0771858a7f45b171219414a70ce627dc0b804ad289155c782041b8acc865a67",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "6945a56fb6a9ad33e9603abaa3ceb7e29277dce2b4ecd00e15aa89752d5b5398",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "78db5aa8f0071a88ca4cc4d12fafa80881c0d5277dd62955da7e6ae66baa6b0e",
+        "source_path": "outputs/legacy/phase21v3_r0_f2_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r0_f2_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "7590594de8fb11faa3323f287d01e02d429e55b0992b663a322c63a6e430c76d",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "ba363216d316abaf08422642e37336d385d0f002877e93b36b834471ebb4c09e",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "97dfacf8ebd6e78d49b0b79caf4ebb1c750151bfa826d992c9670ccef62aebdc",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "1a088ea64d3293707e09e98f61970c9f3f7914151edf22335d80a811d2c22295",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "2353e79d8c324763f563afc8b54e5bd9ceb30096a061fe008636f981dfbfe837",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "2fb8a90abb3f6663af2084b1a3a4647d547a3af9941677d9bfacf10a957f0201",
+        "source_path": "outputs/legacy/phase21v3_r1_f0_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f0_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "f7855d6b78cc95cc23a6a2eb562fd57d1ad6713d7900f9df9731e3e88033af18",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "f972d14e67a7bd587e04e863522c1131b2f1fce3bf9ac07aba4004b0b268762c",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "d61cc0512360784671379015e541bc03b3705d819c219bc196fa8e34e9538b7e",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "e570195e0b7c29d030224e11373c8d9c8ad0b07c734959cd29aad4f2ef4508be",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "10752bfb5a1961bff83fc7559200d2f83a1af56c644e3b97b8a468941df8776e",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "a43683c78eea34fceaceaf4aea830a9b822af2f741699107a2fad2160c5fa32a",
+        "source_path": "outputs/legacy/phase21v3_r1_f1_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f1_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "a1385cf4edb2681969ba60b069f191cac571ca69766acfbccfbdbc3272314355",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "4dd8c2b6e35ee8838d26347e3051258e5f39d5e75db25bce3bc65b2bb62669dc",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s31_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s31_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "4974f791afbd653a9b8a083036fa7e4fef400d9cc36a9e71b8bb0a4607e3b8f4",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "5fa188918c274533ee06d10b7344179cf8c60110e469f022756bc5d3c1dcd0e8",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s32_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s32_reference_posterior.pt"
+      },
+      {
+        "bytes": 313533,
+        "category": "posteriors",
+        "sha256": "f74ce6afbb77e551a5b919c80b282dd9297d206631b17f57b01277545a092c2e",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 247997,
+        "category": "posteriors",
+        "sha256": "b26bd3aef587ae287bff8b1b495006cb8e3d78b52b211a59c0b79e756c1a57a6",
+        "source_path": "outputs/legacy/phase21v3_r1_f2_s33_reference_posterior.pt",
+        "view_path": "outputs/models/covariate_contamination/posteriors/phase21v3_r1_f2_s33_reference_posterior.pt"
+      },
+      {
+        "bytes": 2930215,
+        "category": "predictions",
+        "sha256": "2953e66c9bf8bdc73ccf8caed7e518e4a0b834e69c476a88d61a06e9694c850e",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_predictive_poly.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s31_predictive_poly.parquet"
+      },
+      {
+        "bytes": 1008293,
+        "category": "predictions",
+        "sha256": "8d0a9e7c4aeb514ed1d35e6fd599285391ac5f1a819e6f4aaf3673b949e9ddbe",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s31_predictive_total.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s31_predictive_total.parquet"
+      },
+      {
+        "bytes": 2995712,
+        "category": "predictions",
+        "sha256": "e926492ba9a797f636eb12ab2924ddc0c37840b55a9fc6c7e6a2222b8741c426",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_predictive_poly.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s32_predictive_poly.parquet"
+      },
+      {
+        "bytes": 1012090,
+        "category": "predictions",
+        "sha256": "8e4ccc792356eaf2401a01d2dcd3882f4781577c73c15e43c9563064e7aae336",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s32_predictive_total.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s32_predictive_total.parquet"
+      },
+      {
+        "bytes": 2833341,
+        "category": "predictions",
+        "sha256": "b985fa1c7a4c840b2e0bf752768da1482f4c5343791f4fa32f76042d574ab4cd",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_predictive_poly.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s33_predictive_poly.parquet"
+      },
+      {
+        "bytes": 999431,
+        "category": "predictions",
+        "sha256": "f323b72c81173b9b317b325107e376242120ef3ce2544518d3fdd1538c83feee",
+        "source_path": "outputs/legacy/phase17_tcontam_covariate_s33_predictive_total.parquet",
+        "view_path": "outputs/models/covariate_contamination/predictions/phase17_tcontam_covariate_s33_predictive_total.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase17_contamination.py",
+          "--variant",
+          "covariate",
+          "--name",
+          "tcontam_covariate_s{seed}",
+          "--seed",
+          "{seed}",
+          "--max-sims",
+          "{budget}",
+          "--sim-device",
+          "{sim_device}",
+          "--output-dir",
+          "{output_dir}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/covariate_contamination/metrics/standardized_metrics.csv",
+      "sha256": "c54dc6d6de65105be88325f7874340df013481ba82b14302ca7cbfcd079b9c42"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/covariate_contamination/plots/standardized/scorecard.png",
+      "sha256": "7416981d9f2ea4af3525f0b90a20956ee2ad2d8fc40ce35dadf2de20d6467fcb"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

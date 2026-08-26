@@ -1,0 +1,236 @@
+{
+  "implementation": {
+    "path": "legacy/phase10_latentpoly.py",
+    "sha256": "c03c1dee3833dfc196cce637f3f65fdc9c027d2d8b5be3382cd1db3aef303ae3"
+  },
+  "model": {
+    "family": "polygon random-effect NPE",
+    "id": "latent_polygon_gaussian",
+    "label": "Latent-polygon Gaussian NPE",
+    "n_parameters": 13,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "diagnostic"
+  },
+  "preserved_artifacts": {
+    "bytes": 8505808,
+    "categories": {
+      "checkpoints": 2,
+      "metadata": 2,
+      "metrics": 4,
+      "plots": 10,
+      "posteriors": 2,
+      "predictions": 4
+    },
+    "count": 24,
+    "records": [
+      {
+        "bytes": 2125233,
+        "category": "checkpoints",
+        "sha256": "23bd4f3f12eaf2c4a1bf7346b4612ccf3dd3575383c2f8f8a0cd4c08ddd896f6",
+        "source_path": "artifacts/cache/cuda/npe_latentpoly.pt",
+        "view_path": "outputs/models/latent_polygon_gaussian/checkpoints/npe_latentpoly.pt"
+      },
+      {
+        "bytes": 2125233,
+        "category": "checkpoints",
+        "sha256": "23bd4f3f12eaf2c4a1bf7346b4612ccf3dd3575383c2f8f8a0cd4c08ddd896f6",
+        "source_path": "artifacts/cache/local/npe_latentpoly.pt",
+        "view_path": "outputs/models/latent_polygon_gaussian/checkpoints/npe_latentpoly__cache__local.pt"
+      },
+      {
+        "bytes": 2119,
+        "category": "metadata",
+        "sha256": "8101c796f1b275a2ff6138a36f0e2098b0ff85501a4adee00cdde13765eba4a8",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_meta.json",
+        "view_path": "outputs/models/latent_polygon_gaussian/metadata/phase10_npe_latentpoly_meta.json"
+      },
+      {
+        "bytes": 2119,
+        "category": "metadata",
+        "sha256": "8101c796f1b275a2ff6138a36f0e2098b0ff85501a4adee00cdde13765eba4a8",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_meta.json",
+        "view_path": "outputs/models/latent_polygon_gaussian/metadata/phase10_npe_latentpoly_meta__outputs__legacy_cuda.json"
+      },
+      {
+        "bytes": 3160,
+        "category": "metrics",
+        "sha256": "1c3d98c11c6efaa948f9c98913ff27d81a03016c2b1aeab48e22c4128ffcaa0f",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_metrics.txt",
+        "view_path": "outputs/models/latent_polygon_gaussian/metrics/phase10_npe_latentpoly_metrics.txt"
+      },
+      {
+        "bytes": 3160,
+        "category": "metrics",
+        "sha256": "1c3d98c11c6efaa948f9c98913ff27d81a03016c2b1aeab48e22c4128ffcaa0f",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_metrics.txt",
+        "view_path": "outputs/models/latent_polygon_gaussian/metrics/phase10_npe_latentpoly_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 773,
+        "category": "metrics",
+        "sha256": "1b8f8faed722ec412e733e2e4c16c297253dd05e91b1422f5eeff1b263a2c99a",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_summary.csv",
+        "view_path": "outputs/models/latent_polygon_gaussian/metrics/phase10_npe_latentpoly_summary.csv"
+      },
+      {
+        "bytes": 773,
+        "category": "metrics",
+        "sha256": "1b8f8faed722ec412e733e2e4c16c297253dd05e91b1422f5eeff1b263a2c99a",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_summary.csv",
+        "view_path": "outputs/models/latent_polygon_gaussian/metrics/phase10_npe_latentpoly_summary__outputs__legacy_cuda.csv"
+      },
+      {
+        "bytes": 144980,
+        "category": "plots",
+        "sha256": "2a8c60398fcabe7a303dc3345997dc6bae34beaaaa560f95c376a87b64435e13",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_control.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_control.png"
+      },
+      {
+        "bytes": 144980,
+        "category": "plots",
+        "sha256": "2a8c60398fcabe7a303dc3345997dc6bae34beaaaa560f95c376a87b64435e13",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_control.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_control__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 145344,
+        "category": "plots",
+        "sha256": "a56d4bcc48f2d0fc0ea76180a619f818af7d1268c43db497395653edc151957d",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_errorstructure.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_errorstructure.png"
+      },
+      {
+        "bytes": 145344,
+        "category": "plots",
+        "sha256": "a56d4bcc48f2d0fc0ea76180a619f818af7d1268c43db497395653edc151957d",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_errorstructure.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_errorstructure__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 42211,
+        "category": "plots",
+        "sha256": "ddd420ae0ec41bb7f697dee035941e208cfe190af3212e71231f733a2bc0d101",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_loss.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_loss.png"
+      },
+      {
+        "bytes": 42211,
+        "category": "plots",
+        "sha256": "ddd420ae0ec41bb7f697dee035941e208cfe190af3212e71231f733a2bc0d101",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_loss.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 103402,
+        "category": "plots",
+        "sha256": "dacd4ecbb48e8be557655a1796701479a36e35646b57a659b9031a9842023673",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_posteriors.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_posteriors.png"
+      },
+      {
+        "bytes": 103402,
+        "category": "plots",
+        "sha256": "dacd4ecbb48e8be557655a1796701479a36e35646b57a659b9031a9842023673",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_posteriors.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 136344,
+        "category": "plots",
+        "sha256": "5567e838aee3827e77a139015154e48b35bf004f7df16630a094fa977a46f04f",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_predcheck.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_predcheck.png"
+      },
+      {
+        "bytes": 136344,
+        "category": "plots",
+        "sha256": "5567e838aee3827e77a139015154e48b35bf004f7df16630a094fa977a46f04f",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_predcheck.png",
+        "view_path": "outputs/models/latent_polygon_gaussian/plots/phase10_npe_latentpoly_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 427916,
+        "category": "posteriors",
+        "sha256": "4956d6571da4b3d360653c2160d33848d25544573204068d7ce8d5d4fc80d5a4",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_posterior.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/posteriors/phase10_npe_latentpoly_posterior.parquet"
+      },
+      {
+        "bytes": 427916,
+        "category": "posteriors",
+        "sha256": "4956d6571da4b3d360653c2160d33848d25544573204068d7ce8d5d4fc80d5a4",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_posterior.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/posteriors/phase10_npe_latentpoly_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 857975,
+        "category": "predictions",
+        "sha256": "59fbeb63be2ead236b04a595f23c0365964faec7811923655fe1a1d9cebc73d9",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_predictive_poly.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/predictions/phase10_npe_latentpoly_predictive_poly.parquet"
+      },
+      {
+        "bytes": 857975,
+        "category": "predictions",
+        "sha256": "59fbeb63be2ead236b04a595f23c0365964faec7811923655fe1a1d9cebc73d9",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_predictive_poly.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/predictions/phase10_npe_latentpoly_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 263447,
+        "category": "predictions",
+        "sha256": "a997e7b4a59d7505059921b696bed316bf4c94e263db277f86a242d558776782",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_predictive_total.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/predictions/phase10_npe_latentpoly_predictive_total.parquet"
+      },
+      {
+        "bytes": 263447,
+        "category": "predictions",
+        "sha256": "a997e7b4a59d7505059921b696bed316bf4c94e263db277f86a242d558776782",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_predictive_total.parquet",
+        "view_path": "outputs/models/latent_polygon_gaussian/predictions/phase10_npe_latentpoly_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase10_latentpoly.py",
+          "--variant",
+          "latentpoly",
+          "--bank-target",
+          "{budget}",
+          "--seed",
+          "{seed}",
+          "--device",
+          "{sim_device}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/latent_polygon_gaussian/metrics/standardized_metrics.csv",
+      "sha256": "e1235cf19da4860d1a9219eeacc7eca736f206d88d41789e0e29f8d7796a4dd1"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/latent_polygon_gaussian/plots/standardized/scorecard.png",
+      "sha256": "0d2f3ef54f5ab5da9def9221bacd4921f75e8bec0cc2f136b2845f177f7d0bcb"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

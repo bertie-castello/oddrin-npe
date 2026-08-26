@@ -1,0 +1,278 @@
+{
+  "implementation": {
+    "path": "legacy/phase31_spatial_models.py",
+    "sha256": "612b8353a13500858e94659c3a0a58e7e9e5aafa244ad141eb2f2936d883c193"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "km_matern32",
+    "label": "Physical-km Matern 3/2 GRF",
+    "n_parameters": 13,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 153138733,
+    "categories": {
+      "checkpoints": 6,
+      "metadata": 8,
+      "metrics": 6,
+      "plots": 2,
+      "posteriors": 6,
+      "simulations": 3
+    },
+    "count": 31,
+    "records": [
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "f893c09715c56cde569f29c47f61999d834c227242dce3a178dd5a609d7123c6",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_s31.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s31.pt"
+      },
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "f893c09715c56cde569f29c47f61999d834c227242dce3a178dd5a609d7123c6",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_s31.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s31__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "a8163e611efdddb0632bdb93df9b0a93347d5aabdfe93dae62b834b89e4952d7",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_s32.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s32.pt"
+      },
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "a8163e611efdddb0632bdb93df9b0a93347d5aabdfe93dae62b834b89e4952d7",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_s32.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s32__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "fe96ee747faa910b5ebf33fb5e2a6637734cb67ac88cf2df8d7ba696f3be662b",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_s33.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s33.pt"
+      },
+      {
+        "bytes": 2129224,
+        "category": "checkpoints",
+        "sha256": "fe96ee747faa910b5ebf33fb5e2a6637734cb67ac88cf2df8d7ba696f3be662b",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_s33.pt",
+        "view_path": "outputs/models/km_matern32/checkpoints/phase31_km_matern32_s33__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 22847,
+        "category": "metadata",
+        "sha256": "c0de57c4dbdd3000f9da2051ca24698f660846d77954eb887201ba412484988e",
+        "source_path": "outputs/legacy/phase31_km_matern32_bank.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_bank.json"
+      },
+      {
+        "bytes": 22847,
+        "category": "metadata",
+        "sha256": "c0de57c4dbdd3000f9da2051ca24698f660846d77954eb887201ba412484988e",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_bank.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_bank__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36751,
+        "category": "metadata",
+        "sha256": "8c747ee9aea8bed3d1ece577b764268c7175ccef2aba697c81404f463ed448e0",
+        "source_path": "outputs/legacy/phase31_km_matern32_s31_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s31_meta.json"
+      },
+      {
+        "bytes": 36751,
+        "category": "metadata",
+        "sha256": "8c747ee9aea8bed3d1ece577b764268c7175ccef2aba697c81404f463ed448e0",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s31_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s31_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36654,
+        "category": "metadata",
+        "sha256": "3b9421b3a22412ee17d753bdfdf370602c26479ca899629ca8872777a7309ab8",
+        "source_path": "outputs/legacy/phase31_km_matern32_s32_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s32_meta.json"
+      },
+      {
+        "bytes": 36654,
+        "category": "metadata",
+        "sha256": "3b9421b3a22412ee17d753bdfdf370602c26479ca899629ca8872777a7309ab8",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s32_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s32_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36708,
+        "category": "metadata",
+        "sha256": "4c8c9b3d04e1831a9164ee982c3805a2c9d0472777f4db5aa6fea0d9d37e2ff3",
+        "source_path": "outputs/legacy/phase31_km_matern32_s33_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s33_meta.json"
+      },
+      {
+        "bytes": 36708,
+        "category": "metadata",
+        "sha256": "4c8c9b3d04e1831a9164ee982c3805a2c9d0472777f4db5aa6fea0d9d37e2ff3",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s33_meta.json",
+        "view_path": "outputs/models/km_matern32/metadata/phase31_km_matern32_s33_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79167,
+        "category": "metrics",
+        "sha256": "31abdac4999d9455f33d9a4706ddc4a5a24e75e3c7e7bd973817d66a6d2ec7f4",
+        "source_path": "outputs/legacy/phase31_km_matern32_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79167,
+        "category": "metrics",
+        "sha256": "31abdac4999d9455f33d9a4706ddc4a5a24e75e3c7e7bd973817d66a6d2ec7f4",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s31_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79088,
+        "category": "metrics",
+        "sha256": "a2440c2cef618ac06d805b0dd11584599f1c87f28353cb66da39cd0b85e4c14a",
+        "source_path": "outputs/legacy/phase31_km_matern32_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79088,
+        "category": "metrics",
+        "sha256": "a2440c2cef618ac06d805b0dd11584599f1c87f28353cb66da39cd0b85e4c14a",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s32_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79141,
+        "category": "metrics",
+        "sha256": "ba2265a3b51fc1118344e954936c0abdaa044dbb9ae5e51ecfd858961ffce35f",
+        "source_path": "outputs/legacy/phase31_km_matern32_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 79141,
+        "category": "metrics",
+        "sha256": "ba2265a3b51fc1118344e954936c0abdaa044dbb9ae5e51ecfd858961ffce35f",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32/metrics/phase31_km_matern32_s33_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 526170,
+        "category": "plots",
+        "sha256": "84b740968bb4f79573a5cae98a9a0904222c35d0fb63e6b70061543d29b5b00b",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_matern32_posterior.png",
+        "view_path": "outputs/models/km_matern32/plots/phase31_km_matern32_posterior.png"
+      },
+      {
+        "bytes": 367651,
+        "category": "plots",
+        "sha256": "39b1269812a85f84ee3d35a344c2b575e4262382d0899b9bae4dfd47d56294f3",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_matern32_predcheck.png",
+        "view_path": "outputs/models/km_matern32/plots/phase31_km_matern32_predcheck.png"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "c48324d108f3bb1a333f4ad667b8b6a841071883d391d8e01491e20ff1acbd37",
+        "source_path": "outputs/legacy/phase31_km_matern32_s31_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s31_posterior.pt"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "c48324d108f3bb1a333f4ad667b8b6a841071883d391d8e01491e20ff1acbd37",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s31_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s31_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "23a60d969f825606b5f61698de6e3329a86277c149e1694f0f3825fd26753dad",
+        "source_path": "outputs/legacy/phase31_km_matern32_s32_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s32_posterior.pt"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "23a60d969f825606b5f61698de6e3329a86277c149e1694f0f3825fd26753dad",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s32_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s32_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "331c6ca3ddf5d823f080e094cf754a55854f1749bc7a5db4b6d54e5f424f8e86",
+        "source_path": "outputs/legacy/phase31_km_matern32_s33_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s33_posterior.pt"
+      },
+      {
+        "bytes": 248141,
+        "category": "posteriors",
+        "sha256": "331c6ca3ddf5d823f080e094cf754a55854f1749bc7a5db4b6d54e5f424f8e86",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s33_posterior.pt",
+        "view_path": "outputs/models/km_matern32/posteriors/phase31_km_matern32_s33_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 45746670,
+        "category": "simulations",
+        "sha256": "56973c4b83f912ca86b3a48bc680951f88632e810ceb09f80e0a253ba096aded",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s31_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32/simulations/phase31_km_matern32_s31_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746670,
+        "category": "simulations",
+        "sha256": "5679756e5dfafce1ce0cb8ad3109bef8341d6bed690205b9c9e7456f52ea680f",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s32_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32/simulations/phase31_km_matern32_s32_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746670,
+        "category": "simulations",
+        "sha256": "6a3928c93f4628f07944fdd631d65804ec7fd9c2a5bcc337905d4ae0aa1c34ff",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_s33_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32/simulations/phase31_km_matern32_s33_predictive_counts.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "bash",
+          "legacy/run_phase31_spatial.sh",
+          "km_matern32"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/km_matern32/metrics/standardized_metrics.csv",
+      "sha256": "ee932273e4dab32b472f8db82da150839e2e071dfce63f59ef8c9dbe556bd39c"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/km_matern32/plots/standardized/scorecard.png",
+      "sha256": "04533fc1fb226e7e8a4a5d59970af07aac7c85a8012c5f64acde8040f3305d92"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

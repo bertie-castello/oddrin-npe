@@ -1,0 +1,70 @@
+{
+  "implementation": null,
+  "model": {
+    "family": "ABC-SMC",
+    "id": "abc_smc",
+    "label": "ABC-SMC reference",
+    "n_parameters": 19,
+    "notes": "Scoring-rule ABC-SMC reference from the ODDRIN thesis.",
+    "scope": "reference",
+    "simulation_budget": 2500000,
+    "status": "reference"
+  },
+  "preserved_artifacts": {
+    "bytes": 243495,
+    "categories": {
+      "metrics": 1,
+      "plots": 2
+    },
+    "count": 3,
+    "records": [
+      {
+        "bytes": 2688,
+        "category": "metrics",
+        "sha256": "5d6d50d8ef33eda5cf263fb2e4482100b26f78e53407d4a0828af3d455b10e05",
+        "source_path": "outputs/legacy/phase0_baseline_metrics.txt",
+        "view_path": "outputs/models/abc_smc/metrics/phase0_baseline_metrics.txt"
+      },
+      {
+        "bytes": 101708,
+        "category": "plots",
+        "sha256": "225844ec118c347961ad3fe285efe4fbee3580476893f8185e6c921f067bfdd8",
+        "source_path": "outputs/legacy/phase0_baseline_posteriors.png",
+        "view_path": "outputs/models/abc_smc/plots/phase0_baseline_posteriors.png"
+      },
+      {
+        "bytes": 139099,
+        "category": "plots",
+        "sha256": "bc24f68981c144a16bc4fcb90f86c80f472cbb62ad71e00b661a7ad2280e03d4",
+        "source_path": "outputs/legacy/phase0_baseline_total_vs_subnat.png",
+        "view_path": "outputs/models/abc_smc/plots/phase0_baseline_total_vs_subnat.png"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commit": "8f58ffb4216ae0b24787f296363d7711518d2229",
+    "entrypoint": "RCode/HPC_Main_ABCSMC.R",
+    "repository": "https://github.com/hamishwp/ODDRIN",
+    "type": "upstream-reference"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/abc_smc/metrics/standardized_metrics.csv",
+      "sha256": "1f5737b62b2fae3fb7e60ad7d33f038d30d53118505fcc0ff707315b6b2ea92a"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/abc_smc/plots/standardized/scorecard.png",
+      "sha256": "d4a27fd8733ea6526e2375a93a09b71e92e2710d454a7abc67f5e836a7ce0665"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

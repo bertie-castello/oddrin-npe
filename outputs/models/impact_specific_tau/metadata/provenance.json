@@ -1,0 +1,333 @@
+{
+  "implementation": {
+    "path": "legacy/phase31_multivariate_candidates.py",
+    "sha256": "a9ee6edcfce21c1825e146c540c04a2a1191b35b0a307d460e520e6e95c7351c"
+  },
+  "model": {
+    "family": "joint-impact spatial NPE",
+    "id": "impact_specific_tau",
+    "label": "Impact-specific local scales",
+    "n_parameters": 22,
+    "scope": "multivariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 158367961,
+    "categories": {
+      "checkpoints": 6,
+      "metadata": 8,
+      "metrics": 6,
+      "plots": 2,
+      "posteriors": 6,
+      "simulations": 3
+    },
+    "count": 31,
+    "records": [
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "a5020f57ac49076d41161ae063d26033d613ca401460600f7be5e88881956d84",
+        "source_path": "artifacts/cache/local/phase31_impact_tau_s31.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s31.pt"
+      },
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "a5020f57ac49076d41161ae063d26033d613ca401460600f7be5e88881956d84",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_impact_tau_s31.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s31__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "98578b2f7e8412ea1fab40549ba15b4ac4c232d9d6cad3707a7c35ae4958bb33",
+        "source_path": "artifacts/cache/local/phase31_impact_tau_s32.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s32.pt"
+      },
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "98578b2f7e8412ea1fab40549ba15b4ac4c232d9d6cad3707a7c35ae4958bb33",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_impact_tau_s32.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s32__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "95355351cbd0a6004147f47fce8dfb91aa1caf06afb24d4b166b38e2d8663475",
+        "source_path": "artifacts/cache/local/phase31_impact_tau_s33.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s33.pt"
+      },
+      {
+        "bytes": 2781977,
+        "category": "checkpoints",
+        "sha256": "95355351cbd0a6004147f47fce8dfb91aa1caf06afb24d4b166b38e2d8663475",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_impact_tau_s33.pt",
+        "view_path": "outputs/models/impact_specific_tau/checkpoints/phase31_impact_tau_s33__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 23030,
+        "category": "metadata",
+        "sha256": "3d52771e3b51693d5b3863ce23345fc8d8a752f273679ffdce813824e24ee668",
+        "source_path": "outputs/legacy/phase31_impact_tau_bank.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_bank.json"
+      },
+      {
+        "bytes": 23030,
+        "category": "metadata",
+        "sha256": "3d52771e3b51693d5b3863ce23345fc8d8a752f273679ffdce813824e24ee668",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_bank.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_bank__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 38895,
+        "category": "metadata",
+        "sha256": "ffd4afe2418beda701f47e76014e94409fc8a494e0fad98e55f62e1ffc86a1ee",
+        "source_path": "outputs/legacy/phase31_impact_tau_s31_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s31_meta.json"
+      },
+      {
+        "bytes": 38895,
+        "category": "metadata",
+        "sha256": "ffd4afe2418beda701f47e76014e94409fc8a494e0fad98e55f62e1ffc86a1ee",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s31_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s31_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 38955,
+        "category": "metadata",
+        "sha256": "c09d399682480a7b1bbdff71122990ddc028e3cd4e7c18366b5d0dce58e2bd8e",
+        "source_path": "outputs/legacy/phase31_impact_tau_s32_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s32_meta.json"
+      },
+      {
+        "bytes": 38955,
+        "category": "metadata",
+        "sha256": "c09d399682480a7b1bbdff71122990ddc028e3cd4e7c18366b5d0dce58e2bd8e",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s32_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s32_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 38840,
+        "category": "metadata",
+        "sha256": "72022afc9fd775bd97226da36695f36c6fad02d27f1f4b156f848d34d57714ac",
+        "source_path": "outputs/legacy/phase31_impact_tau_s33_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s33_meta.json"
+      },
+      {
+        "bytes": 38840,
+        "category": "metadata",
+        "sha256": "72022afc9fd775bd97226da36695f36c6fad02d27f1f4b156f848d34d57714ac",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s33_meta.json",
+        "view_path": "outputs/models/impact_specific_tau/metadata/phase31_impact_tau_s33_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 78960,
+        "category": "metrics",
+        "sha256": "ee22d128ebbd4128421d59d46a216263ac51cdecbe29cfebd727d27fa6d93663",
+        "source_path": "outputs/legacy/phase31_impact_tau_s31_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 78960,
+        "category": "metrics",
+        "sha256": "ee22d128ebbd4128421d59d46a216263ac51cdecbe29cfebd727d27fa6d93663",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s31_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s31_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 78997,
+        "category": "metrics",
+        "sha256": "ede7d62259e504d3ef6cfde89581e650f06032550f8e79239278e8e6dd44e727",
+        "source_path": "outputs/legacy/phase31_impact_tau_s32_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 78997,
+        "category": "metrics",
+        "sha256": "ede7d62259e504d3ef6cfde89581e650f06032550f8e79239278e8e6dd44e727",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s32_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s32_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79032,
+        "category": "metrics",
+        "sha256": "188471ae85a5ad42e9a5339a389e20fe6c598df740e5054b7fbbd49c3279fc8e",
+        "source_path": "outputs/legacy/phase31_impact_tau_s33_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 79032,
+        "category": "metrics",
+        "sha256": "188471ae85a5ad42e9a5339a389e20fe6c598df740e5054b7fbbd49c3279fc8e",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s33_current_split_gate.json",
+        "view_path": "outputs/models/impact_specific_tau/metrics/phase31_impact_tau_s33_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 941740,
+        "category": "plots",
+        "sha256": "811a68260d1f3ca49003a3d8206a87358d43b53c426cd1f8f698ddd2712c08d5",
+        "source_path": "outputs/legacy/phase31_figures/phase31_impact_tau_posterior.png",
+        "view_path": "outputs/models/impact_specific_tau/plots/phase31_impact_tau_posterior.png"
+      },
+      {
+        "bytes": 366656,
+        "category": "plots",
+        "sha256": "6b568877a20b2135c82fec4be53845428710f45d9ece8a66710bdc95d1461efd",
+        "source_path": "outputs/legacy/phase31_figures/phase31_impact_tau_predcheck.png",
+        "view_path": "outputs/models/impact_specific_tau/plots/phase31_impact_tau_predcheck.png"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "6d082e6c5fc614b90008b03ca4e3ddd890808608ce02cc67adcf6f63c0dadaa1",
+        "source_path": "outputs/legacy/phase31_impact_tau_s31_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s31_posterior.pt"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "6d082e6c5fc614b90008b03ca4e3ddd890808608ce02cc67adcf6f63c0dadaa1",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s31_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s31_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "4d790b136f95d40e99b3d70544e482fc50c650be810e76778289f25b409d34cd",
+        "source_path": "outputs/legacy/phase31_impact_tau_s32_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s32_posterior.pt"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "4d790b136f95d40e99b3d70544e482fc50c650be810e76778289f25b409d34cd",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s32_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s32_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "fc3b79daaf9964eeb515aa6faf952806617eddba9b4b9c195d348b0c99c99148",
+        "source_path": "outputs/legacy/phase31_impact_tau_s33_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s33_posterior.pt"
+      },
+      {
+        "bytes": 395717,
+        "category": "posteriors",
+        "sha256": "fc3b79daaf9964eeb515aa6faf952806617eddba9b4b9c195d348b0c99c99148",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s33_posterior.pt",
+        "view_path": "outputs/models/impact_specific_tau/posteriors/phase31_impact_tau_s33_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 45746661,
+        "category": "simulations",
+        "sha256": "a04b6f394444af33092120124969b55c5a94b8e69ba21a2bab1b5bfaad9f71ae",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s31_predictive_counts.pt",
+        "view_path": "outputs/models/impact_specific_tau/simulations/phase31_impact_tau_s31_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746661,
+        "category": "simulations",
+        "sha256": "0c67574e4c682252ce2262d0dbf79cebf41682be97b4e28560ffe62d3be11831",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s32_predictive_counts.pt",
+        "view_path": "outputs/models/impact_specific_tau/simulations/phase31_impact_tau_s32_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746661,
+        "category": "simulations",
+        "sha256": "2014bc4e7ceb2661e639aad0f5f4c2f31b412c0170376f740f5b012b4d1d29c7",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_impact_tau_s33_predictive_counts.pt",
+        "view_path": "outputs/models/impact_specific_tau/simulations/phase31_impact_tau_s33_predictive_counts.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "bank",
+          "--variant",
+          "impact_tau"
+        ],
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "train",
+          "--variant",
+          "impact_tau",
+          "--seed",
+          "{seed}"
+        ],
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "evaluate",
+          "--variant",
+          "impact_tau",
+          "--seed",
+          "{seed}",
+          "--reference-meta",
+          "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "bank",
+          "--variant",
+          "impact_tau"
+        ]
+      ],
+      "evaluate": [
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "evaluate",
+          "--variant",
+          "impact_tau",
+          "--seed",
+          "{seed}",
+          "--reference-meta",
+          "{legacy_output_dir}/phase17_student_reference_s{seed}_meta.json"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase31_multivariate_candidates.py",
+          "train",
+          "--variant",
+          "impact_tau",
+          "--seed",
+          "{seed}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/impact_specific_tau/metrics/standardized_metrics.csv",
+      "sha256": "c1748dd469ec283ae152958d9f799e01dca8c15f6a8dbcf8abfef1d5236237ff"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/impact_specific_tau/plots/standardized/scorecard.png",
+      "sha256": "af3cc9ab760ba2c5dd637850e68ddc22290212286f514d3fdc8eab7bcd6de342"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

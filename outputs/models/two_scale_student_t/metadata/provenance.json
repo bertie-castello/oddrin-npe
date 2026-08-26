@@ -1,0 +1,236 @@
+{
+  "implementation": {
+    "path": "legacy/phase7_twoscale.py",
+    "sha256": "167ba8131a7ade027b56e8ff307e1e6f7ab692c0c49b28fee3b861e846ddfc2c"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "two_scale_student_t",
+    "label": "Two-scale Student-t NPE",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 7957696,
+    "categories": {
+      "checkpoints": 2,
+      "metadata": 2,
+      "metrics": 4,
+      "plots": 10,
+      "posteriors": 2,
+      "predictions": 4
+    },
+    "count": 24,
+    "records": [
+      {
+        "bytes": 2179057,
+        "category": "checkpoints",
+        "sha256": "1dc1cee618205c3c276e86012e10ae8d24edf29bb58cb5670dad586ecc7f317f",
+        "source_path": "artifacts/cache/cuda/npe_twoscale_t.pt",
+        "view_path": "outputs/models/two_scale_student_t/checkpoints/npe_twoscale_t.pt"
+      },
+      {
+        "bytes": 2179057,
+        "category": "checkpoints",
+        "sha256": "1dc1cee618205c3c276e86012e10ae8d24edf29bb58cb5670dad586ecc7f317f",
+        "source_path": "artifacts/cache/local/npe_twoscale_t.pt",
+        "view_path": "outputs/models/two_scale_student_t/checkpoints/npe_twoscale_t__cache__local.pt"
+      },
+      {
+        "bytes": 1604,
+        "category": "metadata",
+        "sha256": "1c71d86dc68cf907c8d2820878c19853708c4963eab6f531845c9dcd8ebe2df6",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_meta.json",
+        "view_path": "outputs/models/two_scale_student_t/metadata/phase7_npe_twoscale_t_meta.json"
+      },
+      {
+        "bytes": 1604,
+        "category": "metadata",
+        "sha256": "1c71d86dc68cf907c8d2820878c19853708c4963eab6f531845c9dcd8ebe2df6",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_meta.json",
+        "view_path": "outputs/models/two_scale_student_t/metadata/phase7_npe_twoscale_t_meta__outputs__legacy_cuda.json"
+      },
+      {
+        "bytes": 2391,
+        "category": "metrics",
+        "sha256": "0a479bdb6b4a094b9f17cffda9dea5b029034216ba240fe4f679e860ad80fa90",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_metrics.txt",
+        "view_path": "outputs/models/two_scale_student_t/metrics/phase7_npe_twoscale_t_metrics.txt"
+      },
+      {
+        "bytes": 2391,
+        "category": "metrics",
+        "sha256": "0a479bdb6b4a094b9f17cffda9dea5b029034216ba240fe4f679e860ad80fa90",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_metrics.txt",
+        "view_path": "outputs/models/two_scale_student_t/metrics/phase7_npe_twoscale_t_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 591,
+        "category": "metrics",
+        "sha256": "665b918d8e55baf22be43eb9bfb0c52fd9371017351f7331d0d575fe52b16af6",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_summary.csv",
+        "view_path": "outputs/models/two_scale_student_t/metrics/phase7_npe_twoscale_t_summary.csv"
+      },
+      {
+        "bytes": 591,
+        "category": "metrics",
+        "sha256": "665b918d8e55baf22be43eb9bfb0c52fd9371017351f7331d0d575fe52b16af6",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_summary.csv",
+        "view_path": "outputs/models/two_scale_student_t/metrics/phase7_npe_twoscale_t_summary__outputs__legacy_cuda.csv"
+      },
+      {
+        "bytes": 120239,
+        "category": "plots",
+        "sha256": "5ad19b2b8ff02ee11df9a2eb381e5964285c0d4642174b4fe1076b2bda444d4b",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_control.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_control.png"
+      },
+      {
+        "bytes": 120239,
+        "category": "plots",
+        "sha256": "5ad19b2b8ff02ee11df9a2eb381e5964285c0d4642174b4fe1076b2bda444d4b",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_control.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_control__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 117515,
+        "category": "plots",
+        "sha256": "0ad8be01b2b2762321957b516c91f95960743a5ef891a8cdfa7c548e0eff2241",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_errorstructure.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_errorstructure.png"
+      },
+      {
+        "bytes": 117515,
+        "category": "plots",
+        "sha256": "0ad8be01b2b2762321957b516c91f95960743a5ef891a8cdfa7c548e0eff2241",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_errorstructure.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_errorstructure__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 41723,
+        "category": "plots",
+        "sha256": "1d4fbf6e8b0b98f2a14763afc795066a12dff2203677119c0ddd2a3945368465",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_loss.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_loss.png"
+      },
+      {
+        "bytes": 41723,
+        "category": "plots",
+        "sha256": "1d4fbf6e8b0b98f2a14763afc795066a12dff2203677119c0ddd2a3945368465",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_loss.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 122320,
+        "category": "plots",
+        "sha256": "c956a0e0752e1f6a1b842673c4016987dff869527b0fbb4735070827c5269432",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_posteriors.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_posteriors.png"
+      },
+      {
+        "bytes": 122320,
+        "category": "plots",
+        "sha256": "c956a0e0752e1f6a1b842673c4016987dff869527b0fbb4735070827c5269432",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_posteriors.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 139415,
+        "category": "plots",
+        "sha256": "543a77e558567196bfb5ca0ab05b05796830a448591970f8f4cbf2c9317aebc0",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_predcheck.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_predcheck.png"
+      },
+      {
+        "bytes": 139415,
+        "category": "plots",
+        "sha256": "543a77e558567196bfb5ca0ab05b05796830a448591970f8f4cbf2c9317aebc0",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_predcheck.png",
+        "view_path": "outputs/models/two_scale_student_t/plots/phase7_npe_twoscale_t_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 228464,
+        "category": "posteriors",
+        "sha256": "5772578fa094d3480d7c6e1df86acb8dc1e740308d46d78429295e5550f6e660",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_posterior.parquet",
+        "view_path": "outputs/models/two_scale_student_t/posteriors/phase7_npe_twoscale_t_posterior.parquet"
+      },
+      {
+        "bytes": 228464,
+        "category": "posteriors",
+        "sha256": "5772578fa094d3480d7c6e1df86acb8dc1e740308d46d78429295e5550f6e660",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_posterior.parquet",
+        "view_path": "outputs/models/two_scale_student_t/posteriors/phase7_npe_twoscale_t_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 758411,
+        "category": "predictions",
+        "sha256": "64f4a22cb17a112987efcb82f5378eca736c990d6f371d91dd8d23e48f1055e1",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_predictive_poly.parquet",
+        "view_path": "outputs/models/two_scale_student_t/predictions/phase7_npe_twoscale_t_predictive_poly.parquet"
+      },
+      {
+        "bytes": 758411,
+        "category": "predictions",
+        "sha256": "64f4a22cb17a112987efcb82f5378eca736c990d6f371d91dd8d23e48f1055e1",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_predictive_poly.parquet",
+        "view_path": "outputs/models/two_scale_student_t/predictions/phase7_npe_twoscale_t_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 267118,
+        "category": "predictions",
+        "sha256": "2ff74bfd14b8928d16bb20debb6ee3310068ecdf7c8b20fc9bb9b2aba262b448",
+        "source_path": "outputs/legacy/phase7_npe_twoscale_t_predictive_total.parquet",
+        "view_path": "outputs/models/two_scale_student_t/predictions/phase7_npe_twoscale_t_predictive_total.parquet"
+      },
+      {
+        "bytes": 267118,
+        "category": "predictions",
+        "sha256": "2ff74bfd14b8928d16bb20debb6ee3310068ecdf7c8b20fc9bb9b2aba262b448",
+        "source_path": "outputs/legacy_cuda/phase7_npe_twoscale_t_predictive_total.parquet",
+        "view_path": "outputs/models/two_scale_student_t/predictions/phase7_npe_twoscale_t_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase7_twoscale.py",
+          "--variant",
+          "twoscale_t",
+          "--bank-target",
+          "{budget}",
+          "--seed",
+          "{seed}",
+          "--device",
+          "{sim_device}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/two_scale_student_t/metrics/standardized_metrics.csv",
+      "sha256": "7a8673134dd3a75988eb562b516942569df04628da0821766d6a961bd5afc699"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/two_scale_student_t/plots/standardized/scorecard.png",
+      "sha256": "0d8817df0388269d58a1df2f84ca6462f4bd44cafcc011237e3740cf44ca6b06"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

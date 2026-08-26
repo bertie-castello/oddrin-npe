@@ -1,0 +1,278 @@
+{
+  "implementation": {
+    "path": "legacy/phase31_spatial_models.py",
+    "sha256": "612b8353a13500858e94659c3a0a58e7e9e5aafa244ad141eb2f2936d883c193"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "km_matern32_nugget",
+    "label": "Physical-km Matern 3/2 plus nugget",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 153619421,
+    "categories": {
+      "checkpoints": 6,
+      "metadata": 8,
+      "metrics": 6,
+      "plots": 2,
+      "posteriors": 6,
+      "simulations": 3
+    },
+    "count": 31,
+    "records": [
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "8f47829ce830935d8781df0ff875fe49ad56dc931b1ae87071aa06ee45281888",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_nugget_s31.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s31.pt"
+      },
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "8f47829ce830935d8781df0ff875fe49ad56dc931b1ae87071aa06ee45281888",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_nugget_s31.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s31__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "c809f59e35f8e49eb4573fc9e2f07b6e02d7e0c38ad6034c70f97c9f47935534",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_nugget_s32.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s32.pt"
+      },
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "c809f59e35f8e49eb4573fc9e2f07b6e02d7e0c38ad6034c70f97c9f47935534",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_nugget_s32.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s32__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "7b22eb4995e10049da8e78eb4b6b2d3bd27d15409f6577604887eac931abafc5",
+        "source_path": "artifacts/cache/local/phase31_km_matern32_nugget_s33.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s33.pt"
+      },
+      {
+        "bytes": 2183905,
+        "category": "checkpoints",
+        "sha256": "7b22eb4995e10049da8e78eb4b6b2d3bd27d15409f6577604887eac931abafc5",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_matern32_nugget_s33.pt",
+        "view_path": "outputs/models/km_matern32_nugget/checkpoints/phase31_km_matern32_nugget_s33__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 22829,
+        "category": "metadata",
+        "sha256": "c81ef530b9c506316442c03350de667101acf70556be6d5e42ecee471b0a412b",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_bank.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_bank.json"
+      },
+      {
+        "bytes": 22829,
+        "category": "metadata",
+        "sha256": "c81ef530b9c506316442c03350de667101acf70556be6d5e42ecee471b0a412b",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_bank.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_bank__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36835,
+        "category": "metadata",
+        "sha256": "9ae6efec9503ed6cd8b7f35c331eb8c0e7a386d8c7fa3a299fd2c0c73def253b",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s31_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s31_meta.json"
+      },
+      {
+        "bytes": 36835,
+        "category": "metadata",
+        "sha256": "9ae6efec9503ed6cd8b7f35c331eb8c0e7a386d8c7fa3a299fd2c0c73def253b",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s31_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s31_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36840,
+        "category": "metadata",
+        "sha256": "350ec85deb1df0c36c3d30f93866ac7b26c4ddb5a6bcf2d9f37dada1cfc08d33",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s32_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s32_meta.json"
+      },
+      {
+        "bytes": 36840,
+        "category": "metadata",
+        "sha256": "350ec85deb1df0c36c3d30f93866ac7b26c4ddb5a6bcf2d9f37dada1cfc08d33",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s32_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s32_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36841,
+        "category": "metadata",
+        "sha256": "47366d0d3129821a6c36cc93d47138e9a0c605acec9674ab37799b9f08161311",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s33_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s33_meta.json"
+      },
+      {
+        "bytes": 36841,
+        "category": "metadata",
+        "sha256": "47366d0d3129821a6c36cc93d47138e9a0c605acec9674ab37799b9f08161311",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s33_meta.json",
+        "view_path": "outputs/models/km_matern32_nugget/metadata/phase31_km_matern32_nugget_s33_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79195,
+        "category": "metrics",
+        "sha256": "e64fb69585dd6ca7020ec286047bbcced489ab37d97bdd14a281ca0283efbda2",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79195,
+        "category": "metrics",
+        "sha256": "e64fb69585dd6ca7020ec286047bbcced489ab37d97bdd14a281ca0283efbda2",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s31_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79045,
+        "category": "metrics",
+        "sha256": "4361b07285af931c422be6549a641850692a0d6307f207f327934d606c94347f",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79045,
+        "category": "metrics",
+        "sha256": "4361b07285af931c422be6549a641850692a0d6307f207f327934d606c94347f",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s32_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79306,
+        "category": "metrics",
+        "sha256": "e13df9623b78c289361d881f540100b99bde7af471c4ea1fb2aba15c56d831fb",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 79306,
+        "category": "metrics",
+        "sha256": "e13df9623b78c289361d881f540100b99bde7af471c4ea1fb2aba15c56d831fb",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_matern32_nugget/metrics/phase31_km_matern32_nugget_s33_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 578807,
+        "category": "plots",
+        "sha256": "5a7b844cabd632852f97c003c30d589bc5c7ebd8a40ddddef2b48effa5654127",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_matern32_nugget_posterior.png",
+        "view_path": "outputs/models/km_matern32_nugget/plots/phase31_km_matern32_nugget_posterior.png"
+      },
+      {
+        "bytes": 367333,
+        "category": "plots",
+        "sha256": "9b71f7b787e40cb0a4b56e9e9a1a332603ccd6722efc539b520495e4512e6f68",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_matern32_nugget_predcheck.png",
+        "view_path": "outputs/models/km_matern32_nugget/plots/phase31_km_matern32_nugget_predcheck.png"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "312545977a91e59393a79a7748dd081f844c120c45789638e4653c8f21ecb6f1",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s31_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s31_posterior.pt"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "312545977a91e59393a79a7748dd081f844c120c45789638e4653c8f21ecb6f1",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s31_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s31_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "14f6c8649cf36893459918bbcde118f3c6530dc3561e095e460e0ea9a6ddb04e",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s32_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s32_posterior.pt"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "14f6c8649cf36893459918bbcde118f3c6530dc3561e095e460e0ea9a6ddb04e",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s32_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s32_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "c37f51a53c80c29ba8c68563e40722bd808c0f00af2efc71e8ce777f1654c414",
+        "source_path": "outputs/legacy/phase31_km_matern32_nugget_s33_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s33_posterior.pt"
+      },
+      {
+        "bytes": 264645,
+        "category": "posteriors",
+        "sha256": "c37f51a53c80c29ba8c68563e40722bd808c0f00af2efc71e8ce777f1654c414",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s33_posterior.pt",
+        "view_path": "outputs/models/km_matern32_nugget/posteriors/phase31_km_matern32_nugget_s33_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 45746733,
+        "category": "simulations",
+        "sha256": "a20011b745d42c5b516ebaa8c1b7e672dacba1c1f87e28e9186422e04dcfaf3b",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s31_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32_nugget/simulations/phase31_km_matern32_nugget_s31_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746733,
+        "category": "simulations",
+        "sha256": "5c321ba5699e37fc3c1e6ef6a4e39f4ac64e45235bff2011a80dafe4cad04869",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s32_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32_nugget/simulations/phase31_km_matern32_nugget_s32_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746733,
+        "category": "simulations",
+        "sha256": "974aef946823dd3061244c4046a05ac5d0eb711d6aaf994f3f53179fbea73c4f",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_matern32_nugget_s33_predictive_counts.pt",
+        "view_path": "outputs/models/km_matern32_nugget/simulations/phase31_km_matern32_nugget_s33_predictive_counts.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "bash",
+          "legacy/run_phase31_spatial.sh",
+          "km_matern32_nugget"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/km_matern32_nugget/metrics/standardized_metrics.csv",
+      "sha256": "7b423f390558a3206cbd16ca584b3696dd2ca583f47713b60dc54ac62529b2f2"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/km_matern32_nugget/plots/standardized/scorecard.png",
+      "sha256": "986afb043bc67e38bc1d119e448ea2f1a471be0e30d74db9c08e4b23a1f64165"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

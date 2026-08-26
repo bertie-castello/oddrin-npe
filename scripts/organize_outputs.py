@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import os
 import sys
 from pathlib import Path
@@ -102,8 +103,27 @@ def _destination(directory: Path, source: Path) -> Path:
         return destination
     if destination.is_symlink() and destination.resolve() == source.resolve():
         return destination
-    source_tag = "cuda" if "cuda" in source.parts else "local"
-    return directory / f"{source.stem}__{source_tag}{source.suffix}"
+
+    # More than two sources can legitimately share a basename (for example a
+    # local run, a CUDA run, and archived copies of each).  ``local``/``cuda``
+    # alone therefore is not unique.  Derive a readable parent-path tag and
+    # fall back to a stable path digest if even that candidate is occupied.
+    try:
+        relative = source.relative_to(ROOT)
+    except ValueError:
+        relative = source
+    parent_parts = relative.parent.parts[-2:] or ("source",)
+    source_tag = "__".join(
+        "".join(character if character.isalnum() else "_" for character in part)
+        for part in parent_parts
+    )
+    destination = directory / f"{source.stem}__{source_tag}{source.suffix}"
+    if not destination.exists() and not destination.is_symlink():
+        return destination
+    if destination.is_symlink() and destination.resolve() == source.resolve():
+        return destination
+    digest = hashlib.sha256(relative.as_posix().encode()).hexdigest()[:10]
+    return directory / f"{source.stem}__{source_tag}__{digest}{source.suffix}"
 
 
 def _source_label(source: Path) -> str:
@@ -136,10 +156,14 @@ def _write_model_readme(model: dict, counts: dict[str, int]) -> None:
         "catalogued here afterwards with a sibling `run.json` manifest.",
         "",
         "## Standardized results", "",
+        "- `metadata/provenance.json`: reproduction recipe, implementation hash,",
+        "  and checksum-backed inventory of every preserved artifact for this model.",
         "- `metrics/standardized_metrics.csv`: common comparison row.",
         "- `plots/standardized/scorecard.png`: common score/coverage summary.",
-        "- `plots/standardized/predictive_check.png`: available when a compatible predictive ensemble is preserved.",
-        "- `plots/standardized/pit_histograms.png`: available when a compatible predictive ensemble is preserved.",
+        "- `plots/standardized/predictive_check.png`: available when a compatible",
+        "  predictive ensemble is preserved.",
+        "- `plots/standardized/pit_histograms.png`: available when a compatible",
+        "  predictive ensemble is preserved.",
         "",
         "## Artifact counts", "",
     ]

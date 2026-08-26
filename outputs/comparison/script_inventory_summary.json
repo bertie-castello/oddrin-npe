@@ -2,8 +2,8 @@
   "active_exact_duplicate_rows": 0,
   "frozen_experiments": 139,
   "frozen_registered_model_implementations": 29,
-  "public_entry_points": 56,
+  "public_entry_points": 61,
   "registered_model_implementations": 0,
   "schema_version": 1,
-  "scripts": 205
+  "scripts": 209
 }

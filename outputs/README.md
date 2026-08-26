@@ -17,3 +17,5 @@ The unified evaluator writes `metrics/standardized_metrics.csv` for every
 registered model. The unified plotter writes `plots/standardized/scorecard.png`
 for every model and, where compatible predictive ensembles exist, common
 predictive-check and randomized-PIT figures alongside it.
+`metadata/provenance.json` binds each model's recipe and implementation hash to
+the manifest-backed historical artifacts represented by its generated views.

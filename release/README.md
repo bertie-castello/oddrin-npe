@@ -11,6 +11,10 @@ Preview the complete release plan:
 python scripts/releases/build_assets.py --dry-run
 ```
 
+While an offloaded source is unavailable, inspect the partial plan with
+`--dry-run --allow-missing`. That flag is rejected for real builds, so an
+incomplete asset set cannot be created accidentally.
+
 Build assets only after every declared source is present:
 
 ```bash
@@ -31,7 +35,11 @@ Download a published group from a clean checkout:
 ```bash
 python scripts/releases/fetch_assets.py \
   --repository OWNER/oddrin-npe \
-  --group simulation_banks
+  --group simulation_banks \
+  --group trained_models \
+  --group results \
+  --group input_data
+make verify
 ```
 
 The fetcher verifies SHA-256 checksums before extraction and rejects unsafe

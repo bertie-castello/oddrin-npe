@@ -50,8 +50,10 @@ def audit() -> tuple[pd.DataFrame, dict]:
     registry = load_registry()
     metrics = pd.read_csv(COMPARISON_DIR / "all_models.csv")
     index = pd.read_csv(OUTPUT_DIR / "artifact_index.csv")
+    provenance = pd.read_csv(COMPARISON_DIR / "reproduction_audit.csv")
     metric_counts = metrics["model_id"].value_counts()
     artifact_counts = index["model_id"].value_counts()
+    provenance_by_id = provenance.set_index("model_id")
     rows = []
 
     for model in registry["models"]:
@@ -69,6 +71,14 @@ def audit() -> tuple[pd.DataFrame, dict]:
         declared_prediction = bool(model.get("prediction"))
         metric_rows = int(metric_counts.get(model_id, 0))
         artifact_rows = int(artifact_counts.get(model_id, 0))
+        provenance_row = (
+            provenance_by_id.loc[model_id]
+            if model_id in provenance_by_id.index else None
+        )
+        provenance_ok = bool(
+            provenance_row is not None
+            and provenance_row["provenance_status"] == "PASS"
+        )
         row_metric = metrics.loc[metrics["model_id"] == model_id]
         metric_source = (
             str(row_metric.iloc[0]["metric_source"]) if metric_rows == 1 else "missing")
@@ -92,6 +102,7 @@ def audit() -> tuple[pd.DataFrame, dict]:
             metric_rows == 1,
             metric_source != "not available",
             artifact_rows > 0,
+            provenance_ok,
         ))
         rows.append({
             "model_id": model_id,
@@ -112,6 +123,11 @@ def audit() -> tuple[pd.DataFrame, dict]:
             "comparison_rows": metric_rows,
             "metric_source": metric_source,
             "indexed_artifacts": artifact_rows,
+            "provenance_available": provenance_row is not None,
+            "provenance_status": (
+                provenance_row["provenance_status"]
+                if provenance_row is not None else "MISSING"
+            ),
             "model_directory_exists": model_directory_ok,
             "audit_status": "PASS" if audit_pass else "FAIL",
         })

@@ -1,0 +1,206 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_gbi.py",
+    "sha256": "605556c6a631cf5cc4d75220134c3c69c2ec83882b5acde1f6e63527e42fe446"
+  },
+  "model": {
+    "family": "generalised Bayes",
+    "id": "gbi_energy",
+    "label": "Energy-score GBI",
+    "n_parameters": 12,
+    "scope": "univariate",
+    "simulation_budget": 122880,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 3684311,
+    "categories": {
+      "metrics": 2,
+      "plots": 10,
+      "posteriors": 2,
+      "predictions": 2
+    },
+    "count": 16,
+    "records": [
+      {
+        "bytes": 1793,
+        "category": "metrics",
+        "sha256": "2541da5f9e48c8df05b5e0c9b96490018241e0775816b2dee8acddcfe3edc003",
+        "source_path": "outputs/legacy/phase2_npe_gbi_metrics.txt",
+        "view_path": "outputs/models/gbi_energy/metrics/phase2_npe_gbi_metrics.txt"
+      },
+      {
+        "bytes": 1797,
+        "category": "metrics",
+        "sha256": "19dce63a46cec087b6e04ca6d2255e5a903d795e79fbce97cb328f17ca85e60f",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_metrics.txt",
+        "view_path": "outputs/models/gbi_energy/metrics/phase2_npe_gbiw_metrics.txt"
+      },
+      {
+        "bytes": 45110,
+        "category": "plots",
+        "sha256": "e058d1eb28419ea0f2c0fa78e52e47a26b268e2665d142429b8293650d498bdc",
+        "source_path": "outputs/legacy/phase2_npe_gbi_calib.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbi_calib.png"
+      },
+      {
+        "bytes": 39545,
+        "category": "plots",
+        "sha256": "c1754ec2e9c3c401d1be8a00bc75d98034cf05a39c7257c8d697326faa77905e",
+        "source_path": "outputs/legacy/phase2_npe_gbi_costcheck.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbi_costcheck.png"
+      },
+      {
+        "bytes": 23145,
+        "category": "plots",
+        "sha256": "b511fe2078b6f9e2f4668307d7df320a5e6c8d70abe48217832a258a41359497",
+        "source_path": "outputs/legacy/phase2_npe_gbi_loss.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbi_loss.png"
+      },
+      {
+        "bytes": 110903,
+        "category": "plots",
+        "sha256": "cf68af121d62dfb71019b306643ffe2794955689687d50edd24279835743da1a",
+        "source_path": "outputs/legacy/phase2_npe_gbi_posteriors.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbi_posteriors.png"
+      },
+      {
+        "bytes": 110357,
+        "category": "plots",
+        "sha256": "6ec1b0a8f0c5f55cfdd7a49afdcacff46259dfe2a5f08871b25177a19a2c5bf8",
+        "source_path": "outputs/legacy/phase2_npe_gbi_predcheck.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbi_predcheck.png"
+      },
+      {
+        "bytes": 44594,
+        "category": "plots",
+        "sha256": "60e645d79d4467bc1cf13ee63ed0a5c9561f63a10c3105821cb8247a1692ee30",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_calib.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbiw_calib.png"
+      },
+      {
+        "bytes": 45619,
+        "category": "plots",
+        "sha256": "3b9bd0592648e1be917d2f04b44da2993886c3cd372aaa969e6310a3de23d824",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_costcheck.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbiw_costcheck.png"
+      },
+      {
+        "bytes": 23700,
+        "category": "plots",
+        "sha256": "02b2a87288e7ca0b79c49b471f8dbcbac150b78a2f7585704342160da1e868fe",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_loss.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbiw_loss.png"
+      },
+      {
+        "bytes": 113549,
+        "category": "plots",
+        "sha256": "8fd4fca717d53de49f412474d8597950df2964974a06f682f5b24194439cbcac",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_posteriors.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbiw_posteriors.png"
+      },
+      {
+        "bytes": 126103,
+        "category": "plots",
+        "sha256": "fa86de36195b776cd5d0aa89eb2a335feb22578968db0bd2037d031970f16325",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_predcheck.png",
+        "view_path": "outputs/models/gbi_energy/plots/phase2_npe_gbiw_predcheck.png"
+      },
+      {
+        "bytes": 638043,
+        "category": "posteriors",
+        "sha256": "134080ff98b46ecc2414c5e324a84c9d3a9217dad1cdffec1626dc7f509f52c0",
+        "source_path": "outputs/legacy/phase2_npe_gbi_posterior.parquet",
+        "view_path": "outputs/models/gbi_energy/posteriors/phase2_npe_gbi_posterior.parquet"
+      },
+      {
+        "bytes": 631350,
+        "category": "posteriors",
+        "sha256": "ef5ce584bc4e7b833bfcd9f1b23a04b1df0b9ee0ad44de162e3752c14ed28285",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_posterior.parquet",
+        "view_path": "outputs/models/gbi_energy/posteriors/phase2_npe_gbiw_posterior.parquet"
+      },
+      {
+        "bytes": 646330,
+        "category": "predictions",
+        "sha256": "34a8fdbb2203b433d1d7f686b5ff955b93e0dc6fc11010d3996be6b3ebc5c0fa",
+        "source_path": "outputs/legacy/phase2_npe_gbi_predictive_poly.parquet",
+        "view_path": "outputs/models/gbi_energy/predictions/phase2_npe_gbi_predictive_poly.parquet"
+      },
+      {
+        "bytes": 1082373,
+        "category": "predictions",
+        "sha256": "940bb316eb4c7af34543c5935032a822bbcb1d1d0a566a80cba15f687a3380e9",
+        "source_path": "outputs/legacy/phase2_npe_gbiw_predictive_poly.parquet",
+        "view_path": "outputs/models/gbi_energy/predictions/phase2_npe_gbiw_predictive_poly.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "base",
+          "--target",
+          "61440",
+          "--device",
+          "{sim_device}"
+        ],
+        [
+          "{python}",
+          "legacy/phase2_gbi.py",
+          "--variant",
+          "plain",
+          "--loss",
+          "energy"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "base",
+          "--target",
+          "61440",
+          "--device",
+          "{sim_device}"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase2_gbi.py",
+          "--variant",
+          "plain",
+          "--loss",
+          "energy"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/gbi_energy/metrics/standardized_metrics.csv",
+      "sha256": "6120f02feaaad63803412f2c8a13205056c6a9f37948d70c4842ca82a39ea817"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/gbi_energy/plots/standardized/scorecard.png",
+      "sha256": "30fd5608646ede02c9db3a8990574580d32e9fd3a886b21c4e923c78a3cd98db"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

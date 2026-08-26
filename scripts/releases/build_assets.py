@@ -8,12 +8,18 @@ import fnmatch
 import gzip
 import hashlib
 import json
+import sys
 import tarfile
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 
+
+SOURCE_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(SOURCE_ROOT))
+
 from oddrin_npe.core.config import PROJECT_ROOT
+from scripts.verify_banks import audit as audit_banks
 
 
 @dataclass(frozen=True)
@@ -148,9 +154,17 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument(
         "--allow-missing",
         action="store_true",
-        help="build available assets even when a declared bank is a broken link",
+        help="show an incomplete dry-run plan while a declared bank is offloaded",
     )
     args = parser.parse_args(argv)
+    if args.allow_missing and not args.dry_run:
+        parser.error("--allow-missing is only permitted with --dry-run")
+    _, bank_summary = audit_banks(full_hash=False)
+    if bank_summary["failed"] or (bank_summary["missing"] and not args.allow_missing):
+        raise SystemExit(
+            "simulation-bank verification is incomplete; run "
+            "scripts/verify_banks.py for details"
+        )
     spec = json.loads(args.spec.read_text())
     plans, missing = build_plan(spec, PROJECT_ROOT)
 

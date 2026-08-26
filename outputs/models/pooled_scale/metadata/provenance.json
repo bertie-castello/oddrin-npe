@@ -1,0 +1,161 @@
+{
+  "implementation": {
+    "path": "legacy/phase2_structural.py",
+    "sha256": "0cbb22f40fc7aa4e79c186046410c3687a5b9d2ac53c5da69bf60d37f694ca0d"
+  },
+  "model": {
+    "family": "latent-error NPE",
+    "id": "pooled_scale",
+    "label": "Pooled-scale NPE",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 6756354,
+    "categories": {
+      "checkpoints": 2,
+      "metrics": 2,
+      "plots": 6,
+      "posteriors": 2,
+      "predictions": 2
+    },
+    "count": 14,
+    "records": [
+      {
+        "bytes": 2177719,
+        "category": "checkpoints",
+        "sha256": "ca222aedfa4a62b36300fb22d5513e58943702166c0b0bcb9a185aa53747f4f7",
+        "source_path": "artifacts/cache/cuda/npe_pool.pt",
+        "view_path": "outputs/models/pooled_scale/checkpoints/npe_pool.pt"
+      },
+      {
+        "bytes": 2177719,
+        "category": "checkpoints",
+        "sha256": "ca222aedfa4a62b36300fb22d5513e58943702166c0b0bcb9a185aa53747f4f7",
+        "source_path": "artifacts/cache/local/npe_pool.pt",
+        "view_path": "outputs/models/pooled_scale/checkpoints/npe_pool__cache__local.pt"
+      },
+      {
+        "bytes": 1524,
+        "category": "metrics",
+        "sha256": "cbb7d256b300b466004da6da3853b96081d92fe3530cd81938ba82b4e8e60606",
+        "source_path": "outputs/legacy/phase2_npe_pool_metrics.txt",
+        "view_path": "outputs/models/pooled_scale/metrics/phase2_npe_pool_metrics.txt"
+      },
+      {
+        "bytes": 1524,
+        "category": "metrics",
+        "sha256": "cbb7d256b300b466004da6da3853b96081d92fe3530cd81938ba82b4e8e60606",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_metrics.txt",
+        "view_path": "outputs/models/pooled_scale/metrics/phase2_npe_pool_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 39170,
+        "category": "plots",
+        "sha256": "d7bc03c39bf1bfdd214cc46584ee0916af6ffd7db843fd7c001fe58f8bcc3f30",
+        "source_path": "outputs/legacy/phase2_npe_pool_loss.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_loss.png"
+      },
+      {
+        "bytes": 39170,
+        "category": "plots",
+        "sha256": "d7bc03c39bf1bfdd214cc46584ee0916af6ffd7db843fd7c001fe58f8bcc3f30",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_loss.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 132176,
+        "category": "plots",
+        "sha256": "7a2db3046a57f618f785aad14f86be8c11c8a65ee56692ad6917ed6544068945",
+        "source_path": "outputs/legacy/phase2_npe_pool_posteriors.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_posteriors.png"
+      },
+      {
+        "bytes": 132176,
+        "category": "plots",
+        "sha256": "7a2db3046a57f618f785aad14f86be8c11c8a65ee56692ad6917ed6544068945",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_posteriors.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 132765,
+        "category": "plots",
+        "sha256": "4e16861a892c1e230e15b2f4357ccfa7dbb4486ab397a10f841b3ee12a844b57",
+        "source_path": "outputs/legacy/phase2_npe_pool_predcheck.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_predcheck.png"
+      },
+      {
+        "bytes": 132765,
+        "category": "plots",
+        "sha256": "4e16861a892c1e230e15b2f4357ccfa7dbb4486ab397a10f841b3ee12a844b57",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_predcheck.png",
+        "view_path": "outputs/models/pooled_scale/plots/phase2_npe_pool_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 228651,
+        "category": "posteriors",
+        "sha256": "b955f8be75591e5221883e8044faaabb53f812317a52c8d7b3080e932ebb00b5",
+        "source_path": "outputs/legacy/phase2_npe_pool_posterior.parquet",
+        "view_path": "outputs/models/pooled_scale/posteriors/phase2_npe_pool_posterior.parquet"
+      },
+      {
+        "bytes": 228651,
+        "category": "posteriors",
+        "sha256": "b955f8be75591e5221883e8044faaabb53f812317a52c8d7b3080e932ebb00b5",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_posterior.parquet",
+        "view_path": "outputs/models/pooled_scale/posteriors/phase2_npe_pool_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 666172,
+        "category": "predictions",
+        "sha256": "853a4c78057272e26cd98cae3a7060bde70c6eedcff528b634aa659c3065164c",
+        "source_path": "outputs/legacy/phase2_npe_pool_predictive_poly.parquet",
+        "view_path": "outputs/models/pooled_scale/predictions/phase2_npe_pool_predictive_poly.parquet"
+      },
+      {
+        "bytes": 666172,
+        "category": "predictions",
+        "sha256": "853a4c78057272e26cd98cae3a7060bde70c6eedcff528b634aa659c3065164c",
+        "source_path": "outputs/legacy_cuda/phase2_npe_pool_predictive_poly.parquet",
+        "view_path": "outputs/models/pooled_scale/predictions/phase2_npe_pool_predictive_poly__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase2_structural.py",
+          "--variant",
+          "pool",
+          "--bank-target",
+          "{budget}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/pooled_scale/metrics/standardized_metrics.csv",
+      "sha256": "126c30c4a08ca513b1250be18b9cd8ce07e85fdb08b9e132742ef095159ae83f"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/pooled_scale/plots/standardized/scorecard.png",
+      "sha256": "3f016d04664536a47d4a3b6590dd6cc65e2503f809b172498cb859b3aba75af4"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

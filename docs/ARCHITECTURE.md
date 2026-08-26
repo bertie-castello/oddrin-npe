@@ -38,6 +38,12 @@ budget, devices and package versions in `run.json`. Evaluation and plotting are
 centralized so metric definitions and useful figures remain identical across
 models.
 
+For outputs created before `run.json` existed, each model directory contains a
+checksum-backed `metadata/provenance.json`. The consolidated reproduction and
+bounded execution audits live beside the comparison tables. This makes the
+relationship between old evidence and current semantic entry points explicit
+without modifying historical checkpoints or predictions.
+
 The executable registry is complete by contract: 47 companion-package models
 have local commands, while the ABC-SMC reference records its pinned upstream
 ODDRIN repository, commit and R entry point. The registry audit fails if a

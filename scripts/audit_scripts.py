@@ -21,10 +21,23 @@ from oddrin_npe.core.model_registry import load_registry  # noqa: E402
 
 
 PUBLIC_ENTRY_POINTS = {
-    "scripts/run_model.py", "scripts/evaluate_models.py", "scripts/plot_models.py",
-    "scripts/organize_outputs.py", "scripts/audit_registry.py", "scripts/audit_scripts.py",
-    "scripts/check_project.py", "scripts/inventory_artifacts.py", "scripts/device_check.py",
-    "scripts/build_bank.py", "scripts/upload_pod.sh", "scripts/download_pod.sh",
+    "scripts/run_model.py",
+    "scripts/evaluate_models.py",
+    "scripts/plot_models.py",
+    "scripts/organize_outputs.py",
+    "scripts/audit_registry.py",
+    "scripts/audit_scripts.py",
+    "scripts/check_project.py",
+    "scripts/inventory_artifacts.py",
+    "scripts/device_check.py",
+    "scripts/build_bank.py",
+    "scripts/build_provenance.py",
+    "scripts/check_entrypoints.py",
+    "scripts/recover_gpu_banks.py",
+    "scripts/verify_banks.py",
+    "scripts/verify_models.py",
+    "scripts/upload_pod.sh",
+    "scripts/download_pod.sh",
 }
 SCRIPT_SUFFIXES = {".py", ".sh", ".r"}
 

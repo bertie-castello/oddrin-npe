@@ -1,0 +1,278 @@
+{
+  "implementation": {
+    "path": "legacy/phase4_train.py",
+    "sha256": "57c19feb96d3f6325d65177b7e88dae61d17423de30fa03e41c5f756cc6f2c3b"
+  },
+  "model": {
+    "canonical_id": "multivariate_gaussian",
+    "family": "joint-impact NPE",
+    "id": "multivariate_gaussian_245k",
+    "label": "Joint-impact Gaussian NPE (245k)",
+    "n_parameters": 19,
+    "scope": "multivariate",
+    "simulation_budget": 245760,
+    "status": "diagnostic"
+  },
+  "preserved_artifacts": {
+    "bytes": 16629032,
+    "categories": {
+      "checkpoints": 2,
+      "metrics": 6,
+      "plots": 10,
+      "posteriors": 2,
+      "predictions": 4
+    },
+    "count": 24,
+    "records": [
+      {
+        "bytes": 2616897,
+        "category": "checkpoints",
+        "sha256": "e206412ac37dc5311f02110203588ad93818f2d4a19f7f7984e50be899837bfd",
+        "source_path": "artifacts/cache/cuda/npe_multi_245k.pt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/checkpoints/npe_multi_245k.pt"
+      },
+      {
+        "bytes": 2616897,
+        "category": "checkpoints",
+        "sha256": "e206412ac37dc5311f02110203588ad93818f2d4a19f7f7984e50be899837bfd",
+        "source_path": "artifacts/cache/local/npe_multi_245k.pt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/checkpoints/npe_multi_245k__cache__local.pt"
+      },
+      {
+        "bytes": 4422,
+        "category": "metrics",
+        "sha256": "a143f8750395953378d35c4b609d0c19f77707a51e70e15f64325ab4ad12b560",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_metrics.txt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_npe_multi_245k_metrics.txt"
+      },
+      {
+        "bytes": 4422,
+        "category": "metrics",
+        "sha256": "a143f8750395953378d35c4b609d0c19f77707a51e70e15f64325ab4ad12b560",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_metrics.txt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_npe_multi_245k_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 1863,
+        "category": "metrics",
+        "sha256": "71678a4e8a4adc25bb0a2303018a2bb6fa91dc9a169eec0ab1832b3ea91e911d",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_metrics_byimpact.csv",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_npe_multi_245k_metrics_byimpact.csv"
+      },
+      {
+        "bytes": 726,
+        "category": "metrics",
+        "sha256": "9d7935804a1e5feeb5b04b2a4431dfb69e5d5bd675a3513f48bf655ac0b99cbb",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_metrics_mortality.csv",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_npe_multi_245k_metrics_mortality.csv"
+      },
+      {
+        "bytes": 4472,
+        "category": "metrics",
+        "sha256": "c408560e5763666c924b170f254e1931d05bacb8ad62656e1c7135e7356a4805",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_summary.txt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_npe_multi_245k_summary.txt"
+      },
+      {
+        "bytes": 1805,
+        "category": "metrics",
+        "sha256": "2405823df0220653819868280be5285a7cbc261604b6ed539a03d0889595213a",
+        "source_path": "outputs/legacy/phase4_sbc_npe_multi_245k.txt",
+        "view_path": "outputs/models/multivariate_gaussian_245k/metrics/phase4_sbc_npe_multi_245k.txt"
+      },
+      {
+        "bytes": 37440,
+        "category": "plots",
+        "sha256": "33afa8bb38053006f1109988802f1bdc37cd66941684c4634f0a75f57e63b029",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_loss.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_loss.png"
+      },
+      {
+        "bytes": 37440,
+        "category": "plots",
+        "sha256": "33afa8bb38053006f1109988802f1bdc37cd66941684c4634f0a75f57e63b029",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_loss.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 94270,
+        "category": "plots",
+        "sha256": "555db848852fbc7e1bf789f975e0fd0c1677bf90ee66c4759e3e09e0b34991e1",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_pit.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_pit.png"
+      },
+      {
+        "bytes": 168592,
+        "category": "plots",
+        "sha256": "3ec6562159e27c454d6589ade0ee4062c6076ffc258a325d0ecf41f7064db5ea",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_posteriors.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_posteriors.png"
+      },
+      {
+        "bytes": 168592,
+        "category": "plots",
+        "sha256": "3ec6562159e27c454d6589ade0ee4062c6076ffc258a325d0ecf41f7064db5ea",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_posteriors.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 143804,
+        "category": "plots",
+        "sha256": "c262f2178bf202ca1b3915e80a548e397b61edd02f0992691612c36315739785",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_posteriors_vs_abc.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_posteriors_vs_abc.png"
+      },
+      {
+        "bytes": 260789,
+        "category": "plots",
+        "sha256": "0d5b5518d2e84777f94602c476165cc4769694c2d0c3d2a5879b986dbdd19d9f",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_predcheck.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_predcheck.png"
+      },
+      {
+        "bytes": 260789,
+        "category": "plots",
+        "sha256": "0d5b5518d2e84777f94602c476165cc4769694c2d0c3d2a5879b986dbdd19d9f",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_predcheck.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 203177,
+        "category": "plots",
+        "sha256": "7e4efacda7eb9e3359bfe601c9a0a1d3293cdbbd03fb8bd7473e72da7e60fedd",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_predcheck_eval.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_npe_multi_245k_predcheck_eval.png"
+      },
+      {
+        "bytes": 171441,
+        "category": "plots",
+        "sha256": "f38052a017e53c2dc62e13262d68c4a8ea0b48d3f9b036262f92e217e60a486a",
+        "source_path": "outputs/legacy/phase4_sbc_npe_multi_245k.png",
+        "view_path": "outputs/models/multivariate_gaussian_245k/plots/phase4_sbc_npe_multi_245k.png"
+      },
+      {
+        "bytes": 310957,
+        "category": "posteriors",
+        "sha256": "aaf4b83d6efa67ee67bbe533f4da338254811431dad410e372dac1e498a3dc5f",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_posterior.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/posteriors/phase4_npe_multi_245k_posterior.parquet"
+      },
+      {
+        "bytes": 310957,
+        "category": "posteriors",
+        "sha256": "aaf4b83d6efa67ee67bbe533f4da338254811431dad410e372dac1e498a3dc5f",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_posterior.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/posteriors/phase4_npe_multi_245k_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 3188293,
+        "category": "predictions",
+        "sha256": "3f60ccd7cb1ca60c7c44fc630aa7faf3585e625062966e5a62b07d0066bc11ae",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/predictions/phase4_npe_multi_245k_predictive_poly.parquet"
+      },
+      {
+        "bytes": 3188293,
+        "category": "predictions",
+        "sha256": "3f60ccd7cb1ca60c7c44fc630aa7faf3585e625062966e5a62b07d0066bc11ae",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/predictions/phase4_npe_multi_245k_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 1416347,
+        "category": "predictions",
+        "sha256": "174ea000e0789faffcca225d9f9363311dcb717997a7e6adfc650ebbe1d500fb",
+        "source_path": "outputs/legacy/phase4_npe_multi_245k_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/predictions/phase4_npe_multi_245k_predictive_total.parquet"
+      },
+      {
+        "bytes": 1416347,
+        "category": "predictions",
+        "sha256": "174ea000e0789faffcca225d9f9363311dcb717997a7e6adfc650ebbe1d500fb",
+        "source_path": "outputs/legacy_cuda/phase4_npe_multi_245k_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_gaussian_245k/predictions/phase4_npe_multi_245k_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "multi",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ],
+        [
+          "{python}",
+          "legacy/phase4_train.py",
+          "--variant",
+          "multi",
+          "--name",
+          "npe_multi_245k"
+        ],
+        [
+          "{python}",
+          "legacy/phase4_eval.py",
+          "--name",
+          "npe_multi_245k"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "multi",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ]
+      ],
+      "evaluate": [
+        [
+          "{python}",
+          "legacy/phase4_eval.py",
+          "--name",
+          "npe_multi_245k"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase4_train.py",
+          "--variant",
+          "multi",
+          "--name",
+          "npe_multi_245k"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/multivariate_gaussian_245k/metrics/standardized_metrics.csv",
+      "sha256": "cc769d818f63cd7d373a91c0f85bb428e5baac344d8aaad204dc9deb4e56291d"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/multivariate_gaussian_245k/plots/standardized/scorecard.png",
+      "sha256": "3daf0148b12a660183758167c6af4a4f64fce21ccacace138977340948551c4e"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

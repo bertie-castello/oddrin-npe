@@ -174,8 +174,13 @@ def main(argv: list[str] | None = None) -> None:
 
     sim_device, train_device = _device(args.device)
     budget = args.budget or int(model.get("simulation_budget") or 61440)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    run_id = args.run_id or f"{args.stage}-seed{args.seed}-{stamp}"
+    if args.run_id:
+        run_id = args.run_id
+    elif args.dry_run:
+        run_id = f"{args.stage}-seed{args.seed}-dry-run"
+    else:
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        run_id = f"{args.stage}-seed{args.seed}-{stamp}"
     run_dir = model_output_dir(registry_id) / "runs" / run_id
     artifact_root = run_dir / "artifacts"
     values = {

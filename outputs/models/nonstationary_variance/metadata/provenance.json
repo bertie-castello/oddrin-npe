@@ -1,0 +1,205 @@
+{
+  "implementation": {
+    "path": "legacy/phase30_eta_models.py",
+    "sha256": "4eb30b35daeaf94d714a3d5dec991d62af41bcc33e6370e92be293cf2a4e726f"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "nonstationary_variance",
+    "label": "Nonstationary local variance",
+    "n_parameters": 14,
+    "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics.",
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 8701746,
+    "categories": {
+      "checkpoints": 3,
+      "logs": 1,
+      "metadata": 4,
+      "metrics": 3,
+      "plots": 2,
+      "posteriors": 3
+    },
+    "count": 16,
+    "records": [
+      {
+        "bytes": 2182185,
+        "category": "checkpoints",
+        "sha256": "8e3649d517401feb61873f0c7a400fb3156ca1e985032eac56840c17f5d5cad9",
+        "source_path": "artifacts/cache/local/phase30_nonstation_s31.pt",
+        "view_path": "outputs/models/nonstationary_variance/checkpoints/phase30_nonstation_s31.pt"
+      },
+      {
+        "bytes": 2182185,
+        "category": "checkpoints",
+        "sha256": "df64f3ea8c5e23f8abc73e5e772ce789ac0cf2d92d9d4815983616ea546b4ee1",
+        "source_path": "artifacts/cache/local/phase30_nonstation_s32.pt",
+        "view_path": "outputs/models/nonstationary_variance/checkpoints/phase30_nonstation_s32.pt"
+      },
+      {
+        "bytes": 2182185,
+        "category": "checkpoints",
+        "sha256": "dee1fa7fa4194fbe1ec1b75c12828e54d62e22bfffb7fe29680dc562a0438392",
+        "source_path": "artifacts/cache/local/phase30_nonstation_s33.pt",
+        "view_path": "outputs/models/nonstationary_variance/checkpoints/phase30_nonstation_s33.pt"
+      },
+      {
+        "bytes": 7155,
+        "category": "logs",
+        "sha256": "59cdf6aa10fa1e0fd597555cb99d7381020eabb2ae5a7221f1159078b21d3218",
+        "source_path": "outputs/legacy/log_phase30_nonstation_replicates.txt",
+        "view_path": "outputs/models/nonstationary_variance/logs/log_phase30_nonstation_replicates.txt"
+      },
+      {
+        "bytes": 21330,
+        "category": "metadata",
+        "sha256": "3e3449e937ad8eef2dc9eb5e8b595aa323a6b7ae643506a7ec80cff07f338ed6",
+        "source_path": "outputs/legacy/phase30_nonstation_bank.json",
+        "view_path": "outputs/models/nonstationary_variance/metadata/phase30_nonstation_bank.json"
+      },
+      {
+        "bytes": 34866,
+        "category": "metadata",
+        "sha256": "c5658397270eec2fc1e889d597cc3f95ff195643b73757340b5fcc76b38857f2",
+        "source_path": "outputs/legacy/phase30_nonstation_s31_meta.json",
+        "view_path": "outputs/models/nonstationary_variance/metadata/phase30_nonstation_s31_meta.json"
+      },
+      {
+        "bytes": 34850,
+        "category": "metadata",
+        "sha256": "1f10408871624435e5416dc658bbc40e21dcd5360895f62d198485a6f9737852",
+        "source_path": "outputs/legacy/phase30_nonstation_s32_meta.json",
+        "view_path": "outputs/models/nonstationary_variance/metadata/phase30_nonstation_s32_meta.json"
+      },
+      {
+        "bytes": 34891,
+        "category": "metadata",
+        "sha256": "23cbe0dbeef1aafd80836c85c28709df513069e53c25df039297088dcdf36015",
+        "source_path": "outputs/legacy/phase30_nonstation_s33_meta.json",
+        "view_path": "outputs/models/nonstationary_variance/metadata/phase30_nonstation_s33_meta.json"
+      },
+      {
+        "bytes": 79228,
+        "category": "metrics",
+        "sha256": "433ec5102fe50dccc7f30be6a1dcaa2583212b632a623c5d242752cb95aaede8",
+        "source_path": "outputs/legacy/phase30_nonstation_s31_current_split_gate.json",
+        "view_path": "outputs/models/nonstationary_variance/metrics/phase30_nonstation_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79099,
+        "category": "metrics",
+        "sha256": "97638e02e1367130993277335dd66c3c7328f50d3df6aaf26f466c564e30e3cd",
+        "source_path": "outputs/legacy/phase30_nonstation_s32_current_split_gate.json",
+        "view_path": "outputs/models/nonstationary_variance/metrics/phase30_nonstation_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79132,
+        "category": "metrics",
+        "sha256": "64a2b53d5fa5d1c2eca86a1cf0bb31c5d600df37fa184f7a4ec0b5b5ee11e5a0",
+        "source_path": "outputs/legacy/phase30_nonstation_s33_current_split_gate.json",
+        "view_path": "outputs/models/nonstationary_variance/metrics/phase30_nonstation_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 578161,
+        "category": "plots",
+        "sha256": "1d5257e8418be8dd0ebb9aed2ea79df77dfd144c1028643048c93280a07b1510",
+        "source_path": "outputs/legacy/phase30_figures/phase30_nonstation_posterior.png",
+        "view_path": "outputs/models/nonstationary_variance/plots/phase30_nonstation_posterior.png"
+      },
+      {
+        "bytes": 412736,
+        "category": "plots",
+        "sha256": "5cff282b83dc6bfc6c1494ab4440ef94c44edb29234e6216cee3547b8bfc1b16",
+        "source_path": "outputs/legacy/phase30_figures/phase30_nonstation_predcheck.png",
+        "view_path": "outputs/models/nonstationary_variance/plots/phase30_nonstation_predcheck.png"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "948167036a38cae3b2404ced54e7966f727dd3eef5b5f5bdc0839cd709ad3d1a",
+        "source_path": "outputs/legacy/phase30_nonstation_s31_posterior.pt",
+        "view_path": "outputs/models/nonstationary_variance/posteriors/phase30_nonstation_s31_posterior.pt"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "fee63774cdef970f4b46248f75312df3cae7aaf78b3915daf58edf171e6d1e21",
+        "source_path": "outputs/legacy/phase30_nonstation_s32_posterior.pt",
+        "view_path": "outputs/models/nonstationary_variance/posteriors/phase30_nonstation_s32_posterior.pt"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "66c311415fd7d41e4ea6002f53a1b060cb910d5e7c5563e62c56f44af51443b7",
+        "source_path": "outputs/legacy/phase30_nonstation_s33_posterior.pt",
+        "view_path": "outputs/models/nonstationary_variance/posteriors/phase30_nonstation_s33_posterior.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "bank",
+          "--variant",
+          "nonstation"
+        ],
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "train",
+          "--variant",
+          "nonstation",
+          "--seed",
+          "{seed}"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "bank",
+          "--variant",
+          "nonstation"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase30_eta_models.py",
+          "train",
+          "--variant",
+          "nonstation",
+          "--seed",
+          "{seed}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/nonstationary_variance/metrics/standardized_metrics.csv",
+      "sha256": "27199ce7550ab4912ecd933694b86c323e0cc45bc5012b9dcb81d17417d627d8"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/nonstationary_variance/plots/standardized/scorecard.png",
+      "sha256": "6468f95ef5d93ff44104d052d68637afb444c1e5c4ea12a3403980aba5c57be3"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

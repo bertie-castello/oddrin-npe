@@ -1,0 +1,278 @@
+{
+  "implementation": {
+    "path": "legacy/phase31_spatial_models.py",
+    "sha256": "612b8353a13500858e94659c3a0a58e7e9e5aafa244ad141eb2f2936d883c193"
+  },
+  "model": {
+    "family": "spatial NPE",
+    "id": "km_exponential",
+    "label": "Physical-km exponential GRF",
+    "n_parameters": 13,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "exploratory"
+  },
+  "preserved_artifacts": {
+    "bytes": 153119860,
+    "categories": {
+      "checkpoints": 6,
+      "metadata": 8,
+      "metrics": 6,
+      "plots": 2,
+      "posteriors": 6,
+      "simulations": 3
+    },
+    "count": 31,
+    "records": [
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "baa3fbbe11066ff1b43e5814ee9c7f98041fb23ee6a65d9fbc9d362fa696e340",
+        "source_path": "artifacts/cache/local/phase31_km_exp_s31.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s31.pt"
+      },
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "baa3fbbe11066ff1b43e5814ee9c7f98041fb23ee6a65d9fbc9d362fa696e340",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_exp_s31.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s31__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "f115ecf250d3792e29761b1af802ac4f3c9c0d6a8954a769b2ab44f6a93474b9",
+        "source_path": "artifacts/cache/local/phase31_km_exp_s32.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s32.pt"
+      },
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "f115ecf250d3792e29761b1af802ac4f3c9c0d6a8954a769b2ab44f6a93474b9",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_exp_s32.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s32__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "60db3e627d9e430bc251527bf94fded5812968e6d0bd2f6c2fd43b9e61cc1177",
+        "source_path": "artifacts/cache/local/phase31_km_exp_s33.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s33.pt"
+      },
+      {
+        "bytes": 2128429,
+        "category": "checkpoints",
+        "sha256": "60db3e627d9e430bc251527bf94fded5812968e6d0bd2f6c2fd43b9e61cc1177",
+        "source_path": "artifacts/cache/local/phase31_pod_backup/phase31_km_exp_s33.pt",
+        "view_path": "outputs/models/km_exponential/checkpoints/phase31_km_exp_s33__local__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 22791,
+        "category": "metadata",
+        "sha256": "f574aade3f06ba22aefcf80fc9c936a094294dc5fe9443a73b9d0edc1e7eefa9",
+        "source_path": "outputs/legacy/phase31_km_exp_bank.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_bank.json"
+      },
+      {
+        "bytes": 22791,
+        "category": "metadata",
+        "sha256": "f574aade3f06ba22aefcf80fc9c936a094294dc5fe9443a73b9d0edc1e7eefa9",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_bank.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_bank__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36695,
+        "category": "metadata",
+        "sha256": "0a6f4de5a228aa8fcfd18d42eb2e87f46ef4f45d8980a9225276b266d171f28d",
+        "source_path": "outputs/legacy/phase31_km_exp_s31_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s31_meta.json"
+      },
+      {
+        "bytes": 36695,
+        "category": "metadata",
+        "sha256": "0a6f4de5a228aa8fcfd18d42eb2e87f46ef4f45d8980a9225276b266d171f28d",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s31_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s31_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36666,
+        "category": "metadata",
+        "sha256": "4afa6a1a258c75935c2672c2416f96aec9414f44ca425e5c137637ae81e2d6b5",
+        "source_path": "outputs/legacy/phase31_km_exp_s32_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s32_meta.json"
+      },
+      {
+        "bytes": 36666,
+        "category": "metadata",
+        "sha256": "4afa6a1a258c75935c2672c2416f96aec9414f44ca425e5c137637ae81e2d6b5",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s32_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s32_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 36715,
+        "category": "metadata",
+        "sha256": "63098b3582cc31562272782cd67fb4edbef315e6c1455719f373230c9f33a1e6",
+        "source_path": "outputs/legacy/phase31_km_exp_s33_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s33_meta.json"
+      },
+      {
+        "bytes": 36715,
+        "category": "metadata",
+        "sha256": "63098b3582cc31562272782cd67fb4edbef315e6c1455719f373230c9f33a1e6",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s33_meta.json",
+        "view_path": "outputs/models/km_exponential/metadata/phase31_km_exp_s33_meta__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79202,
+        "category": "metrics",
+        "sha256": "5ba4e793bfba75a42c955b0ca63e88e072a9a62d80739432d828dfea29fe0b07",
+        "source_path": "outputs/legacy/phase31_km_exp_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79202,
+        "category": "metrics",
+        "sha256": "5ba4e793bfba75a42c955b0ca63e88e072a9a62d80739432d828dfea29fe0b07",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s31_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s31_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79015,
+        "category": "metrics",
+        "sha256": "07e233d00080e95f2debe713f28a126d3e7567603d213eebc2b2503c8f9eb832",
+        "source_path": "outputs/legacy/phase31_km_exp_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79015,
+        "category": "metrics",
+        "sha256": "07e233d00080e95f2debe713f28a126d3e7567603d213eebc2b2503c8f9eb832",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s32_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s32_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 79160,
+        "category": "metrics",
+        "sha256": "120cd1fe349cafb6154bef7c952da8660933fed9fbf3c6474aba5f2499ccf38c",
+        "source_path": "outputs/legacy/phase31_km_exp_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 79160,
+        "category": "metrics",
+        "sha256": "120cd1fe349cafb6154bef7c952da8660933fed9fbf3c6474aba5f2499ccf38c",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s33_current_split_gate.json",
+        "view_path": "outputs/models/km_exponential/metrics/phase31_km_exp_s33_current_split_gate__legacy__phase31_pod_backup.json"
+      },
+      {
+        "bytes": 510287,
+        "category": "plots",
+        "sha256": "3e7ab31dfdbb13b05a4ef014d8bf37ddc21af23c845a0c0295eabacb2e9b298d",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_exp_posterior.png",
+        "view_path": "outputs/models/km_exponential/plots/phase31_km_exp_posterior.png"
+      },
+      {
+        "bytes": 370030,
+        "category": "plots",
+        "sha256": "fd2ede699a8f60c51f3d46ccb155e8faaa07456a64bee146d380bd4824842657",
+        "source_path": "outputs/legacy/phase31_figures/phase31_km_exp_predcheck.png",
+        "view_path": "outputs/models/km_exponential/plots/phase31_km_exp_predcheck.png"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "023870578389b8eafa16068362573afaf0d34435a9b4d5787468440282feddab",
+        "source_path": "outputs/legacy/phase31_km_exp_s31_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s31_posterior.pt"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "023870578389b8eafa16068362573afaf0d34435a9b4d5787468440282feddab",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s31_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s31_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "66268e41609f6fa4f67932358a5a2154115bc4a9c0d0aef5d2f882bbec3f4872",
+        "source_path": "outputs/legacy/phase31_km_exp_s32_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s32_posterior.pt"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "66268e41609f6fa4f67932358a5a2154115bc4a9c0d0aef5d2f882bbec3f4872",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s32_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s32_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "e474d012de33df5b0bcf3d92f2d6579c65b2ff537ef699c6891d57974d7f5ae5",
+        "source_path": "outputs/legacy/phase31_km_exp_s33_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s33_posterior.pt"
+      },
+      {
+        "bytes": 248101,
+        "category": "posteriors",
+        "sha256": "e474d012de33df5b0bcf3d92f2d6579c65b2ff537ef699c6891d57974d7f5ae5",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s33_posterior.pt",
+        "view_path": "outputs/models/km_exponential/posteriors/phase31_km_exp_s33_posterior__legacy__phase31_pod_backup.pt"
+      },
+      {
+        "bytes": 45746625,
+        "category": "simulations",
+        "sha256": "188678467e816d62866af55bfb656aa07cfd49f1fb809db870936f951e7af0c4",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s31_predictive_counts.pt",
+        "view_path": "outputs/models/km_exponential/simulations/phase31_km_exp_s31_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746625,
+        "category": "simulations",
+        "sha256": "7ab01f9b6d50650126947fc38107e7055018ce7d9a8c98c5343c83202887a437",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s32_predictive_counts.pt",
+        "view_path": "outputs/models/km_exponential/simulations/phase31_km_exp_s32_predictive_counts.pt"
+      },
+      {
+        "bytes": 45746625,
+        "category": "simulations",
+        "sha256": "290e74e6e1d4a0645d7e061b8a1fffc3af6d263289a74546cc0e5fecbb844e62",
+        "source_path": "outputs/legacy/phase31_pod_backup/phase31_km_exp_s33_predictive_counts.pt",
+        "view_path": "outputs/models/km_exponential/simulations/phase31_km_exp_s33_predictive_counts.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "bash",
+          "legacy/run_phase31_spatial.sh",
+          "km_exp"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/km_exponential/metrics/standardized_metrics.csv",
+      "sha256": "5b990fa12cb876a0074bc35a53e2fb4e1a6ddea3bb5d67159197ddb247389a32"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/km_exponential/plots/standardized/scorecard.png",
+      "sha256": "d6de56528bf620619b00b6353349221bde9cf38de80a537bbbdb7a18a1e2f8a5"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

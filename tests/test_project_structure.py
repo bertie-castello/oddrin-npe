@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import unittest
 
 import numpy as np
@@ -50,6 +51,42 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertEqual(
             {row["model_id"] for row in rows}, set(load_registry()["by_id"]))
         self.assertFalse(any(row["metric_source"] == "not available" for row in rows))
+
+    def test_reproduction_audit_and_per_model_provenance_are_complete(self):
+        path = PROJECT_ROOT / "outputs" / "comparison" / "reproduction_audit.csv"
+        with path.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        expected = set(load_registry()["by_id"])
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual({row["model_id"] for row in rows}, expected)
+        self.assertTrue(all(row["provenance_status"] == "PASS" for row in rows))
+        for row in rows:
+            record = json.loads((PROJECT_ROOT / row["provenance_path"]).read_text())
+            self.assertEqual(record["model"]["id"], row["model_id"])
+            self.assertEqual(record["verification"]["status"], "PASS")
+            self.assertGreater(record["preserved_artifacts"]["count"], 0)
+
+    def test_execution_audit_covers_all_models_and_replays_four_core_models(self):
+        path = PROJECT_ROOT / "outputs" / "comparison" / "execution_smoke_audit.csv"
+        with path.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        expected = set(load_registry()["by_id"])
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual({row["model_id"] for row in rows}, expected)
+        self.assertTrue(all(row["verification_status"] == "PASS" for row in rows))
+        self.assertEqual(sum(row["core_seed_replay"] == "PASS" for row in rows), 4)
+        report = json.loads(
+            (PROJECT_ROOT / "outputs" / "comparison" / "execution_smoke_audit.json").read_text()
+        )
+        self.assertEqual(report["summary"]["initialized_targets"], 30)
+        self.assertEqual(report["summary"]["failed_targets"], 0)
+
+    def test_artifact_index_has_one_source_per_model_view(self):
+        path = PROJECT_ROOT / "outputs" / "artifact_index.csv"
+        with path.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        keys = [(row["model_id"], row["view_path"]) for row in rows]
+        self.assertEqual(len(keys), len(set(keys)))
 
     def test_registry_contract_audit_passes_every_model(self):
         frame, summary = audit_registry()

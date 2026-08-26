@@ -1,0 +1,451 @@
+{
+  "implementation": {
+    "path": "legacy/phase4_rnpe.py",
+    "sha256": "51935e7d0eb06d795371598ea3c50982e37b34950989565238dcd96d69e966ad"
+  },
+  "model": {
+    "family": "robust joint-impact NPE",
+    "id": "multivariate_rnpe",
+    "label": "Joint-impact RNPE",
+    "n_parameters": 20,
+    "scope": "multivariate",
+    "simulation_budget": 61440,
+    "status": "invalid"
+  },
+  "preserved_artifacts": {
+    "bytes": 179253946,
+    "categories": {
+      "checkpoints": 8,
+      "logs": 4,
+      "metrics": 10,
+      "other": 2,
+      "plots": 14,
+      "posteriors": 4,
+      "predictions": 8
+    },
+    "count": 50,
+    "records": [
+      {
+        "bytes": 35919605,
+        "category": "checkpoints",
+        "sha256": "7260ac6d63c9d3efca3c9ab296b1da12aaec0d7cc1938da9a6b5c8c481630c9f",
+        "source_path": "artifacts/cache/cuda/marginal_flow_rnpe_multi.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/marginal_flow_rnpe_multi.pt"
+      },
+      {
+        "bytes": 35919605,
+        "category": "checkpoints",
+        "sha256": "7260ac6d63c9d3efca3c9ab296b1da12aaec0d7cc1938da9a6b5c8c481630c9f",
+        "source_path": "artifacts/cache/local/marginal_flow_rnpe_multi.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/marginal_flow_rnpe_multi__cache__local.pt"
+      },
+      {
+        "bytes": 35919733,
+        "category": "checkpoints",
+        "sha256": "d287517e5019dbd27338da8b6017d47650663973b788fbc1f03f5a74aa8dafd7",
+        "source_path": "artifacts/cache/cuda/marginal_flow_rnpe_multi_t.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/marginal_flow_rnpe_multi_t.pt"
+      },
+      {
+        "bytes": 35919733,
+        "category": "checkpoints",
+        "sha256": "d287517e5019dbd27338da8b6017d47650663973b788fbc1f03f5a74aa8dafd7",
+        "source_path": "artifacts/cache/local/marginal_flow_rnpe_multi_t.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/marginal_flow_rnpe_multi_t__cache__local.pt"
+      },
+      {
+        "bytes": 2417513,
+        "category": "checkpoints",
+        "sha256": "fc80064fdbb222323e11fea632cc3164b23c278cc942e96cb487ea80c8576323",
+        "source_path": "artifacts/cache/cuda/npe_rnpe_multi_summary.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/npe_rnpe_multi_summary.pt"
+      },
+      {
+        "bytes": 2417513,
+        "category": "checkpoints",
+        "sha256": "fc80064fdbb222323e11fea632cc3164b23c278cc942e96cb487ea80c8576323",
+        "source_path": "artifacts/cache/local/npe_rnpe_multi_summary.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/npe_rnpe_multi_summary__cache__local.pt"
+      },
+      {
+        "bytes": 2471463,
+        "category": "checkpoints",
+        "sha256": "4563fbe841f65a0572ec1dc14ea819dae56ec843d2aa1eab03b8eac61c31da81",
+        "source_path": "artifacts/cache/cuda/npe_rnpe_multi_t_summary.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/npe_rnpe_multi_t_summary.pt"
+      },
+      {
+        "bytes": 2471463,
+        "category": "checkpoints",
+        "sha256": "4563fbe841f65a0572ec1dc14ea819dae56ec843d2aa1eab03b8eac61c31da81",
+        "source_path": "artifacts/cache/local/npe_rnpe_multi_t_summary.pt",
+        "view_path": "outputs/models/multivariate_rnpe/checkpoints/npe_rnpe_multi_t_summary__cache__local.pt"
+      },
+      {
+        "bytes": 7373,
+        "category": "logs",
+        "sha256": "9e291cb938384ad56f1dbd33b2f9c84c2eaa4a6bd132040338cdeea860a4c296",
+        "source_path": "outputs/legacy/rnpe_multi.log",
+        "view_path": "outputs/models/multivariate_rnpe/logs/rnpe_multi.log"
+      },
+      {
+        "bytes": 7373,
+        "category": "logs",
+        "sha256": "9e291cb938384ad56f1dbd33b2f9c84c2eaa4a6bd132040338cdeea860a4c296",
+        "source_path": "outputs/legacy_cuda/rnpe_multi.log",
+        "view_path": "outputs/models/multivariate_rnpe/logs/rnpe_multi__outputs__legacy_cuda.log"
+      },
+      {
+        "bytes": 7369,
+        "category": "logs",
+        "sha256": "9b8080f990303f2812c9f76f9ab0118a4a6dc6b5a9f14e97852e8129213a3f55",
+        "source_path": "outputs/legacy/rnpe_multi_t.log",
+        "view_path": "outputs/models/multivariate_rnpe/logs/rnpe_multi_t.log"
+      },
+      {
+        "bytes": 7369,
+        "category": "logs",
+        "sha256": "9b8080f990303f2812c9f76f9ab0118a4a6dc6b5a9f14e97852e8129213a3f55",
+        "source_path": "outputs/legacy_cuda/rnpe_multi_t.log",
+        "view_path": "outputs/models/multivariate_rnpe/logs/rnpe_multi_t__outputs__legacy_cuda.log"
+      },
+      {
+        "bytes": 3821,
+        "category": "metrics",
+        "sha256": "751e193bbce1a62a4971466169146436aeb8726a5c06c120d3c264cb874c3902",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_metrics.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_metrics.txt"
+      },
+      {
+        "bytes": 3821,
+        "category": "metrics",
+        "sha256": "751e193bbce1a62a4971466169146436aeb8726a5c06c120d3c264cb874c3902",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_metrics.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 1842,
+        "category": "metrics",
+        "sha256": "407790efec079c63ced0d82a22891f75bdeabc302cab311e08ed329471208b5d",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_metrics_byimpact.csv",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_metrics_byimpact.csv"
+      },
+      {
+        "bytes": 1239,
+        "category": "metrics",
+        "sha256": "1317246baa5adf0a7c333984398de133678367dc5187d7218ec6c77f715fd049",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_metrics_mortality.csv",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_metrics_mortality.csv"
+      },
+      {
+        "bytes": 4843,
+        "category": "metrics",
+        "sha256": "8154ede844b996383ceed0bef37228ba072370f5084193aa2d56040fcc57fb76",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_summary.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_summary.txt"
+      },
+      {
+        "bytes": 3900,
+        "category": "metrics",
+        "sha256": "dc479ca68c3daa09d20a7ac84ac3223d9847c1745a53f5d03bed753d96036d71",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_metrics.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_t_metrics.txt"
+      },
+      {
+        "bytes": 3900,
+        "category": "metrics",
+        "sha256": "dc479ca68c3daa09d20a7ac84ac3223d9847c1745a53f5d03bed753d96036d71",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_metrics.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_t_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 1851,
+        "category": "metrics",
+        "sha256": "906bc69b94605c230ed941adb9e2bf8319e0d62d8b55b2e525bff2f5f3213b48",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_metrics_byimpact.csv",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_t_metrics_byimpact.csv"
+      },
+      {
+        "bytes": 1239,
+        "category": "metrics",
+        "sha256": "cfaffd9943971e8dd48663e0a93060552f2cb2119350e7f27eed64592627a1f7",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_metrics_mortality.csv",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_t_metrics_mortality.csv"
+      },
+      {
+        "bytes": 4998,
+        "category": "metrics",
+        "sha256": "8e267200eefc93b5e9a7c4a163692e37d2a2b1ef548971c1c20efc0264522556",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_summary.txt",
+        "view_path": "outputs/models/multivariate_rnpe/metrics/phase4_rnpe_multi_t_summary.txt"
+      },
+      {
+        "bytes": 87,
+        "category": "other",
+        "sha256": "a0cc470bc39e2d70b9d5d0be8af557ed1db84e02e51c996c5a4e04950c238ede",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_ladder.txt",
+        "view_path": "outputs/models/multivariate_rnpe/other/phase4_rnpe_multi_ladder.txt"
+      },
+      {
+        "bytes": 87,
+        "category": "other",
+        "sha256": "a0cc470bc39e2d70b9d5d0be8af557ed1db84e02e51c996c5a4e04950c238ede",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_ladder.txt",
+        "view_path": "outputs/models/multivariate_rnpe/other/phase4_rnpe_multi_ladder__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 83370,
+        "category": "plots",
+        "sha256": "e505bac5d6d17df741a5ea6354189f652b27602b1714a130b5a5339d19159f5e",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_pit.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_pit.png"
+      },
+      {
+        "bytes": 178721,
+        "category": "plots",
+        "sha256": "dd0d94fc37ef0984b0651330cc56eb6e35bb2f9875384c137bf3edc67f258c73",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_posteriors.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_posteriors.png"
+      },
+      {
+        "bytes": 178721,
+        "category": "plots",
+        "sha256": "dd0d94fc37ef0984b0651330cc56eb6e35bb2f9875384c137bf3edc67f258c73",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_posteriors.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 154709,
+        "category": "plots",
+        "sha256": "109eee38177dddb3649d502c40291b20b2549b881c4388a11207a81d2122a46b",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_posteriors_vs_abc.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_posteriors_vs_abc.png"
+      },
+      {
+        "bytes": 191442,
+        "category": "plots",
+        "sha256": "45517215b57345d94c83c81d11534d3bb5fa8229a623ae40f07285ea803f5945",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_predcheck_eval.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_predcheck_eval.png"
+      },
+      {
+        "bytes": 90957,
+        "category": "plots",
+        "sha256": "5d2c9f7800429cc078db54c987705048f1721ac4a2734720b10d07c098339d03",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_pit.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_pit.png"
+      },
+      {
+        "bytes": 189086,
+        "category": "plots",
+        "sha256": "03413b11bc147a31ae8d504926143e4e6dbbf0267ee24567d5c58bca158c5a1d",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_posteriors.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_posteriors.png"
+      },
+      {
+        "bytes": 189086,
+        "category": "plots",
+        "sha256": "03413b11bc147a31ae8d504926143e4e6dbbf0267ee24567d5c58bca158c5a1d",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_posteriors.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 156919,
+        "category": "plots",
+        "sha256": "ecb50cefe1bb58b1370691a6a9219a0f42ebc953d89133727c70b94d07c64668",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_posteriors_vs_abc.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_posteriors_vs_abc.png"
+      },
+      {
+        "bytes": 184603,
+        "category": "plots",
+        "sha256": "5a90158748669b0725df2cfdbd6bf1629a3322c5f3eeeb5729b0e19a74cf8e9c",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_predcheck_eval.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_predcheck_eval.png"
+      },
+      {
+        "bytes": 368807,
+        "category": "plots",
+        "sha256": "33ef7cd77bdcfdbf32edd0bb13093b0774a558a43a7735f42323f0aacce496c2",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_zprob.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_zprob.png"
+      },
+      {
+        "bytes": 368807,
+        "category": "plots",
+        "sha256": "33ef7cd77bdcfdbf32edd0bb13093b0774a558a43a7735f42323f0aacce496c2",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_zprob.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_t_zprob__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 365867,
+        "category": "plots",
+        "sha256": "3bb1ea8260a61d23c56e77a1e044735ff43592cbefc2473035da614e75ad0253",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_zprob.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_zprob.png"
+      },
+      {
+        "bytes": 365867,
+        "category": "plots",
+        "sha256": "3bb1ea8260a61d23c56e77a1e044735ff43592cbefc2473035da614e75ad0253",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_zprob.png",
+        "view_path": "outputs/models/multivariate_rnpe/plots/phase4_rnpe_multi_zprob__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 281426,
+        "category": "posteriors",
+        "sha256": "e4aff8caadff4a7fbda7bb276475325435b9d36e0c11a33b3e7cd2228faacbfd",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_posterior.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/posteriors/phase4_rnpe_multi_posterior.parquet"
+      },
+      {
+        "bytes": 281426,
+        "category": "posteriors",
+        "sha256": "e4aff8caadff4a7fbda7bb276475325435b9d36e0c11a33b3e7cd2228faacbfd",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_posterior.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/posteriors/phase4_rnpe_multi_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 296720,
+        "category": "posteriors",
+        "sha256": "8ae583a0b0271a6c41ce5a8257439d44c50fbc4181126659673b44e51cd77a80",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_posterior.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/posteriors/phase4_rnpe_multi_t_posterior.parquet"
+      },
+      {
+        "bytes": 296720,
+        "category": "posteriors",
+        "sha256": "8ae583a0b0271a6c41ce5a8257439d44c50fbc4181126659673b44e51cd77a80",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_posterior.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/posteriors/phase4_rnpe_multi_t_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 3975418,
+        "category": "predictions",
+        "sha256": "c36633c9885bc520f8754f08aaf374596454a20696cf7d84e6a2785341d0ea80",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_predictive_poly.parquet"
+      },
+      {
+        "bytes": 3975418,
+        "category": "predictions",
+        "sha256": "c36633c9885bc520f8754f08aaf374596454a20696cf7d84e6a2785341d0ea80",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 1385476,
+        "category": "predictions",
+        "sha256": "0f9b9fc89121b85acaee32f51465e68ac63bc621221313f3cd803147260277ef",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_predictive_total.parquet"
+      },
+      {
+        "bytes": 1385476,
+        "category": "predictions",
+        "sha256": "0f9b9fc89121b85acaee32f51465e68ac63bc621221313f3cd803147260277ef",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_predictive_total__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 4003632,
+        "category": "predictions",
+        "sha256": "c3f37d88d7b9feb72bd6c7ce1da6641dfcc8ce69a85cd412f3ae0a0fcf2ab0fe",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_t_predictive_poly.parquet"
+      },
+      {
+        "bytes": 4003632,
+        "category": "predictions",
+        "sha256": "c3f37d88d7b9feb72bd6c7ce1da6641dfcc8ce69a85cd412f3ae0a0fcf2ab0fe",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_predictive_poly.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_t_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 1391950,
+        "category": "predictions",
+        "sha256": "63ac18810f809a146f7c42e25e8124dd8784dac285f7908acdde3fba3f110d87",
+        "source_path": "outputs/legacy/phase4_rnpe_multi_t_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_t_predictive_total.parquet"
+      },
+      {
+        "bytes": 1391950,
+        "category": "predictions",
+        "sha256": "63ac18810f809a146f7c42e25e8124dd8784dac285f7908acdde3fba3f110d87",
+        "source_path": "outputs/legacy_cuda/phase4_rnpe_multi_t_predictive_total.parquet",
+        "view_path": "outputs/models/multivariate_rnpe/predictions/phase4_rnpe_multi_t_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "multi_t",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ],
+        [
+          "{python}",
+          "legacy/phase4_rnpe.py",
+          "--name",
+          "rnpe_multi_t",
+          "--bank-dir",
+          "{cache_dir}/simbank_multi_t",
+          "--max-sims",
+          "{budget}"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "scripts/build_bank.py",
+          "--variant",
+          "multi_t",
+          "--target",
+          "{budget}",
+          "--device",
+          "{sim_device}"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase4_rnpe.py",
+          "--name",
+          "rnpe_multi_t",
+          "--bank-dir",
+          "{cache_dir}/simbank_multi_t",
+          "--max-sims",
+          "{budget}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/multivariate_rnpe/metrics/standardized_metrics.csv",
+      "sha256": "7d156247f7908972da46cd54d0af806735cc30e86f5ef6967b1998f8a35d29ff"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/multivariate_rnpe/plots/standardized/scorecard.png",
+      "sha256": "dc2e0ed056ab73e5269c26e3efc2a84155581200c83707d5fb99181ca2afa509"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

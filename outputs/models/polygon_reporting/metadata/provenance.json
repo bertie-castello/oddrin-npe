@@ -1,0 +1,849 @@
+{
+  "implementation": {
+    "path": "legacy/phase30_more_mortality.py",
+    "sha256": "52472778601eb7e1502bd51dd626971e6a09dc5c95dc6f1ffedff799f8d1a514"
+  },
+  "model": {
+    "family": "observation-error NPE",
+    "id": "polygon_reporting",
+    "label": "Positive-count polygon reporting",
+    "n_parameters": 14,
+    "notes": "Direct predictive-count files are retained inside the pod-result archive; the extracted comparison uses frozen current-split gate metrics.",
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "exploratory"
+  },
+  "preserved_artifacts": {
+    "bytes": 54294694,
+    "categories": {
+      "checkpoints": 21,
+      "logs": 2,
+      "metadata": 22,
+      "metrics": 40,
+      "plots": 2,
+      "posteriors": 21
+    },
+    "count": 108,
+    "records": [
+      {
+        "bytes": 2182249,
+        "category": "checkpoints",
+        "sha256": "b2af6589dd8513e13e40386faff50a18ed5360591b5b6e37a880a58dd3d61ea9",
+        "source_path": "artifacts/cache/local/phase30_polyreport_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30_polyreport_s31.pt"
+      },
+      {
+        "bytes": 2182249,
+        "category": "checkpoints",
+        "sha256": "6f80c47366902b1594132e9e04d2c339c101224b94c4802cee66d2d657e23ef8",
+        "source_path": "artifacts/cache/local/phase30_polyreport_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30_polyreport_s32.pt"
+      },
+      {
+        "bytes": 2182249,
+        "category": "checkpoints",
+        "sha256": "4c240c4b845a7a0379d6a73a943102110b8034a4d6295d0c8bd4872a801c7a16",
+        "source_path": "artifacts/cache/local/phase30_polyreport_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30_polyreport_s33.pt"
+      },
+      {
+        "bytes": 2201055,
+        "category": "checkpoints",
+        "sha256": "4c61fef025408912499786c66a684b5fc2616624093efcf4c09301032173b55a",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f0_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f0_s31.pt"
+      },
+      {
+        "bytes": 2201055,
+        "category": "checkpoints",
+        "sha256": "fab20c937f472d3cd87722ebc0e33991dd202a7f60d1309d7643ec0e1b219a31",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f0_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f0_s32.pt"
+      },
+      {
+        "bytes": 2201055,
+        "category": "checkpoints",
+        "sha256": "8218a24c37ece24a8606fe389e3907465beb7cba6a247cb8ddec9a294491aba2",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f0_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f0_s33.pt"
+      },
+      {
+        "bytes": 2196703,
+        "category": "checkpoints",
+        "sha256": "56ced0f62de9df1d20ca2936ba9a89df7fbbdf88301411be8c0f17b4a2e60fb3",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f1_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f1_s31.pt"
+      },
+      {
+        "bytes": 2196703,
+        "category": "checkpoints",
+        "sha256": "e9dd7c4b0575ef5d27cf2d677d7c1d0394e041add1845faec64768896bb64a8c",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f1_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f1_s32.pt"
+      },
+      {
+        "bytes": 2196703,
+        "category": "checkpoints",
+        "sha256": "517071ea640e5309b4b2c7bf76bc9efd41b4767afdce2b486320322898b6f404",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f1_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f1_s33.pt"
+      },
+      {
+        "bytes": 2198687,
+        "category": "checkpoints",
+        "sha256": "bfb234c234a99e3cfb7226a78c086638c857499e9410313f88b45e6a81bbf93a",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f2_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f2_s31.pt"
+      },
+      {
+        "bytes": 2198687,
+        "category": "checkpoints",
+        "sha256": "934918317d5611d372321a67ea445c8a254449cefc7fce740d95608dd7cfe824",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f2_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f2_s32.pt"
+      },
+      {
+        "bytes": 2198687,
+        "category": "checkpoints",
+        "sha256": "ccdf66808e3e2d09a9a0a21092fc82a597c7bbc035be324669f81ed2188e092a",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r0_f2_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r0_f2_s33.pt"
+      },
+      {
+        "bytes": 2198623,
+        "category": "checkpoints",
+        "sha256": "a8fce2733d5b49744ff0166c2e347cd535cd4dc6c54ea90b3978a0482d157120",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f0_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f0_s31.pt"
+      },
+      {
+        "bytes": 2198623,
+        "category": "checkpoints",
+        "sha256": "48174e42f2e2f41202dee497249ab39cae6a1c0c108a800ba2f623d7b05f0455",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f0_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f0_s32.pt"
+      },
+      {
+        "bytes": 2198623,
+        "category": "checkpoints",
+        "sha256": "d98cd01f5a810653f0cb3dd30ed79d2a31f809c8e31ba23fabe93a988f5c2eab",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f0_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f0_s33.pt"
+      },
+      {
+        "bytes": 2196319,
+        "category": "checkpoints",
+        "sha256": "507c99e457ea27e0be009ebbbb8cee868ee59af29a2cc403ca41f4c3e2472e41",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f1_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f1_s31.pt"
+      },
+      {
+        "bytes": 2196319,
+        "category": "checkpoints",
+        "sha256": "ef5a9934376b16b4b69ce99eb0280a5080a46a8f4d43607a6833475aea06dba5",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f1_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f1_s32.pt"
+      },
+      {
+        "bytes": 2196319,
+        "category": "checkpoints",
+        "sha256": "e37e297593fce5254b0655fda82bcb9f508865c22f117664d434a4a22b421477",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f1_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f1_s33.pt"
+      },
+      {
+        "bytes": 2201503,
+        "category": "checkpoints",
+        "sha256": "097d6373b4ff3566cdaeab2cd097b4660a01b5a6b052e6c9a010112fd87edc62",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f2_s31.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f2_s31.pt"
+      },
+      {
+        "bytes": 2201503,
+        "category": "checkpoints",
+        "sha256": "4f18dc339b0d4038ec6e079a3f9d121b0f9dc501bc50c1bb780e00bba9f794f4",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f2_s32.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f2_s32.pt"
+      },
+      {
+        "bytes": 2201503,
+        "category": "checkpoints",
+        "sha256": "3ce2e982e8984fd8512a9125890c2396c461ae04ee7391de1b39ab2cc64ffb36",
+        "source_path": "artifacts/cache/local/phase30x_polyreport_r1_f2_s33.pt",
+        "view_path": "outputs/models/polygon_reporting/checkpoints/phase30x_polyreport_r1_f2_s33.pt"
+      },
+      {
+        "bytes": 51502,
+        "category": "logs",
+        "sha256": "8352d2eaf76216d8f0749faa5306179fad1fc8364f128ff9466308a501f17ea2",
+        "source_path": "outputs/legacy/log_phase30_polyreport_crosssplit.txt",
+        "view_path": "outputs/models/polygon_reporting/logs/log_phase30_polyreport_crosssplit.txt"
+      },
+      {
+        "bytes": 8152,
+        "category": "logs",
+        "sha256": "0bdb01a66ac8b6a32615064d45bd0c02f6851163f0928a4276556a2838418645",
+        "source_path": "outputs/legacy/log_phase30_polyreport_replicates.txt",
+        "view_path": "outputs/models/polygon_reporting/logs/log_phase30_polyreport_replicates.txt"
+      },
+      {
+        "bytes": 21439,
+        "category": "metadata",
+        "sha256": "f7797fe70186ac56f2f3f2d69e021b6fcf6fc6d281a0e4c569d3bc1de03c9e85",
+        "source_path": "outputs/legacy/phase30_polyreport_bank.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30_polyreport_bank.json"
+      },
+      {
+        "bytes": 34993,
+        "category": "metadata",
+        "sha256": "24fa47a61b7aa1d945e996003a7842e4211503870a954a6c9d0a61a77f2c1848",
+        "source_path": "outputs/legacy/phase30_polyreport_s31_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30_polyreport_s31_meta.json"
+      },
+      {
+        "bytes": 34989,
+        "category": "metadata",
+        "sha256": "d1873b4ee3175cc6bcf6d9d819114e2fc3e90569d0b4854b4539e07b694467c3",
+        "source_path": "outputs/legacy/phase30_polyreport_s32_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30_polyreport_s32_meta.json"
+      },
+      {
+        "bytes": 34972,
+        "category": "metadata",
+        "sha256": "f86fa222ecb74a6acdfefa2812cbefdf91e95d0c56a31dfdc4a88049c2f6aa65",
+        "source_path": "outputs/legacy/phase30_polyreport_s33_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30_polyreport_s33_meta.json"
+      },
+      {
+        "bytes": 7449,
+        "category": "metadata",
+        "sha256": "f529716c466605c5ad15b72b6a17f8f4193c9e4845277905ebbb9c2d77f13a34",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7430,
+        "category": "metadata",
+        "sha256": "3edd38927641941515c254ec4bd9af8d7ab1f3c5106d70835fe1932ae7172bc6",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7423,
+        "category": "metadata",
+        "sha256": "37d7f670cbeab1b2ba5bfbdccd28d979beab5fef1fab7190009dbe8a6ae744ce",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7488,
+        "category": "metadata",
+        "sha256": "63a2d61417a313b2620ec7ec8a23e0084d251d0eef95fa669fd8f776193656ce",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7426,
+        "category": "metadata",
+        "sha256": "409755aa65a0a9cd32a410bf157a8dd1bbb1080bb26e7b846895888e457a486a",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7474,
+        "category": "metadata",
+        "sha256": "1e850cb49202d88351c0cb7f8b5d63c355c3d27e0368b07f1eb73ccdf60eff6e",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7373,
+        "category": "metadata",
+        "sha256": "8b06ea54c02e465099c97dc2523832f8a527dcc6b86075acf32f04ef470d6420",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7423,
+        "category": "metadata",
+        "sha256": "2bbb3cfd35d6389f7e6d752149a74003c9d7f405f2162ae4bf464f1bf15ac8b0",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7410,
+        "category": "metadata",
+        "sha256": "43a41bf0718da8a9244b28ba8e416411c4ee2fae11a9554d83090f77eb237340",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r0_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7478,
+        "category": "metadata",
+        "sha256": "a08d75c8daa3f96a842b48a9cdec103cb4ede8fa9e5883c9836b2dd0a3b449ae",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f0_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7451,
+        "category": "metadata",
+        "sha256": "3976c4b5c7d53c6ebec6e2cff66c2966c0353b4e8375c0c785c020102834ade8",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f0_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7443,
+        "category": "metadata",
+        "sha256": "4a31b20ee825179641e4f32643e89c512f81db59b54ce6683861326009d04604",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f0_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7451,
+        "category": "metadata",
+        "sha256": "2b7e2251a3f690d32fb29efaacc1135bcc6c462bb60f6bb4dc837beccc3b5285",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f1_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7399,
+        "category": "metadata",
+        "sha256": "ecc9434809c03c96d21424482d837777ee1d49c20c7f5a0f1a43fed80b5aaa9b",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f1_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7383,
+        "category": "metadata",
+        "sha256": "4e2fd8c2a7e66081207b3212e78409e241989022fc33c8eb5dafaf37758760c5",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f1_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 7407,
+        "category": "metadata",
+        "sha256": "6fffc9659cf6344b35526294a2ac14382c40ace7b2f56dc3e6e8b928c780838c",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s31_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f2_s31_candidate_meta.json"
+      },
+      {
+        "bytes": 7438,
+        "category": "metadata",
+        "sha256": "441d00e91d1ebd12e0921fd18dd8fc72a6fa0188a53ea842e7efc655a937b04d",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s32_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f2_s32_candidate_meta.json"
+      },
+      {
+        "bytes": 7409,
+        "category": "metadata",
+        "sha256": "3e3ccf794b3cc9eb5e36548868ebbb322a735ad3a5813ba504d1426c4e994152",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s33_candidate_meta.json",
+        "view_path": "outputs/models/polygon_reporting/metadata/phase30x_polyreport_r1_f2_s33_candidate_meta.json"
+      },
+      {
+        "bytes": 79193,
+        "category": "metrics",
+        "sha256": "4af33215b7b736a7bf43c1a7da5484a467660e9c6c7537f81ce5749553889d0b",
+        "source_path": "outputs/legacy/phase30_polyreport_s31_current_split_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30_polyreport_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 79115,
+        "category": "metrics",
+        "sha256": "1da7d52a9f05579c99aa8a3e351d7f596d3ccd7a8e5b436945cd493f4e699fdc",
+        "source_path": "outputs/legacy/phase30_polyreport_s32_current_split_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30_polyreport_s32_current_split_gate.json"
+      },
+      {
+        "bytes": 79199,
+        "category": "metrics",
+        "sha256": "f881dc514cc2d9dd84fb84ad9dfb8865522f206b40dfa7c0b85cbc9699d13386",
+        "source_path": "outputs/legacy/phase30_polyreport_s33_current_split_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30_polyreport_s33_current_split_gate.json"
+      },
+      {
+        "bytes": 16654,
+        "category": "metrics",
+        "sha256": "89fce0f11f5875ee16dd7564876ba7be7a0fbf9c827c59cb9ef231ec5b47280b",
+        "source_path": "outputs/legacy/phase30x_polyreport_aggregate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_aggregate.json"
+      },
+      {
+        "bytes": 4728,
+        "category": "metrics",
+        "sha256": "bbbe6a8f7cd97420c86f605bf8e4cb231aa05857aaa9f30469bd8fe67b0b2a90",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55332,
+        "category": "metrics",
+        "sha256": "c714bd71a84e6a37b52469998683532c15ceed6e6794230ad368b798c92f138a",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s31_score.json"
+      },
+      {
+        "bytes": 4709,
+        "category": "metrics",
+        "sha256": "2e029f228532ebf55e3eb69c47e265b16d944aca87b121973d647ac2e803e7f0",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55249,
+        "category": "metrics",
+        "sha256": "c7635387e70706e4fd989faa801c2603095848d05c94b384694213b70232fee1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s32_score.json"
+      },
+      {
+        "bytes": 4702,
+        "category": "metrics",
+        "sha256": "de95ece4bd9d6c5da491423b46ebd3b57ead24eda9f9e2bc33730bfd53c1e105",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55411,
+        "category": "metrics",
+        "sha256": "df732db68df6702056f893f1afd67c7b8a2653388cc123e67e054ff4ea3f40ca",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f0_s33_score.json"
+      },
+      {
+        "bytes": 4767,
+        "category": "metrics",
+        "sha256": "2e889f4e74bf4b748df26dca9f26b036882080c6e8e883a79920dc93cc4ef168",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55453,
+        "category": "metrics",
+        "sha256": "bf4869bfc05b7186a16476f76b8defbd19d53177ef0403a9da33e7e4ad5bc7d6",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s31_score.json"
+      },
+      {
+        "bytes": 4705,
+        "category": "metrics",
+        "sha256": "f620a740af406b777f2dc73a227b3df62b48ef2250d4bcc15d1c146c179d97e3",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55532,
+        "category": "metrics",
+        "sha256": "bc2c7995df9d90f52e53172623617a8b9b63779996fa3f94463b91294419e599",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s32_score.json"
+      },
+      {
+        "bytes": 4753,
+        "category": "metrics",
+        "sha256": "7951097c044384cd7b8ccfe41c6be2e7b44c3f64ea463cb857c61b12f870a546",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55375,
+        "category": "metrics",
+        "sha256": "3b9e348120144bc13cf208a96fba77772122b5f3d5467aad66c43688c97ab5a0",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f1_s33_score.json"
+      },
+      {
+        "bytes": 4652,
+        "category": "metrics",
+        "sha256": "5b4a5b11d9711808ad200cbea9bb4335f6403b2a6b740d5d9ad1ba6f531c4f52",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54331,
+        "category": "metrics",
+        "sha256": "7af6d2e4f4e3bbe59ed114bf8add3136a1cb53b78665bc007edd32a759a58aea",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s31_score.json"
+      },
+      {
+        "bytes": 4702,
+        "category": "metrics",
+        "sha256": "1aead55869069a5393a58fa18a701f67988a4bba3acd58988715a5e6eb00406d",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54314,
+        "category": "metrics",
+        "sha256": "fda13bbd7ab30cbc0fc6150c64ad72729486b66bd3aea0e3391786ae8cde065d",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s32_score.json"
+      },
+      {
+        "bytes": 4689,
+        "category": "metrics",
+        "sha256": "d9b4f27dc4e4ccdafffb1f88e40dba84025458c46236fb758ddac398003220a1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54336,
+        "category": "metrics",
+        "sha256": "72be2b17f105561901f0f8a25fb57a9888b0ed0e8f55e783aa8f571e57dde5c1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r0_f2_s33_score.json"
+      },
+      {
+        "bytes": 4757,
+        "category": "metrics",
+        "sha256": "1d046dd8c4cc5f20f2f436026f32f00979a2b1b89f99a4175ab3d889e8a8ba38",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55307,
+        "category": "metrics",
+        "sha256": "7dce49371d237e019c56a6972906b45a28398e880e08b07f1b2f26bfdc8083fe",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s31_score.json"
+      },
+      {
+        "bytes": 4730,
+        "category": "metrics",
+        "sha256": "74d40f25bee7a826ef0839584aa9f25807ac5d80270ecc2984efea8aa0a55a9a",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55322,
+        "category": "metrics",
+        "sha256": "1d17729b9be85f2223814dc0932ef3e3407359d9c2b57e252b62721df416e9b1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s32_score.json"
+      },
+      {
+        "bytes": 4722,
+        "category": "metrics",
+        "sha256": "c4345a1bd638c4b8d24a988af137dcc002347dcb50d613d26e4365b318c8b2ff",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55439,
+        "category": "metrics",
+        "sha256": "9d2aad61a2fd1cb3747c54011e22fdf77790503ac82c1271157187e5e53358a4",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f0_s33_score.json"
+      },
+      {
+        "bytes": 4730,
+        "category": "metrics",
+        "sha256": "3c818927bd253bcd56f0c2456c9c6ffc8622b050076d2610228c305c7da87dbb",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55276,
+        "category": "metrics",
+        "sha256": "dc38021c8b1f1a66c99f2f6d842a1d845b051209f5c2ba7008b2cbbe1239d293",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s31_score.json"
+      },
+      {
+        "bytes": 4678,
+        "category": "metrics",
+        "sha256": "213c6155484ad0c6f3763153f85d68494523f509194c34561ae6c6ff14909c2a",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55283,
+        "category": "metrics",
+        "sha256": "4ed99aae2f7e0dceea7b5decae81e9cb286a0e3bb3e4fddefdfd0f1d375f5df8",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s32_score.json"
+      },
+      {
+        "bytes": 4662,
+        "category": "metrics",
+        "sha256": "632f0b8e558c1c161f60a804f66117e4498e2038473546ffb5f544d4be1cc98b",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 55296,
+        "category": "metrics",
+        "sha256": "d387489d9f181706dd44f0ed2b54894d67e73c3f3a7798e0b3795b9b007de317",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f1_s33_score.json"
+      },
+      {
+        "bytes": 4686,
+        "category": "metrics",
+        "sha256": "c405c0ed647bf5a179ef374ef77e732cf6d8db69562a58f89b6dfc4ed99215d1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s31_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s31_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54456,
+        "category": "metrics",
+        "sha256": "be31029b50c7b31893191cd87acad9e1c117cc6cf43069b1b615ffc93cdd0671",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s31_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s31_score.json"
+      },
+      {
+        "bytes": 4717,
+        "category": "metrics",
+        "sha256": "1f0c6a27de41111f9e5acbc7427035f2d4aeb1584ff17a6419740071f1779e68",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s32_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s32_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54474,
+        "category": "metrics",
+        "sha256": "24cd491b5e29189728a326021fec32b346bccac17145e30b888502c9a7eb9feb",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s32_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s32_score.json"
+      },
+      {
+        "bytes": 4688,
+        "category": "metrics",
+        "sha256": "3b2aecf70cc36eccd00cf4130469079bccee4f7494f11e340067f4dca9471bb5",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s33_pre_outcome_gate.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s33_pre_outcome_gate.json"
+      },
+      {
+        "bytes": 54601,
+        "category": "metrics",
+        "sha256": "c93d5c41b7694034e320aebb1f95b2b2676bd55052d08745db78d5a5cb4e78f3",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s33_score.json",
+        "view_path": "outputs/models/polygon_reporting/metrics/phase30x_polyreport_r1_f2_s33_score.json"
+      },
+      {
+        "bytes": 554054,
+        "category": "plots",
+        "sha256": "2e8ceffc38986e67c7d8eacb64e1c0c017dd40f80bc81522e878e67dbff732ca",
+        "source_path": "outputs/legacy/phase30_figures/phase30_polyreport_posterior.png",
+        "view_path": "outputs/models/polygon_reporting/plots/phase30_polyreport_posterior.png"
+      },
+      {
+        "bytes": 411655,
+        "category": "plots",
+        "sha256": "5d9f05fe9f098d1660b35ba3e3cf04a22b9a47939658ea6e8d1f51596e4b7beb",
+        "source_path": "outputs/legacy/phase30_figures/phase30_polyreport_predcheck.png",
+        "view_path": "outputs/models/polygon_reporting/plots/phase30_polyreport_predcheck.png"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "c6d693a5cbcb024a16dd9a10d0b23adc4ad5cfb99a29fe7c49c35f4a32d7758a",
+        "source_path": "outputs/legacy/phase30_polyreport_s31_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30_polyreport_s31_posterior.pt"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "105b4092355a14a8de9c786632c3032568dcc0a1224b34c3c2d6690a9fd517a7",
+        "source_path": "outputs/legacy/phase30_polyreport_s32_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30_polyreport_s32_posterior.pt"
+      },
+      {
+        "bytes": 264581,
+        "category": "posteriors",
+        "sha256": "4fbc454fbe8f315b0085f05607dbcd0303744a98628983edd8228645cad20c0b",
+        "source_path": "outputs/legacy/phase30_polyreport_s33_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30_polyreport_s33_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "55bc1e5df2a58198213c495cee290bac90c3d0fac401c22324ed8741bee13231",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "008c0045d2184419ac249b31f1cdc49580ab79b7abcc25de4001a57e4178c88f",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "eafa68db25705b59fa0eed207b09106d91a745af581346fd1fc0562be1c7c1fd",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "428a9480e6366d33ca729e62c7904d2751397ef6bb37c3542da163104667b8cc",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "a4187ad4024dd559c81b8d7e4ccf7267c12bc2bf69cb043855c447258d989d09",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "adfafe7cd81ed4c18b0701f31e288289496b5e24600f8a3712671797bb19f835",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "cab911b12679d3336347c5b3b122d93829ce4eca3f685f7e8a5f6392e17106ab",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "aac71f851348842d67156a5f6e2b2f79e535f1da94a56b6abd90c89e78db42f0",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "30c377cf2f1a923b3bc4e9b202b29a8182700b44c03c43e13183da4dca0d5c41",
+        "source_path": "outputs/legacy/phase30x_polyreport_r0_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r0_f2_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "10bf43bf21f7e1faf1742c29c2d78cf1d96f547b2b84e4d248b8b126f66c96b1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f0_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "daca0bfde92b6413f8457335d099354934c0b354608133ec580e62733b537a84",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f0_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "7005b2fdc386e65995795d5cb1c143e4ddce6defc1fb510204932a28845c2974",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f0_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f0_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "53204f766080062dd63f07511a3a905703c78a82a346908ff45b5239f34768c8",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f1_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "013208d66f7bf0267ca6abab61d492ffd6fbfb465a1a10c67fc39b61450b671a",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f1_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "b1e78b854195d5dfb02c8c7e83d9773e2fb5baaeadddfabc6d3c9a5fd480b028",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f1_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f1_s33_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "089590544d504989625725db51f89f44f49b9749bcd694ccc55a81498471fdb5",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s31_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f2_s31_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "f350c7117e48350b58f50a7b2d8f462bdf0acc2330bf5de234ae9663a184c882",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s32_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f2_s32_candidate_posterior.pt"
+      },
+      {
+        "bytes": 264461,
+        "category": "posteriors",
+        "sha256": "ddb868004b471e5921a38bf20cb00d9fff1595cae4a84fa2a4a8cb3cb74686a1",
+        "source_path": "outputs/legacy/phase30x_polyreport_r1_f2_s33_candidate_posterior.pt",
+        "view_path": "outputs/models/polygon_reporting/posteriors/phase30x_polyreport_r1_f2_s33_candidate_posterior.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase30_more_mortality.py",
+          "bank",
+          "--variant",
+          "polyreport"
+        ],
+        [
+          "{python}",
+          "legacy/phase30_more_mortality.py",
+          "train",
+          "--variant",
+          "polyreport",
+          "--seed",
+          "{seed}"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "legacy/phase30_more_mortality.py",
+          "bank",
+          "--variant",
+          "polyreport"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase30_more_mortality.py",
+          "train",
+          "--variant",
+          "polyreport",
+          "--seed",
+          "{seed}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/polygon_reporting/metrics/standardized_metrics.csv",
+      "sha256": "30ba03ea9587a60e5c3c6135464b726e7f54a3139163ba26e487341c71c565b7"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/polygon_reporting/plots/standardized/scorecard.png",
+      "sha256": "94e2f59eed847b55e0b3970b3d128a8733593ec81e14ea6950c3d9d0aac8db33"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

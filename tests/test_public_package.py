@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import io
 import os
 import subprocess
@@ -12,10 +13,16 @@ import tomllib
 import unittest
 from pathlib import Path
 
+import torch
+
 from oddrin_npe.core.config import PROJECT_ROOT
 from oddrin_npe.core.model_registry import load_registry
 from oddrin_npe.models import CORE_MODELS, get_core_model
-from oddrin_npe.pipelines.runner import _seed_python_command, _source_hashes
+from oddrin_npe.pipelines.runner import (
+    _seed_python_command,
+    _source_hashes,
+    main as run_model,
+)
 from oddrin_npe.simulation.mortality import MortalitySimulator
 from scripts.releases.build_assets import (
     AssetPlan,
@@ -25,6 +32,8 @@ from scripts.releases.build_assets import (
     build_plan,
 )
 from scripts.releases.fetch_assets import _safe_extract
+from scripts.organize_outputs import _destination
+from scripts.verify_banks import audit_bank
 
 
 class PublicPackageTests(unittest.TestCase):
@@ -70,6 +79,27 @@ class PublicPackageTests(unittest.TestCase):
         scripts = PROJECT_ROOT / "scripts"
         self.assertFalse(list(scripts.glob("phase*")))
         self.assertGreater(len(list((PROJECT_ROOT / "legacy").glob("phase*.py"))), 100)
+
+    def test_model_view_collision_names_are_unique_and_stable(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            view = root / "views"
+            view.mkdir()
+            destinations = []
+            for branch in ("local", "cuda", "archive"):
+                source = root / branch / "run" / "result.pt"
+                source.parent.mkdir(parents=True)
+                source.write_bytes(branch.encode())
+                destination = _destination(view, source)
+                destination.symlink_to(os.path.relpath(source, destination.parent))
+                destinations.append(destination)
+            self.assertEqual(len(set(destinations)), 3)
+            self.assertEqual(
+                [_destination(view, root / branch / "run" / "result.pt") for branch in (
+                    "local", "cuda", "archive")
+                ],
+                destinations,
+            )
 
     def test_all_four_core_models_have_reproduction_commands(self):
         models = load_registry()["by_id"]
@@ -154,6 +184,20 @@ print(random.random(), np.random.random(), torch.rand(1).item(), hash('variant')
         )
         self.assertTrue(all(len(digest) == 64 for digest in hashes.values()))
 
+    def test_runner_dry_run_is_timestamp_free_and_repeatable(self):
+        arguments = [
+            "active_r_threshold", "--stage", "all", "--device", "cpu",
+            "--seed", "811", "--dry-run",
+        ]
+        outputs = []
+        for _ in range(2):
+            stream = io.StringIO()
+            with contextlib.redirect_stdout(stream):
+                run_model(arguments)
+            outputs.append(stream.getvalue())
+        self.assertEqual(outputs[0], outputs[1])
+        self.assertIn("all-seed811-dry-run", outputs[0])
+
     def test_structural_variant_bank_seeds_are_fixed(self):
         from scripts.build_bank import VARIANTS
 
@@ -206,6 +250,27 @@ print(random.random(), np.random.random(), torch.rand(1).item(), hash('variant')
         self.assertEqual(plans[0].group, "simulation_banks")
         self.assertEqual(len(missing), 1)
         self.assertIn("simbank_missing", missing[0])
+
+    def test_simulation_bank_audit_detects_layout_and_schema_corruption(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            bank = Path(temporary) / "simbank_fixture"
+            bank.mkdir()
+            for index in range(2):
+                torch_payload = {
+                    "theta": torch.zeros(3, 12),
+                    "total": torch.zeros(3, 57),
+                    "poly": torch.zeros(3, 649),
+                }
+                torch.save(torch_payload, bank / f"chunk_{index:04d}.pt")
+            valid = audit_bank(bank, None, full_hash=False)
+            self.assertEqual(valid["status"], "PASS")
+            self.assertEqual(valid["chunks"], 2)
+            self.assertEqual(valid["rows"], 6)
+
+            (bank / "chunk_0001.pt").rename(bank / "chunk_0002.pt")
+            corrupt = audit_bank(bank, None, full_hash=False)
+            self.assertEqual(corrupt["status"], "FAIL")
+            self.assertIn("contiguous", corrupt["failures"])
 
     def test_release_archive_is_deterministic_and_round_trips(self):
         with tempfile.TemporaryDirectory() as temporary:

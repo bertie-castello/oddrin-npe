@@ -1,0 +1,156 @@
+{
+  "implementation": {
+    "path": "legacy/phase30_joint_models.py",
+    "sha256": "efe23252133922d8e91cf53f1c3e25fa1cfa5190e5b2392385d689dcf964b6b3"
+  },
+  "model": {
+    "family": "joint-impact spatial NPE",
+    "id": "joint_hazard_sharing",
+    "label": "Joint-impact hazard-field sharing",
+    "n_parameters": 21,
+    "scope": "multivariate",
+    "simulation_budget": 61440,
+    "status": "rejected"
+  },
+  "preserved_artifacts": {
+    "bytes": 4266312,
+    "categories": {
+      "checkpoints": 1,
+      "data": 1,
+      "logs": 1,
+      "metadata": 2,
+      "metrics": 1,
+      "plots": 2,
+      "posteriors": 1
+    },
+    "count": 9,
+    "records": [
+      {
+        "bytes": 2728590,
+        "category": "checkpoints",
+        "sha256": "dfe9eba92c007de7fb48882545a56810fb9c4f3e1be5c23ab8e3c726ebec409d",
+        "source_path": "artifacts/cache/local/phase30_joint_hazardshare_s31.pt",
+        "view_path": "outputs/models/joint_hazard_sharing/checkpoints/phase30_joint_hazardshare_s31.pt"
+      },
+      {
+        "bytes": 27875,
+        "category": "data",
+        "sha256": "02168f33ff82096911f55aa3069ae4ce15fa688e17bc00e12eb806a80786664a",
+        "source_path": "outputs/legacy/phase26_joint_hazardshare_identifiability.json",
+        "view_path": "outputs/models/joint_hazard_sharing/data/phase26_joint_hazardshare_identifiability.json"
+      },
+      {
+        "bytes": 619,
+        "category": "logs",
+        "sha256": "03671bbba48f35f43317a4758e20869a85982b91dd26585bb70a61c45a09a5ee",
+        "source_path": "outputs/legacy/log_phase26_joint_hazardshare_screen.txt",
+        "view_path": "outputs/models/joint_hazard_sharing/logs/log_phase26_joint_hazardshare_screen.txt"
+      },
+      {
+        "bytes": 21675,
+        "category": "metadata",
+        "sha256": "5c20a487d5ab647dc14d037f1b3220709e37a5ea1626d67b1c5d96804f29f884",
+        "source_path": "outputs/legacy/phase30_joint_hazardshare_bank.json",
+        "view_path": "outputs/models/joint_hazard_sharing/metadata/phase30_joint_hazardshare_bank.json"
+      },
+      {
+        "bytes": 35545,
+        "category": "metadata",
+        "sha256": "6080b77bc82d5fdfb3d0eaa8bbe0fbdb0bc1d73086abd406b1d6e4e3b8c73ee5",
+        "source_path": "outputs/legacy/phase30_joint_hazardshare_s31_meta.json",
+        "view_path": "outputs/models/joint_hazard_sharing/metadata/phase30_joint_hazardshare_s31_meta.json"
+      },
+      {
+        "bytes": 78991,
+        "category": "metrics",
+        "sha256": "19a518e8d1a2ab579e952f23466588f35631c094b002b7a65684a0f4ef474b65",
+        "source_path": "outputs/legacy/phase30_joint_hazardshare_s31_current_split_gate.json",
+        "view_path": "outputs/models/joint_hazard_sharing/metrics/phase30_joint_hazardshare_s31_current_split_gate.json"
+      },
+      {
+        "bytes": 581528,
+        "category": "plots",
+        "sha256": "d35fd372e31cf204709ea2b5e07939d898c5064336d257826aeea7bd68b10750",
+        "source_path": "outputs/legacy/phase30_figures/phase30_joint_hazardshare_posterior.png",
+        "view_path": "outputs/models/joint_hazard_sharing/plots/phase30_joint_hazardshare_posterior.png"
+      },
+      {
+        "bytes": 412036,
+        "category": "plots",
+        "sha256": "f45e5106524cd97f349b7f9f3dc651803a04be75f69d8fdcf2e0e8edb3fda35d",
+        "source_path": "outputs/legacy/phase30_figures/phase30_joint_hazardshare_predcheck.png",
+        "view_path": "outputs/models/joint_hazard_sharing/plots/phase30_joint_hazardshare_predcheck.png"
+      },
+      {
+        "bytes": 379453,
+        "category": "posteriors",
+        "sha256": "05a4f5d8da1f983b07bab4082c109b3742400f3e74ac651174f1ce680019dcc5",
+        "source_path": "outputs/legacy/phase30_joint_hazardshare_s31_posterior.pt",
+        "view_path": "outputs/models/joint_hazard_sharing/posteriors/phase30_joint_hazardshare_s31_posterior.pt"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase30_joint_models.py",
+          "bank",
+          "--variant",
+          "joint_hazardshare"
+        ],
+        [
+          "{python}",
+          "legacy/phase30_joint_models.py",
+          "train",
+          "--variant",
+          "joint_hazardshare",
+          "--seed",
+          "{seed}"
+        ]
+      ],
+      "bank": [
+        [
+          "{python}",
+          "legacy/phase30_joint_models.py",
+          "bank",
+          "--variant",
+          "joint_hazardshare"
+        ]
+      ],
+      "train": [
+        [
+          "{python}",
+          "legacy/phase30_joint_models.py",
+          "train",
+          "--variant",
+          "joint_hazardshare",
+          "--seed",
+          "{seed}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/joint_hazard_sharing/metrics/standardized_metrics.csv",
+      "sha256": "0932ca42dbd1f2061116f262b1235b8c7f80692c26e9aa589398848b03e00715"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/joint_hazard_sharing/plots/standardized/scorecard.png",
+      "sha256": "bc9f5f24c5f04613b8b9d8748f1b5a11be1dc9c77fc05d6b6efebbbe8af45c10"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}

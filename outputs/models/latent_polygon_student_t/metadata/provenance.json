@@ -1,0 +1,236 @@
+{
+  "implementation": {
+    "path": "legacy/phase10_latentpoly.py",
+    "sha256": "c03c1dee3833dfc196cce637f3f65fdc9c027d2d8b5be3382cd1db3aef303ae3"
+  },
+  "model": {
+    "family": "polygon random-effect NPE",
+    "id": "latent_polygon_student_t",
+    "label": "Latent-polygon Student-t NPE",
+    "n_parameters": 14,
+    "scope": "univariate",
+    "simulation_budget": 61440,
+    "status": "diagnostic"
+  },
+  "preserved_artifacts": {
+    "bytes": 8694860,
+    "categories": {
+      "checkpoints": 2,
+      "metadata": 2,
+      "metrics": 4,
+      "plots": 10,
+      "posteriors": 2,
+      "predictions": 4
+    },
+    "count": 24,
+    "records": [
+      {
+        "bytes": 2179375,
+        "category": "checkpoints",
+        "sha256": "fedb0865d1f244eb3429a8b5babafd8b73fa3d40808fe9251cb495508ea42b7f",
+        "source_path": "artifacts/cache/cuda/npe_latentpoly_t.pt",
+        "view_path": "outputs/models/latent_polygon_student_t/checkpoints/npe_latentpoly_t.pt"
+      },
+      {
+        "bytes": 2179375,
+        "category": "checkpoints",
+        "sha256": "fedb0865d1f244eb3429a8b5babafd8b73fa3d40808fe9251cb495508ea42b7f",
+        "source_path": "artifacts/cache/local/npe_latentpoly_t.pt",
+        "view_path": "outputs/models/latent_polygon_student_t/checkpoints/npe_latentpoly_t__cache__local.pt"
+      },
+      {
+        "bytes": 2116,
+        "category": "metadata",
+        "sha256": "de15e21d7ae1062756d88e6f62f5a99222e4a19ae39b378958267465ca001179",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_meta.json",
+        "view_path": "outputs/models/latent_polygon_student_t/metadata/phase10_npe_latentpoly_t_meta.json"
+      },
+      {
+        "bytes": 2116,
+        "category": "metadata",
+        "sha256": "de15e21d7ae1062756d88e6f62f5a99222e4a19ae39b378958267465ca001179",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_meta.json",
+        "view_path": "outputs/models/latent_polygon_student_t/metadata/phase10_npe_latentpoly_t_meta__outputs__legacy_cuda.json"
+      },
+      {
+        "bytes": 3219,
+        "category": "metrics",
+        "sha256": "6107a1c710753c326612efe8f5e4613b5e0a8267b94b0b410c52e6cb6e96cc54",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_metrics.txt",
+        "view_path": "outputs/models/latent_polygon_student_t/metrics/phase10_npe_latentpoly_t_metrics.txt"
+      },
+      {
+        "bytes": 3219,
+        "category": "metrics",
+        "sha256": "6107a1c710753c326612efe8f5e4613b5e0a8267b94b0b410c52e6cb6e96cc54",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_metrics.txt",
+        "view_path": "outputs/models/latent_polygon_student_t/metrics/phase10_npe_latentpoly_t_metrics__outputs__legacy_cuda.txt"
+      },
+      {
+        "bytes": 771,
+        "category": "metrics",
+        "sha256": "a56c5d24e566cca1de934317358a19a7f23de2a011588a88221ffa632ed285b8",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_summary.csv",
+        "view_path": "outputs/models/latent_polygon_student_t/metrics/phase10_npe_latentpoly_t_summary.csv"
+      },
+      {
+        "bytes": 771,
+        "category": "metrics",
+        "sha256": "a56c5d24e566cca1de934317358a19a7f23de2a011588a88221ffa632ed285b8",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_summary.csv",
+        "view_path": "outputs/models/latent_polygon_student_t/metrics/phase10_npe_latentpoly_t_summary__outputs__legacy_cuda.csv"
+      },
+      {
+        "bytes": 145743,
+        "category": "plots",
+        "sha256": "3e51fdc01a5005d43feaa67742ca2d2edeeee1fa620340a0046b8210948a41db",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_control.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_control.png"
+      },
+      {
+        "bytes": 145743,
+        "category": "plots",
+        "sha256": "3e51fdc01a5005d43feaa67742ca2d2edeeee1fa620340a0046b8210948a41db",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_control.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_control__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 141449,
+        "category": "plots",
+        "sha256": "bba333b1568aea6b5a0e6b6e985e25b80c445b8c965bbfb9925b3f9c7946f56f",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_errorstructure.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_errorstructure.png"
+      },
+      {
+        "bytes": 141449,
+        "category": "plots",
+        "sha256": "bba333b1568aea6b5a0e6b6e985e25b80c445b8c965bbfb9925b3f9c7946f56f",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_errorstructure.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_errorstructure__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 43145,
+        "category": "plots",
+        "sha256": "349867160b91ea472e4ef9cca46982a39121a1d55ff1261c9de15d23bcad2e73",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_loss.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_loss.png"
+      },
+      {
+        "bytes": 43145,
+        "category": "plots",
+        "sha256": "349867160b91ea472e4ef9cca46982a39121a1d55ff1261c9de15d23bcad2e73",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_loss.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_loss__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 107750,
+        "category": "plots",
+        "sha256": "e0cb7502ff9bfbae54ba75ad4ef46abaa466d7be423b6af0df93d73f4b9f9206",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_posteriors.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_posteriors.png"
+      },
+      {
+        "bytes": 107750,
+        "category": "plots",
+        "sha256": "e0cb7502ff9bfbae54ba75ad4ef46abaa466d7be423b6af0df93d73f4b9f9206",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_posteriors.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_posteriors__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 137372,
+        "category": "plots",
+        "sha256": "ffc82b6188a6ef28bed86f76d323fdffc0a559b0a9ab0fd422692def884207af",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_predcheck.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_predcheck.png"
+      },
+      {
+        "bytes": 137372,
+        "category": "plots",
+        "sha256": "ffc82b6188a6ef28bed86f76d323fdffc0a559b0a9ab0fd422692def884207af",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_predcheck.png",
+        "view_path": "outputs/models/latent_polygon_student_t/plots/phase10_npe_latentpoly_t_predcheck__outputs__legacy_cuda.png"
+      },
+      {
+        "bytes": 462579,
+        "category": "posteriors",
+        "sha256": "dc3f6cc363631280f6d79e09dcda17ffdb2c19a49a356adcd6b0b2b5ac0d3a98",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_posterior.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/posteriors/phase10_npe_latentpoly_t_posterior.parquet"
+      },
+      {
+        "bytes": 462579,
+        "category": "posteriors",
+        "sha256": "dc3f6cc363631280f6d79e09dcda17ffdb2c19a49a356adcd6b0b2b5ac0d3a98",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_posterior.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/posteriors/phase10_npe_latentpoly_t_posterior__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 859884,
+        "category": "predictions",
+        "sha256": "c47659889c648fa1d73a3fa53e385cf583aac41d4f69151ee996661dac50f29d",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_predictive_poly.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/predictions/phase10_npe_latentpoly_t_predictive_poly.parquet"
+      },
+      {
+        "bytes": 859884,
+        "category": "predictions",
+        "sha256": "c47659889c648fa1d73a3fa53e385cf583aac41d4f69151ee996661dac50f29d",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_predictive_poly.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/predictions/phase10_npe_latentpoly_t_predictive_poly__outputs__legacy_cuda.parquet"
+      },
+      {
+        "bytes": 264027,
+        "category": "predictions",
+        "sha256": "029d47408380e049e1375963895e1a2a1b8ca91d689bbcf21603ed400f24a056",
+        "source_path": "outputs/legacy/phase10_npe_latentpoly_t_predictive_total.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/predictions/phase10_npe_latentpoly_t_predictive_total.parquet"
+      },
+      {
+        "bytes": 264027,
+        "category": "predictions",
+        "sha256": "029d47408380e049e1375963895e1a2a1b8ca91d689bbcf21603ed400f24a056",
+        "source_path": "outputs/legacy_cuda/phase10_npe_latentpoly_t_predictive_total.parquet",
+        "view_path": "outputs/models/latent_polygon_student_t/predictions/phase10_npe_latentpoly_t_predictive_total__outputs__legacy_cuda.parquet"
+      }
+    ]
+  },
+  "registry": {
+    "path": "configs/models.json",
+    "sha256": "847319443264259d0a868b2becbe20a47b385acf000b28356dd222231dce9907"
+  },
+  "reproduction": {
+    "commands": {
+      "all": [
+        [
+          "{python}",
+          "legacy/phase10_latentpoly.py",
+          "--variant",
+          "latentpoly_t",
+          "--bank-target",
+          "{budget}",
+          "--seed",
+          "{seed}",
+          "--device",
+          "{sim_device}"
+        ]
+      ]
+    },
+    "type": "local-command"
+  },
+  "schema_version": 1,
+  "standardized_evidence": {
+    "standardized_metrics": {
+      "path": "outputs/models/latent_polygon_student_t/metrics/standardized_metrics.csv",
+      "sha256": "db71952863141cd2ee43983ec8184956a5e60fd0e8f4553016b70e6f1b7bd10f"
+    },
+    "standardized_scorecard": {
+      "path": "outputs/models/latent_polygon_student_t/plots/standardized/scorecard.png",
+      "sha256": "80caf651bba835f1cccc01f50b768f9e64f27d3a9cc98f15340779f89ba381c7"
+    }
+  },
+  "verification": {
+    "failures": [],
+    "note": "Artifact hashes are copied from artifacts/manifest.csv; run scripts/check_project.py --full-hash to rehash file contents.",
+    "status": "PASS"
+  }
+}
