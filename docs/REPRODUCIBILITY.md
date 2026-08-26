@@ -75,7 +75,7 @@ Large files live in a checksum-verified GitHub Release rather than Git history:
 
 ```bash
 python scripts/releases/fetch_assets.py \
-  --repository OWNER/oddrin-npe \
+  --repository bertie-castello/oddrin-npe \
   --group simulation_banks \
   --group trained_models \
   --group results \

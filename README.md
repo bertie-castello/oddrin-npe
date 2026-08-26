@@ -12,7 +12,7 @@ not contain machine-specific project paths.
 ## Installation
 
 ```bash
-git clone https://github.com/OWNER/oddrin-npe.git
+git clone https://github.com/bertie-castello/oddrin-npe.git
 cd oddrin-npe
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
@@ -40,7 +40,7 @@ as checksum-verified GitHub Release assets. After a release is published:
 
 ```bash
 .venv/bin/python scripts/releases/fetch_assets.py \
-  --repository OWNER/oddrin-npe \
+  --repository bertie-castello/oddrin-npe \
   --group simulation_banks \
   --group trained_models \
   --group results \

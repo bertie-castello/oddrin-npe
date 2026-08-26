@@ -24,7 +24,7 @@ python scripts/releases/build_assets.py
 Publish after authenticating the GitHub CLI:
 
 ```bash
-python scripts/releases/publish_assets.py --repository OWNER/oddrin-npe
+python scripts/releases/publish_assets.py --repository bertie-castello/oddrin-npe
 ```
 
 Existing releases are immutable by default; replacing their assets requires an
@@ -34,7 +34,7 @@ Download a published group from a clean checkout:
 
 ```bash
 python scripts/releases/fetch_assets.py \
-  --repository OWNER/oddrin-npe \
+  --repository bertie-castello/oddrin-npe \
   --group simulation_banks \
   --group trained_models \
   --group results \
