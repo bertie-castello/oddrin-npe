@@ -251,6 +251,38 @@ print(random.random(), np.random.random(), torch.rand(1).item(), hash('variant')
         self.assertEqual(len(missing), 1)
         self.assertIn("simbank_missing", missing[0])
 
+    def test_release_planner_chunks_large_banks_below_asset_limit(self):
+        spec = {
+            "archive_format": "tar.gz",
+            "directory_assets": [
+                {
+                    "group": "simulation_banks",
+                    "glob": "artifacts/simbank*",
+                    "asset_prefix": "simulation-bank",
+                    "max_uncompressed_bytes": 8,
+                }
+            ],
+            "file_assets": [],
+        }
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            bank = root / "artifacts" / "simbank_multi"
+            bank.mkdir(parents=True)
+            for index in range(4):
+                (bank / f"chunk_{index:04d}.pt").write_bytes(b"bank")
+            plans, missing = build_plan(spec, root)
+
+        self.assertFalse(missing)
+        self.assertEqual(
+            [plan.name for plan in plans],
+            [
+                "simulation-bank-multi-part01.tar.gz",
+                "simulation-bank-multi-part02.tar.gz",
+            ],
+        )
+        self.assertTrue(all(plan.size <= 8 for plan in plans))
+        self.assertEqual(sum(len(plan.files) for plan in plans), 4)
+
     def test_simulation_bank_audit_detects_layout_and_schema_corruption(self):
         with tempfile.TemporaryDirectory() as temporary:
             bank = Path(temporary) / "simbank_fixture"

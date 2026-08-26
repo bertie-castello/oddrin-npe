@@ -83,14 +83,11 @@ python scripts/releases/fetch_assets.py \
 make verify
 ```
 
-Release construction fails when any declared source is unavailable. At the
-time of the standalone refactor, five simulation-bank links still refer to the
-previous GPU host. They must be recovered or regenerated before the first
-complete Release is published; they are never silently omitted.
-`outputs/comparison/simulation_bank_audit.csv` is the machine-readable status
-of all 13 declared banks (eight locally verified, five currently offloaded).
-Once SSH access to the previous GPU host is available, preview and then perform
-the guarded restoration with:
+Release construction fails when any declared source is unavailable. The five
+banks whose prior ephemeral copies were unavailable have now been regenerated
+and restored. `outputs/comparison/simulation_bank_audit.csv` records the clean
+machine-readable status of all 13 declared banks. For future SSH-based
+recovery, preview and then perform the guarded restoration with:
 
 ```bash
 POD_IP=<host> POD_PORT=<port> python scripts/recover_gpu_banks.py

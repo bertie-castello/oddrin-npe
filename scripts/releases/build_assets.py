@@ -90,12 +90,16 @@ def build_plan(spec: dict, root: Path) -> tuple[list[AssetPlan], list[str]]:
                 missing.append(f"{directory.relative_to(root)}{target}")
                 continue
             stem = directory.name.removeprefix("simbank")
-            name = f"{item['asset_prefix']}-{_slug(stem)}.{suffix}"
             files = _files_under(directory, root)
             if not files:
                 missing.append(str(directory.relative_to(root)))
                 continue
-            plans.append(AssetPlan(item["group"], name, files))
+            limit = int(item.get("max_uncompressed_bytes", 1_500_000_000))
+            chunks = _chunked(list(files), limit)
+            for index, chunk in enumerate(chunks, start=1):
+                part = f"-part{index:02d}" if len(chunks) > 1 else ""
+                name = f"{item['asset_prefix']}-{_slug(stem)}{part}.{suffix}"
+                plans.append(AssetPlan(item["group"], name, chunk))
 
     for item in spec.get("file_assets", []):
         files: list[SourceFile] = []

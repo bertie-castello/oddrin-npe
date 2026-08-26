@@ -53,7 +53,7 @@ def _rsync_command(
         "rsync",
         "-rlpt",
         "--partial",
-        "--info=progress2",
+        "--progress",
         "--no-o",
         "--no-g",
         "-e",

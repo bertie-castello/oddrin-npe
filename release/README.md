@@ -21,6 +21,10 @@ Build assets only after every declared source is present:
 python scripts/releases/build_assets.py
 ```
 
+Large bank directories are split deterministically at 1.5 GB of uncompressed
+input per archive, keeping every uploaded file below GitHub's per-asset limit.
+All numbered parts extract into the same canonical project-relative paths.
+
 Publish after authenticating the GitHub CLI:
 
 ```bash

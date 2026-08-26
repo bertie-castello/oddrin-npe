@@ -150,8 +150,8 @@ four core simulators using `--simulate-core`. Its checked report is
 `outputs/comparison/execution_smoke_audit.csv`; it explicitly distinguishes
 bounded smoke verification from a full-budget retraining campaign.
 `scripts/verify_banks.py` separately checks contiguous chunk layout and any
-retained per-chunk checksums; its audit currently identifies the five offloaded
-banks that must be recovered before Release construction can pass.
+retained per-chunk checksums. The complete audit covers all 13 banks (2,280
+chunks and 1,167,360 simulation rows); use `--full-hash` for byte-level checks.
 
 The consolidated comparison is
 [`outputs/comparison/all_models.csv`](outputs/comparison/all_models.csv), with
@@ -184,8 +184,9 @@ should not be copied when adding a new model. New model behavior belongs in the
 package, with a thin semantic runner and a registry entry.
 
 The artifact inventory is `artifacts/manifest.csv`. The original migration
-verified all 5,031 pre-existing data/model/result files byte-for-byte; current
-release preparation additionally fails closed when a declared bank is missing.
+verified all 5,031 pre-existing data/model/result files byte-for-byte; the
+complete inventory now covers 6,454 canonical files. Release preparation fails
+closed if any declared bank is missing.
 
 See [the architecture guide](docs/ARCHITECTURE.md),
 [reproducibility contract](docs/REPRODUCIBILITY.md),

@@ -1,7 +1,7 @@
 {
-  "bytes": 7688684765,
-  "created_utc": "2026-08-26T11:41:44.854473+00:00",
-  "files": 5133,
+  "bytes": 19686153590,
+  "created_utc": "2026-08-26T12:46:11.070498+00:00",
+  "files": 6454,
   "hash_algorithm": "sha256",
   "manifest": "artifacts/manifest.csv",
   "schema_version": 1

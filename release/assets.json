@@ -6,7 +6,8 @@
     {
       "group": "simulation_banks",
       "glob": "artifacts/cache/local/simbank*",
-      "asset_prefix": "simulation-bank"
+      "asset_prefix": "simulation-bank",
+      "max_uncompressed_bytes": 1500000000
     }
   ],
   "file_assets": [

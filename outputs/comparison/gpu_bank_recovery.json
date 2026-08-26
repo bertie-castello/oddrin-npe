@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "completed_utc_date": "2026-08-26",
+  "reason": "The preserved links targeted ephemeral /root storage that was absent after the previous GPU pod restarted.",
+  "generator": {
+    "source": "Frozen pre-refactor NPE source retained on the original pod network volume",
+    "commands": [
+      "python scripts/build_bank.py --variant multi --target 245760 --batch 512 --device cuda",
+      "python scripts/build_bank.py --variant multi_t --target 245760 --batch 512 --device cuda",
+      "python scripts/phase30_joint_models.py bank --variant joint_nugget",
+      "python scripts/phase30_joint_models.py bank --variant joint_hazardshare",
+      "python scripts/phase30_joint_models.py bank --variant joint_range"
+    ]
+  },
+  "historical_environment": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "kernel": "Linux-6.8.0-106-generic-x86_64"
+  },
+  "regeneration_environment": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "kernel": "Linux-6.8.0-107-generic-x86_64"
+  },
+  "banks": [
+    {
+      "bank": "simbank_multi",
+      "seed0": 21000,
+      "batch": 512,
+      "rows": 245760,
+      "chunks": 480,
+      "bytes": 3426949920,
+      "historical_manifest_available": false,
+      "verification": "full local SHA-256 inventory plus contiguous layout, tensor schema and row count"
+    },
+    {
+      "bank": "simbank_multi_t",
+      "seed0": 23000,
+      "batch": 512,
+      "rows": 245760,
+      "chunks": 480,
+      "bytes": 3427932960,
+      "historical_manifest_available": false,
+      "verification": "full local SHA-256 inventory plus contiguous layout, tensor schema and row count"
+    },
+    {
+      "bank": "simbank_phase30_joint_nugget_t",
+      "seed0": 31100,
+      "batch": 1024,
+      "rows": 61440,
+      "chunks": 120,
+      "bytes": 1714194120,
+      "historical_manifest_available": true,
+      "manifest_sha256": "39f66b33d9c19badbdcdd3be5e83172087373215343a996f564fbbb9ea261ebf",
+      "verification": "exact match to retained per-chunk manifest"
+    },
+    {
+      "bank": "simbank_phase30_joint_hazardshare_t",
+      "seed0": 31200,
+      "batch": 1024,
+      "rows": 61440,
+      "chunks": 120,
+      "bytes": 1714194120,
+      "historical_manifest_available": true,
+      "manifest_sha256": "112bb4eca6a4bcdfd243d4e6c57b0b79cd7eafc853af72644a598ac1f6d747f7",
+      "verification": "exact match to retained per-chunk manifest"
+    },
+    {
+      "bank": "simbank_phase30_joint_range_t",
+      "seed0": 31300,
+      "batch": 1024,
+      "rows": 61440,
+      "chunks": 120,
+      "bytes": 1714194120,
+      "historical_manifest_available": true,
+      "manifest_sha256": "0b0a9f8a3fdd47ea95acab4e4fee0933de164f04599775bc11a720e2857fa762",
+      "verification": "exact match to retained per-chunk manifest"
+    }
+  ],
+  "complete_bank_audit": {
+    "banks": 13,
+    "chunks": 2280,
+    "rows": 1167360,
+    "bytes": 14765574120,
+    "passed": 13,
+    "missing": 0,
+    "failed": 0,
+    "full_hash": true
+  },
+  "caveat": "The three joint banks are byte-identical to retained manifests. No historical per-chunk manifests exist for the two older multivariate banks, so byte identity to the lost copies cannot be asserted."
+}
