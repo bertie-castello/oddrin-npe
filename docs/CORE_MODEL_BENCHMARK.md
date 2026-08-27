@@ -18,6 +18,13 @@ patience 8. The generous ceiling is intentional: a run reaching the ceiling
 before accumulating 30 bad epochs is not treated as converged. Every metrics
 row records `max_epochs_configured`, `patience_configured`, and `batch_size`.
 
+Exploratory architecture screens may explicitly use `--epochs 350` to reduce
+turnaround time while retaining patience 30. This is the declared protocol for
+the seed-0 bottleneck and impact-specific-tail screens; the Gaussian 245k/524k
+convergence check retains 600 epochs. A 350-epoch screen that reaches its
+ceiling before early stopping is labelled ceiling-limited and must be rerun
+under the convergence protocol before being treated as a final estimate.
+
 The exploratory seed-0 suite contains the two univariate models at 61,440
 simulations, both multivariate models and encoders at 61,440 and 245,760, and
 pooled multivariate Gaussian and Student-t at 524,288 simulations. The abandoned per-impact
