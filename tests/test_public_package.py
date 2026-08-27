@@ -18,11 +18,13 @@ import torch
 
 from oddrin_npe.core.config import PROJECT_ROOT
 from oddrin_npe.core.model_registry import load_registry
-from oddrin_npe.models import CORE_MODELS, get_core_model
+from oddrin_npe.models import (CORE_MODELS, MODEL_MODIFICATIONS, get_core_model,
+                               get_model)
 from oddrin_npe.benchmarks.core_models import (
     BOTTLENECK_RUNS,
     CONFIRMATORY_RUNS,
     DEFAULT_RUNS,
+    IMPACT_TAIL_RUNS,
 )
 from oddrin_npe.pipelines.runner import (
     _seed_python_command,
@@ -106,6 +108,27 @@ class PublicPackageTests(unittest.TestCase):
             {("multivariate_gaussian", "pooled_across_impacts", 245_760)},
         )
         self.assertEqual(len({run.run_stub for run in BOTTLENECK_RUNS}), 4)
+
+    def test_impact_specific_tail_profile_is_isolated_from_core_models(self):
+        from scripts.build_bank import VARIANTS
+
+        model_id = "multivariate_student_t_impact_tails"
+        self.assertNotIn(model_id, CORE_MODELS)
+        self.assertIn(model_id, MODEL_MODIFICATIONS)
+        definition = get_model(model_id)
+        self.assertEqual(len(definition.parameter_names), 22)
+        draws = definition.build_prior().sample(8)
+        self.assertEqual(draws.shape, (8, 22))
+        self.assertTrue(definition.build_prior().within_support(draws).all())
+        self.assertEqual(
+            [(run.model_id, run.encoder, run.bank_size)
+             for run in IMPACT_TAIL_RUNS],
+            [(model_id, "pooled_across_impacts", 245_760)],
+        )
+        self.assertEqual(
+            VARIANTS["multi_t_impact_tails"][2:],
+            ("simbank_multi_t_impact_tails", 25_000),
+        )
 
     def test_legacy_import_resolves_to_canonical_simulator(self):
         from npe_oddrin.simulator import MortalitySimulator as LegacySimulator

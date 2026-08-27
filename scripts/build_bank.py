@@ -27,8 +27,9 @@ from npe_oddrin.latentpoly import (LatentPolyPrior, LatentPolySimulator,
                                    LatentPolyStudentTSimulator,
                                    LatentPolyTPrior)
 from npe_oddrin.multisim import (MultiImpactSimulator,
+                                 MultiImpactTailStudentTSimulator,
                                  MultiStudentTSimulator)
-from npe_oddrin.priors import MultiPrior, MultiTPrior, Prior
+from npe_oddrin.priors import MultiImpactTPrior, MultiPrior, MultiTPrior, Prior
 from npe_oddrin.robust_sim import (ExtraParamPrior, MagStudentTPrior,
                                    MagStudentTSimulator, MagXSimulator,
                                    PooledScaleSimulator, RobitSimulator,
@@ -56,6 +57,12 @@ def _multi_t(events, device):
                                   device=device)
 
 
+def _multi_t_impact_tails(events, device):
+    return MultiImpactTailStudentTSimulator(
+        events, load_multi_impacts_cached(events), device=device,
+    )
+
+
 # variant -> (simulator factory, prior factory, bank subdirectory, seed0)
 VARIANTS = {
     "base":  (_cls(MortalitySimulator),   Prior,                         "simbank",        1000),
@@ -76,6 +83,10 @@ VARIANTS = {
     # Chunks are also ~2.5x larger on disk (poly D=2956, total (E,3)).
     "multi": (_multi,                     MultiPrior,                    "simbank_multi", 21000),
     "multi_t": (_multi_t,                 MultiTPrior,                 "simbank_multi_t", 23000),
+    "multi_t_impact_tails": (
+        _multi_t_impact_tails, MultiImpactTPrior,
+        "simbank_multi_t_impact_tails", 25000,
+    ),
     # Phase 7: two-scale local field (12 base + w, and + nu + w). Two GRF draws
     # per event instead of one, but the short-range embedding is much smaller
     # than the rho=1 one, so it costs ~1.5x rather than 2x -- --batch 1024 is

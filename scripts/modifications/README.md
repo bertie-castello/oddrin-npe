@@ -14,8 +14,8 @@ changes so old conclusions remain reproducible without phase-numbered commands.
   `run_separate_tail_indices.py`, `run_latent_polygon_*.py`,
   `run_zero_hurdle_student_t.py`.
 - Joint-impact structure: `run_separate_impact_correlations.py`,
-  `run_impact_specific_tau.py`, `run_impact_vulnerability_scale.py`, and
-  `run_two_factor_lmc.py`.
+  `run_impact_specific_tau.py`, `run_impact_specific_tail_indices.py`,
+  `run_impact_vulnerability_scale.py`, and `run_two_factor_lmc.py`.
 
 List the package-level mechanisms with `oddrin-npe list modifications` and the
 exact executable registry entries with `oddrin-npe run --list`.

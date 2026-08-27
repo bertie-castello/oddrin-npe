@@ -30,7 +30,7 @@ class CoreBenchmarkSummaryTests(unittest.TestCase):
             return torch.nn.Linear(2, 2)
 
         with (
-            mock.patch.object(core_models, "get_core_model", return_value=fake_definition),
+            mock.patch.object(core_models, "get_model", return_value=fake_definition),
             mock.patch.object(
                 core_models, "MultiEmbedding", side_effect=embedding_factory,
             ) as embedding_mock,

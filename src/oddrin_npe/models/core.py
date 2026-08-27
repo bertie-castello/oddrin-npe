@@ -5,10 +5,13 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any, Callable, Sequence
 
-from ..core.config import MULTI_PARAM_NAMES, MULTI_T_PARAM_NAMES, PARAM_NAMES
-from ..core.priors import MultiPrior, MultiTPrior, Prior
+from ..core.config import (MULTI_IMPACT_T_PARAM_NAMES, MULTI_PARAM_NAMES,
+                           MULTI_T_PARAM_NAMES, PARAM_NAMES)
+from ..core.priors import MultiImpactTPrior, MultiPrior, MultiTPrior, Prior
 from ..simulation.mortality import MortalitySimulator
-from ..simulation.multivariate import MultiImpactSimulator, MultiStudentTSimulator
+from ..simulation.multivariate import (MultiImpactSimulator,
+                                       MultiImpactTailStudentTSimulator,
+                                       MultiStudentTSimulator)
 from ..simulation.robust import StudentTPrior, StudentTSimulator
 
 
@@ -81,6 +84,20 @@ CORE_MODELS = {
 }
 
 
+MODEL_MODIFICATIONS = {
+    "multivariate_student_t_impact_tails": CoreModel(
+        id="multivariate_student_t_impact_tails",
+        label="Multivariate Student-t NPE (impact-specific tails)",
+        scope="multivariate",
+        error_distribution="student_t_impact_specific",
+        parameter_names=tuple(MULTI_IMPACT_T_PARAM_NAMES),
+        prior_factory=MultiImpactTPrior,
+        simulator_factory=MultiImpactTailStudentTSimulator,
+        requires_multivariate_data=True,
+    ),
+}
+
+
 ALIASES = {
     "gaussian_npe": "univariate_gaussian",
     "student_t_npe": "univariate_student_t",
@@ -97,3 +114,15 @@ def get_core_model(model_id: str) -> CoreModel:
     except KeyError as exc:
         choices = ", ".join(sorted(CORE_MODELS))
         raise KeyError(f"unknown core model {model_id!r}; choose one of: {choices}") from exc
+
+
+def get_model(model_id: str) -> CoreModel:
+    """Return a core model or a named, separately registered modification."""
+    canonical = ALIASES.get(model_id, model_id)
+    if canonical in CORE_MODELS:
+        return CORE_MODELS[canonical]
+    try:
+        return MODEL_MODIFICATIONS[canonical]
+    except KeyError as exc:
+        choices = ", ".join(sorted((*CORE_MODELS, *MODEL_MODIFICATIONS)))
+        raise KeyError(f"unknown model {model_id!r}; choose one of: {choices}") from exc

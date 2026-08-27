@@ -20,13 +20,14 @@ from oddrin_npe.benchmarks.core_models import (  # noqa: E402
     BOTTLENECK_RUNS,
     CONFIRMATORY_RUNS,
     DEFAULT_RUNS,
+    IMPACT_TAIL_RUNS,
     run_benchmark,
     write_summary,
 )
 from oddrin_npe.core.config import OUTPUT_DIR  # noqa: E402
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--output-root", type=Path, default=None)
@@ -52,10 +53,15 @@ def main() -> None:
         action="store_true",
         help="run the seed-level pooled Gaussian context-width ablation",
     )
+    profiles.add_argument(
+        "--impact-specific-tails",
+        action="store_true",
+        help="run pooled multivariate Student-t with one tail index per impact",
+    )
     parser.add_argument("--no-abc", action="store_true")
     parser.add_argument("--summary-only", action="store_true")
     parser.add_argument("--force", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     output_root = args.output_root or (
         OUTPUT_DIR / "benchmarks" / f"core_models_seed{args.seed}"
     )
@@ -67,6 +73,8 @@ def main() -> None:
         candidate_runs = CONFIRMATORY_RUNS
     elif args.bottleneck_sweep:
         candidate_runs = BOTTLENECK_RUNS
+    elif args.impact_specific_tails:
+        candidate_runs = IMPACT_TAIL_RUNS
     else:
         candidate_runs = DEFAULT_RUNS
     runs = tuple(

@@ -6,8 +6,9 @@ beta_k ~ Laplace(0, 0.2)  -- matching the existing scripts and the thesis.
 import torch
 from torch.distributions import Laplace, Uniform
 
-from .config import (LAPLACE_SCALE, MULTI_T_UNIFORM_BOUNDS,
-                     MULTI_UNIFORM_BOUNDS, N_PARAMS, N_PARAMS_MULTI,
+from .config import (LAPLACE_SCALE, MULTI_IMPACT_T_UNIFORM_BOUNDS,
+                     MULTI_T_UNIFORM_BOUNDS, MULTI_UNIFORM_BOUNDS, N_PARAMS,
+                     N_PARAMS_MULTI, N_PARAMS_MULTI_IMPACT_T,
                      N_PARAMS_MULTI_T, UNIFORM_BOUNDS)
 
 
@@ -73,3 +74,10 @@ class MultiTPrior(Prior):
 
     def __init__(self):
         super().__init__(N_PARAMS_MULTI_T, MULTI_T_UNIFORM_BOUNDS)
+
+
+class MultiImpactTPrior(Prior):
+    """The 19 joint parameters plus one U(2, 30) tail index per impact."""
+
+    def __init__(self):
+        super().__init__(N_PARAMS_MULTI_IMPACT_T, MULTI_IMPACT_T_UNIFORM_BOUNDS)

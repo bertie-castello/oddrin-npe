@@ -102,6 +102,28 @@ changes only the final context passed to the flow: 32, 64, 96, or 128. The
 `context_dim` column and nondefault `__ctx<width>` run suffix make the ablation
 explicit and safely resumable.
 
+The impact-specific Student-t modification is run separately so it cannot be
+confused with the four core models or with the common-tail-index t-copula:
+
+```bash
+python scripts/build_bank.py \
+  --variant multi_t_impact_tails --target 245760 \
+  --batch 512 --device cuda
+
+python scripts/modifications/run_impact_specific_tail_indices.py \
+  --seed 0 \
+  --output-root outputs/benchmarks/multivariate_t_impact_tails_seed0 \
+  --sim-device cuda --train-device cuda
+```
+
+This 22-parameter model replaces the common `nu` with `nu_mortality`,
+`nu_displacement`, and `nu_building_damage`. Each marginal remains Student-t,
+but the impact-specific scale mixtures remove the common extreme-event scale
+shock. Consequently `rho` is the latent Gaussian innovation correlation, not
+an exact marginal t-copula correlation. This is the intended ablation: it asks
+whether forcing all impacts to share one tail weight and one tail shock caused
+the joint Student-t model's mortality loss.
+
 ## Outputs
 
 ```text

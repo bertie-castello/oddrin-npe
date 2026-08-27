@@ -321,3 +321,36 @@ class MultiStudentTSimulator(MultiImpactSimulator):
         xi = ((tau[:, None] * scales)[:, :, None]
               * torch.einsum("bkl,blj->bkj", L, Z) * s_loc[:, None, None])
         return eps_event, xi
+
+
+class MultiImpactTailStudentTSimulator(MultiImpactSimulator):
+    """Joint simulator with a distinct Student-t marginal for each impact.
+
+    Theta gains ``[nu_mortality, nu_displacement, nu_building_damage]`` at
+    indices 19:22.  Correlated Gaussian innovations are drawn through the
+    established equicorrelation Cholesky, then each impact receives an
+    independent chi-square scale with its own degrees of freedom.  Therefore
+    every marginal is exactly Student-t with the declared tail index, while
+    the common-tail-shock assumption of :class:`MultiStudentTSimulator` is
+    removed.  ``rho`` describes the latent Gaussian correlation and is not the
+    exact marginal Pearson correlation after independent scale mixing.
+    """
+
+    def _draw_errors_multi(self, i, theta, scales, tau):
+        B = theta.shape[0]
+        if theta.shape[1] != 22:
+            raise ValueError("impact-specific Student-t theta must have 22 columns")
+        nu = theta[:, 19:22].clamp(2.0, 200.0)
+        L = self._corr_chol(theta[:, 14], self.dtype, self.device)
+
+        chi2 = torch.distributions.Chi2(df=nu)
+        s_ev = torch.sqrt(nu / chi2.sample().clamp_min(1e-6)).to(self.dtype)
+        s_loc = torch.sqrt(nu / chi2.sample().clamp_min(1e-6)).to(self.dtype)
+
+        z = torch.randn(B, N_IMPACTS, 1, dtype=self.dtype, device=self.device)
+        eps_event = scales[:, :, None] * (L @ z) * s_ev[:, :, None]
+
+        Z = self._grf_for(i).draw(B * N_IMPACTS).view(B, N_IMPACTS, -1)
+        xi = ((tau[:, None] * scales)[:, :, None]
+              * torch.einsum("bkl,blj->bkj", L, Z) * s_loc[:, :, None])
+        return eps_event, xi

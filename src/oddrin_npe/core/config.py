@@ -197,6 +197,18 @@ MULTI_T_UNIFORM_BOUNDS = {**MULTI_UNIFORM_BOUNDS, 19: (2.0, 30.0)}
 # nu = 18.6 is the univariate npe_student posterior mean
 THETA_REF_MULTI_T = torch.cat([THETA_REF_MULTI, torch.tensor([18.6])])
 
+# Model modification: one marginal Student-t tail index per impact.  Unlike
+# the common-nu t-copula above, this deliberately allows mortality,
+# displacement, and building damage to express different tail weights.
+MULTI_IMPACT_T_PARAM_NAMES = MULTI_PARAM_NAMES + [
+    "nu_mortality", "nu_displacement", "nu_building_damage",
+]
+N_PARAMS_MULTI_IMPACT_T = len(MULTI_IMPACT_T_PARAM_NAMES)
+MULTI_IMPACT_T_UNIFORM_BOUNDS = {
+    **MULTI_UNIFORM_BOUNDS,
+    19: (2.0, 30.0), 20: (2.0, 30.0), 21: (2.0, 30.0),
+}
+
 # Saved baseline sample files (written as parquet despite the .pt names)
 BASELINE_FILES = {
     "total_posterior": DATA_DIR / "posterior_samples_2025-09-04_05-32-49.pt",

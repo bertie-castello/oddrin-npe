@@ -25,6 +25,7 @@ import pandas as pd
 import torch
 
 from ..core.config import (ABCSMC_FILE, CACHE_DIR, COMPARISON_DIR,
+                           MULTI_IMPACT_T_UNIFORM_BOUNDS,
                            MULTI_T_UNIFORM_BOUNDS, MULTI_UNIFORM_BOUNDS,
                            UNIFORM_BOUNDS, resolve_sim_device)
 from ..core.data import (IMPACT_TYPES, load_events_cached,
@@ -35,7 +36,7 @@ from ..core.evaluation import (score_mortality_predictions,
                                score_multivariate_predictions)
 from ..core.flows import ParamTransform
 from ..core.reference import load_abc_smc_joint_posterior
-from ..models import get_core_model
+from ..models import get_model
 from ..simulation import bank as simbank
 from ..simulation.robust import NU_MAX, NU_MIN
 from ..strategies.npe import NPEModel, save_model, train_npe
@@ -96,18 +97,27 @@ BOTTLENECK_RUNS = tuple(
     for context_dim in (32, 64, 96, 128)
 )
 
+IMPACT_TAIL_RUNS = (
+    RunSpec(
+        "multivariate_student_t_impact_tails", 245_760,
+        "pooled_across_impacts",
+    ),
+)
+
 
 BANK_NAMES = {
     "univariate_gaussian": "simbank",
     "univariate_student_t": "simbank_t",
     "multivariate_gaussian": "simbank_multi",
     "multivariate_student_t": "simbank_multi_t",
+    "multivariate_student_t_impact_tails": "simbank_multi_t_impact_tails",
 }
 BANK_SEEDS = {
     "univariate_gaussian": 1_000,
     "univariate_student_t": 7_000,
     "multivariate_gaussian": 21_000,
     "multivariate_student_t": 23_000,
+    "multivariate_student_t_impact_tails": 25_000,
 }
 
 
@@ -152,6 +162,8 @@ def _bounds(model_id: str) -> dict:
         return MULTI_UNIFORM_BOUNDS
     if model_id == "multivariate_student_t":
         return MULTI_T_UNIFORM_BOUNDS
+    if model_id == "multivariate_student_t_impact_tails":
+        return MULTI_IMPACT_T_UNIFORM_BOUNDS
     raise KeyError(model_id)
 
 
@@ -227,7 +239,7 @@ def _build_model(events, multi, data: dict, spec: RunSpec, trial_seed: int) -> N
     # PyTorch's process-global startup stream and make a nominal trial seed
     # irreproducible across fresh processes.
     torch.manual_seed(trial_seed)
-    definition = get_core_model(spec.model_id)
+    definition = get_model(spec.model_id)
     dim = len(definition.parameter_names)
     if definition.scope == "multivariate":
         embedding = MultiEmbedding(
@@ -275,7 +287,7 @@ def run_npe(
     run_dir.mkdir(parents=True, exist_ok=True)
 
     seeds = _seed_manifest(trial_seed)
-    definition = get_core_model(spec.model_id)
+    definition = get_model(spec.model_id)
     source_bank = bank_directory(spec.model_id, bank_root)
     available_sims = simbank.size_of(source_bank)
     if available_sims < spec.bank_size:
@@ -395,7 +407,7 @@ def run_abc_reference(
     posterior, abc_metadata = load_abc_smc_joint_posterior(
         path=ABCSMC_FILE, draws=posterior_draws, seed=ABC_POSTERIOR_SEED,
     )
-    definition = get_core_model("multivariate_gaussian")
+    definition = get_model("multivariate_gaussian")
     simulator = _simulator(definition, events, multi, sim_device)
     predictive = simulator.simulate(
         posterior[:predictive_draws], subset="All", seed=PREDICTIVE_SEED,
