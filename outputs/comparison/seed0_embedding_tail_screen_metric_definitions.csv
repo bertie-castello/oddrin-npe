@@ -1,0 +1,19 @@
+column,direction,definition
+mortality_event_crps,lower is better,Mean event-total ensemble CRPS on log(count+10) across held-out events.
+mortality_polygon_crps,lower is better,Mean polygon-level ensemble CRPS on log(count+10) across all held-out usable polygons; events with more polygons receive more weight.
+mortality_polygon_crps_equal_event,lower is better,"Mean polygon-level ensemble CRPS on log(count+10), averaged within event first and then equally across held-out events."
+displacement_event_crps,lower is better,Mean event-total ensemble CRPS on log(count+10) across held-out events.
+displacement_polygon_crps,lower is better,Mean polygon-level ensemble CRPS on log(count+10) across all held-out usable polygons; events with more polygons receive more weight.
+displacement_polygon_crps_equal_event,lower is better,"Mean polygon-level ensemble CRPS on log(count+10), averaged within event first and then equally across held-out events."
+building_damage_event_crps,lower is better,Mean event-total ensemble CRPS on log(count+10) across held-out events.
+building_damage_polygon_crps,lower is better,Mean polygon-level ensemble CRPS on log(count+10) across all held-out usable polygons; events with more polygons receive more weight.
+building_damage_polygon_crps_equal_event,lower is better,"Mean polygon-level ensemble CRPS on log(count+10), averaged within event first and then equally across held-out events."
+mortality_event_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+mortality_polygon_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+mortality_polygon_crps_equal_event_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+displacement_event_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+displacement_polygon_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+displacement_polygon_crps_equal_event_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+building_damage_event_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+building_damage_polygon_crps_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.
+building_damage_polygon_crps_equal_event_delta_vs_abc,negative means better than ABC-SMC,Candidate metric minus the ABC-SMC joint reference metric.

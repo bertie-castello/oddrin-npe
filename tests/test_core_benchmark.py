@@ -6,8 +6,10 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest import mock
 
+import numpy as np
 import pandas as pd
 import torch
 
@@ -15,9 +17,42 @@ from scripts.bootstrap_core_model_comparison import _bootstrap_interval
 from scripts import evaluate_models
 from oddrin_npe.benchmarks import core_models
 from oddrin_npe.benchmarks import multiseed
+from oddrin_npe.core.evaluation import score_multivariate_predictions
 
 
 class CoreBenchmarkSummaryTests(unittest.TestCase):
+    def test_multivariate_polygon_crps_can_be_equal_weighted_by_event(self):
+        observation = {
+            "log_obs": torch.tensor([0.0, 2.0, 4.0, 0.0, 0.0]),
+            "event_index": torch.tensor([0, 0, 1, 0, 0]),
+            "impact_index": torch.tensor([0, 0, 0, 1, 2]),
+            "usable": torch.ones(5, dtype=torch.bool),
+            "train": torch.zeros(5, dtype=torch.bool),
+        }
+        events = [SimpleNamespace(flag="Test"), SimpleNamespace(flag="Test")]
+        total = torch.zeros((2, 3))
+        available = torch.ones((2, 3), dtype=torch.bool)
+        with (
+            mock.patch(
+                "oddrin_npe.core.data.multi_observed_vectors",
+                return_value=observation,
+            ),
+            mock.patch(
+                "oddrin_npe.core.data.multi_event_totals",
+                return_value=(total, available),
+            ),
+        ):
+            scores = score_multivariate_predictions(
+                events,
+                [],
+                np.zeros((2, 2, 3)),
+                np.zeros((2, 5)),
+            )
+
+        mortality = scores["impacts"]["mortality"]
+        self.assertAlmostEqual(mortality["polygon"]["crps"], 2.0)
+        self.assertAlmostEqual(mortality["polygon_crps_equal_event"], 2.5)
+
     def test_benchmark_training_ceiling_is_not_the_trainer_legacy_default(self):
         import inspect
 

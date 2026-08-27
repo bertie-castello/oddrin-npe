@@ -344,6 +344,7 @@ def score_multivariate_predictions(
     train_polygon = observation["train"].numpy().astype(bool)
     split_polygon = train_polygon if split == "Train" else ~train_polygon
     y_polygon = observation["log_obs"].numpy()
+    polygon_event = observation["event_index"].numpy()
     y_total = log_total.numpy()
     impact_index = observation["impact_index"].numpy()
     usable = observation["usable"].numpy().astype(bool)
@@ -354,6 +355,14 @@ def score_multivariate_predictions(
         event_mask = test_event & available[:, impact].numpy().astype(bool)
         if not polygon_mask.any() or not event_mask.any():
             raise ValueError(f"{split} split has no usable {name} observations")
+        polygon_crps = crps_ensemble(
+            y_polygon[polygon_mask], pred_poly[:, polygon_mask],
+        )
+        polygon_events = polygon_event[polygon_mask]
+        event_balanced_polygon_crps = float(np.mean([
+            polygon_crps[polygon_events == event_id].mean()
+            for event_id in np.unique(polygon_events)
+        ]))
         scores[name] = {
             "event": _block_metrics(
                 y_total[event_mask, impact],
@@ -364,6 +373,7 @@ def score_multivariate_predictions(
                 y_polygon[polygon_mask], pred_poly[:, polygon_mask],
                 seed=seed + impact * 100 + 10,
             ),
+            "polygon_crps_equal_event": event_balanced_polygon_crps,
         }
     return {
         "split": split,

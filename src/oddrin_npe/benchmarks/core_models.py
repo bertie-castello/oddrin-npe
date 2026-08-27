@@ -195,6 +195,9 @@ def _flatten_scores(scores: dict, multivariate: bool) -> dict:
                 row[f"{key}_{level}_crps"] = block["crps"]
                 row[f"{key}_{level}_coverage90"] = block["coverage90"]
                 row[f"{key}_{level}_residual_mean"] = block["residual_mean"]
+            row[f"{key}_polygon_crps_equal_event"] = impact_scores[impact][
+                "polygon_crps_equal_event"
+            ]
     else:
         row.update({
             "mortality_event_n": scores["event"]["n"],
@@ -575,6 +578,15 @@ def write_summary(output_root: str | Path, *, publish: bool = True) -> pd.DataFr
                 ),
             },
         ))
+    for impact in ("mortality", "displacement", "building_damage"):
+        definitions.append({
+            "column": f"{impact}_polygon_crps_equal_event",
+            "direction": "lower is better",
+            "definition": (
+                f"Mean held-out {impact} polygon CRPS after first averaging "
+                "within each event, so every event receives equal weight."
+            ),
+        })
     pd.DataFrame(definitions).to_csv(root / "metric_definitions.csv", index=False)
     plot_crps_summary(frame, root / "crps_by_bank_size.png")
     if publish:
