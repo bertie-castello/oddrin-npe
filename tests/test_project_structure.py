@@ -53,7 +53,7 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertFalse(any(row["metric_source"] == "not available" for row in rows))
 
         abc = next(row for row in rows if row["model_id"] == "abc_smc")
-        self.assertEqual(abc["metric_source"], "standardized predictive re-evaluation")
+        self.assertEqual(abc["metric_source"], "controlled seed-0 benchmark CRPS")
         self.assertEqual(abc["comparison_eligible"], "True")
         self.assertEqual(abc["evaluation_protocol"], "mortality-v2-nonempty-polygons")
         self.assertEqual(int(float(abc["event_n"])), 57)

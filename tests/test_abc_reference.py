@@ -7,7 +7,9 @@ import unittest
 import numpy as np
 
 from oddrin_npe.core.reference import (
+    ABC_JOINT_PARAMETER_INDEX,
     ABC_MORTALITY_PARAMETER_INDEX,
+    _sample_abc_particles,
     _sample_abc_mortality_particles,
 )
 
@@ -42,6 +44,24 @@ class ABCReferenceTests(unittest.TestCase):
     def test_nonpositive_draw_count_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "draws must be positive"):
             _sample_abc_mortality_particles({}, draws=0, seed=0)
+
+    def test_joint_mapping_covers_all_19_archive_parameters_once(self):
+        self.assertEqual(len(ABC_JOINT_PARAMETER_INDEX), 19)
+        self.assertEqual(set(ABC_JOINT_PARAMETER_INDEX), set(range(19)))
+        particles = np.arange(19, dtype=float).reshape(1, 19, 1)
+        posterior, metadata = _sample_abc_particles(
+            {
+                "essstore": np.array([1.0]),
+                "Omega_sample_phys": particles,
+                "W": np.ones((1, 1)),
+            },
+            draws=2,
+            seed=0,
+            parameter_index=ABC_JOINT_PARAMETER_INDEX,
+        )
+        expected = np.asarray(ABC_JOINT_PARAMETER_INDEX, dtype=float)
+        np.testing.assert_array_equal(posterior.numpy(), np.tile(expected, (2, 1)))
+        self.assertEqual(metadata["parameter_index"], list(ABC_JOINT_PARAMETER_INDEX))
 
 
 if __name__ == "__main__":

@@ -303,3 +303,71 @@ def score_mortality_predictions(
         "polygon_twcrps100_equal_event": float(np.nanmean(per_event[:, 4])),
         "polygon_zero_brier_equal_event": float(np.nanmean(per_event[:, 5])),
     }
+
+
+def score_multivariate_predictions(
+    events,
+    multi,
+    pred_total: np.ndarray,
+    pred_poly: np.ndarray,
+    *,
+    split: str = "Test",
+    seed: int = 20260821,
+) -> dict:
+    """Score all three joint-model impacts through one common protocol.
+
+    Event totals are restricted to available observations. Polygon scores use
+    the public ``usable`` mask: structurally non-empty observations, with
+    building damage additionally requiring a building-exposure layer. Every
+    impact is scored on log(count+10) with the same ensemble CRPS estimator.
+    """
+    from .data import (IMPACT_TYPES, multi_event_totals,
+                       multi_observed_vectors)
+
+    pred_total = np.asarray(pred_total, dtype=float)
+    pred_poly = np.asarray(pred_poly, dtype=float)
+    if pred_total.ndim != 3 or pred_total.shape[2] != len(IMPACT_TYPES):
+        raise ValueError(
+            f"expected total predictions (draw,event,{len(IMPACT_TYPES)}), "
+            f"got {pred_total.shape}"
+        )
+    if pred_poly.ndim != 2 or pred_poly.shape[0] != pred_total.shape[0]:
+        raise ValueError("polygon predictions must be paired (draw,polygon)")
+
+    observation = multi_observed_vectors(multi)
+    log_total, available = multi_event_totals(events, multi)
+    if pred_total.shape[1] != len(events) or pred_poly.shape[1] != len(
+            observation["log_obs"]):
+        raise ValueError("multivariate prediction layout does not match observations")
+
+    test_event = np.asarray([event.flag == split for event in events], dtype=bool)
+    train_polygon = observation["train"].numpy().astype(bool)
+    split_polygon = train_polygon if split == "Train" else ~train_polygon
+    y_polygon = observation["log_obs"].numpy()
+    y_total = log_total.numpy()
+    impact_index = observation["impact_index"].numpy()
+    usable = observation["usable"].numpy().astype(bool)
+
+    scores = {}
+    for impact, name in enumerate(IMPACT_TYPES):
+        polygon_mask = split_polygon & usable & (impact_index == impact)
+        event_mask = test_event & available[:, impact].numpy().astype(bool)
+        if not polygon_mask.any() or not event_mask.any():
+            raise ValueError(f"{split} split has no usable {name} observations")
+        scores[name] = {
+            "event": _block_metrics(
+                y_total[event_mask, impact],
+                pred_total[:, event_mask, impact],
+                seed=seed + impact * 100,
+            ),
+            "polygon": _block_metrics(
+                y_polygon[polygon_mask], pred_poly[:, polygon_mask],
+                seed=seed + impact * 100 + 10,
+            ),
+        }
+    return {
+        "split": split,
+        "predictive_draws": int(pred_total.shape[0]),
+        "polygon_mask": "usable",
+        "impacts": scores,
+    }

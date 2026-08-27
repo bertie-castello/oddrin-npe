@@ -21,6 +21,12 @@
     "zero_hurdle_student_t"
   ],
   "detailed_tables": [
+    "core_model_benchmark_all_seeds.csv",
+    "core_model_benchmark_multiseed_metric_definitions.csv",
+    "core_model_benchmark_paired_bootstrap.csv",
+    "core_model_benchmark_paired_bootstrap_definitions.csv",
+    "core_model_benchmark_seed0.csv",
+    "core_model_benchmark_metric_definitions.csv",
     "multivariate_by_impact.csv",
     "phase31_seed_audit.csv",
     "crosssplit_aggregates.csv",

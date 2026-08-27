@@ -464,6 +464,149 @@ def _legacy_run_table() -> pd.DataFrame:
     return frame
 
 
+def _attach_core_benchmark(frame: pd.DataFrame) -> pd.DataFrame:
+    """Attach controlled core-run CRPS without hiding seed or encoder choices.
+
+    ``all_models.csv`` remains one row per historical registry id.  The seed-0
+    sweep and the multi-seed table remain the authoritative long-form views;
+    this function gives the corresponding canonical rows explicit pointers and
+    promotes the most robust like-for-like mortality CRPS into the headline
+    columns used by the common comparison plot.
+    """
+    metric_columns = [
+        f"{impact}_{level}_crps"
+        for impact in ("mortality", "displacement", "building_damage")
+        for level in ("event", "polygon")
+    ]
+    seed0_path = COMPARISON_DIR / "core_model_benchmark_seed0.csv"
+    if not seed0_path.is_file():
+        return frame
+    seed0 = pd.read_csv(seed0_path)
+    seed0_selectors = {
+        "abc_smc": {"model_id": "abc_smc"},
+        "gaussian_npe": {
+            "model_id": "univariate_gaussian", "bank_size": 61_440,
+            "encoder": "hierarchical_mortality",
+        },
+        "student_t_npe": {
+            "model_id": "univariate_student_t", "bank_size": 61_440,
+            "encoder": "hierarchical_mortality",
+        },
+        "multivariate_gaussian": {
+            "model_id": "multivariate_gaussian", "bank_size": 61_440,
+            "encoder": "pooled_across_impacts",
+        },
+        "multivariate_gaussian_245k": {
+            "model_id": "multivariate_gaussian", "bank_size": 245_760,
+            "encoder": "pooled_across_impacts",
+        },
+        "multivariate_student_t_245k": {
+            "model_id": "multivariate_student_t", "bank_size": 245_760,
+            "encoder": "pooled_across_impacts",
+        },
+    }
+    for target, selector in seed0_selectors.items():
+        matches = seed0
+        for column, value in selector.items():
+            matches = matches.loc[matches[column] == value]
+        if len(matches) != 1:
+            continue
+        source = matches.iloc[0]
+        destination = frame["model_id"] == target
+        frame.loc[destination, "benchmark_run_id"] = source["run_id"]
+        frame.loc[destination, "benchmark_encoder"] = source["encoder"]
+        frame.loc[destination, "benchmark_bank_size"] = source["bank_size"]
+        frame.loc[destination, "benchmark_seed"] = source["trial_seed"]
+        for column in metric_columns:
+            frame.loc[destination, column] = source.get(column)
+        frame.loc[destination, "event_crps"] = source.get("mortality_event_crps")
+        frame.loc[destination, "polygon_crps"] = source.get("mortality_polygon_crps")
+        frame.loc[destination, "predictive_draws"] = source.get("predictive_draws")
+        frame.loc[destination, "metric_source"] = "controlled seed-0 benchmark CRPS"
+        frame.loc[destination, "source_artifacts"] = _display_path(seed0_path)
+
+    # Three independent fits were requested only for the focused pooled
+    # configurations.  Keep their mean and ensemble separate: the former
+    # quantifies initialization sensitivity, while the latter is the actual
+    # equal-weight predictive distribution used for the final headline CRPS.
+    multiseed_path = COMPARISON_DIR / "core_model_benchmark_all_seeds.csv"
+    if not multiseed_path.is_file():
+        return frame
+    multiseed = pd.read_csv(multiseed_path)
+    multiseed_selectors = {
+        "abc_smc": {"model_id": "abc_smc", "bank_size": 2_500_000},
+        "gaussian_npe": {
+            "model_id": "univariate_gaussian", "bank_size": 61_440,
+            "encoder": "hierarchical_mortality",
+        },
+        "student_t_npe": {
+            "model_id": "univariate_student_t", "bank_size": 61_440,
+            "encoder": "hierarchical_mortality",
+        },
+        "multivariate_gaussian_245k": {
+            "model_id": "multivariate_gaussian", "bank_size": 245_760,
+            "encoder": "pooled_across_impacts",
+        },
+        # The retained registry id records the older 245k fit.  These explicit
+        # follow-up columns identify the requested >500k pooled benchmark and
+        # avoid pretending that the historical artifact itself used 524,288.
+        "multivariate_student_t_245k": {
+            "model_id": "multivariate_student_t", "bank_size": 524_288,
+            "encoder": "pooled_across_impacts",
+        },
+    }
+    for target, selector in multiseed_selectors.items():
+        destination = frame["model_id"] == target
+        if not destination.any():
+            continue
+        subset = multiseed
+        for column, value in selector.items():
+            subset = subset.loc[subset[column] == value]
+        reference = subset.loc[subset["result_type"] == "reference"]
+        means = subset.loc[subset["result_type"] == "seed_mean"]
+        ensembles = subset.loc[subset["result_type"] == "seed_ensemble"]
+        if target == "abc_smc" and len(reference) == 1:
+            source = reference.iloc[0]
+            frame.loc[destination, "event_crps"] = source["mortality_event_crps"]
+            frame.loc[destination, "polygon_crps"] = source["mortality_polygon_crps"]
+            frame.loc[destination, "benchmark_multiseed_result_type"] = "reference"
+            frame.loc[destination, "benchmark_multiseed_bank_size"] = source["bank_size"]
+            continue
+        if len(means) != 1 or len(ensembles) != 1:
+            continue
+        mean = means.iloc[0]
+        ensemble = ensembles.iloc[0]
+        frame.loc[destination, "benchmark_multiseed_result_type"] = "three_seed_mean_and_ensemble"
+        frame.loc[destination, "benchmark_multiseed_encoder"] = ensemble["encoder"]
+        frame.loc[destination, "benchmark_multiseed_bank_size"] = ensemble["bank_size"]
+        frame.loc[destination, "benchmark_multiseed_seeds"] = ensemble["seed_list"]
+        frame.loc[destination, "benchmark_multiseed_predictive_draws"] = (
+            ensemble["predictive_draws"]
+        )
+        for column in metric_columns:
+            frame.loc[destination, f"benchmark_seed_mean_{column}"] = mean.get(column)
+            frame.loc[destination, f"benchmark_seed_sd_{column}"] = mean.get(
+                f"{column}_seed_sd"
+            )
+            frame.loc[destination, f"benchmark_ensemble_{column}"] = ensemble.get(column)
+
+        # Promote only exact registry-budget matches.  The 524k Student-t
+        # follow-up remains explicit benchmark metadata on the retained 245k
+        # registry row and is never silently relabelled.
+        registered_budget = pd.to_numeric(
+            frame.loc[destination, "simulation_budget"], errors="coerce"
+        ).iloc[0]
+        if registered_budget == int(ensemble["bank_size"]):
+            frame.loc[destination, "event_crps"] = ensemble["mortality_event_crps"]
+            frame.loc[destination, "polygon_crps"] = ensemble["mortality_polygon_crps"]
+            frame.loc[destination, "predictive_draws"] = ensemble["predictive_draws"]
+            frame.loc[destination, "metric_source"] = (
+                "controlled three-seed predictive ensemble"
+            )
+            frame.loc[destination, "source_artifacts"] = _display_path(multiseed_path)
+    return frame
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--models", nargs="*", default=[], help="model ids; default: all")
@@ -563,15 +706,16 @@ def main() -> None:
         rows.append(row)
 
     COMPARISON_DIR.mkdir(parents=True, exist_ok=True)
-    frame = pd.DataFrame(rows)
+    frame = _attach_core_benchmark(pd.DataFrame(rows))
     frame.to_csv(COMPARISON_DIR / "all_models.csv", index=False)
-    for row in rows:
+    output_rows = json.loads(frame.to_json(orient="records"))
+    for row in output_rows:
         metric_dir = model_output_dir(row["model_id"]) / "metrics"
         metric_dir.mkdir(parents=True, exist_ok=True)
         pd.DataFrame([row]).to_csv(
             metric_dir / "standardized_metrics.csv", index=False)
     (COMPARISON_DIR / "all_models.json").write_text(
-        json.dumps(rows, indent=2, allow_nan=False, default=lambda value: None) + "\n")
+        json.dumps(output_rows, indent=2, allow_nan=False) + "\n")
     pd.DataFrame(METRIC_DEFINITIONS).to_csv(
         COMPARISON_DIR / "metric_definitions.csv", index=False)
 
@@ -602,6 +746,12 @@ def main() -> None:
         "metric_definitions": "outputs/comparison/metric_definitions.csv",
         "per_model_metrics": "outputs/models/<model_id>/metrics/standardized_metrics.csv",
         "detailed_tables": [
+            "core_model_benchmark_all_seeds.csv",
+            "core_model_benchmark_multiseed_metric_definitions.csv",
+            "core_model_benchmark_paired_bootstrap.csv",
+            "core_model_benchmark_paired_bootstrap_definitions.csv",
+            "core_model_benchmark_seed0.csv",
+            "core_model_benchmark_metric_definitions.csv",
             "multivariate_by_impact.csv", "phase31_seed_audit.csv",
             "crosssplit_aggregates.csv", "renyi_sweep.csv",
             "method_sweeps.csv", "legacy_model_runs.csv",

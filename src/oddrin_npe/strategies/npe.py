@@ -4,6 +4,7 @@ leakage corrections -- the flow lives on the transformed, unbounded space).
 """
 import copy
 import time
+from pathlib import Path
 
 import torch
 import torch.nn as nn
@@ -135,19 +136,52 @@ def train_npe(model: NPEModel, theta, poly_x, event_x, *,
     return hist
 
 
-def save_model(model: NPEModel, name: str, meta: dict | None = None):
+def _checkpoint_payload(model: NPEModel, meta: dict | None = None) -> dict:
     tr = model.flow.transform
     bounds = {int(i): (tr.lo[i].item(), tr.hi[i].item())
               for i in torch.where(tr.is_unif)[0]}
-    torch.save({"state": model.state_dict(),
-                "subset": model.subset, "use_poly": model.use_poly,
-                "hparams": model.hparams, "bounds": bounds,
-                "multi": getattr(model, "is_multi", False),
-                "meta": meta or {}}, CACHE_DIR / f"{name}.pt")
+    embedding_config = {}
+    if hasattr(model.embedding, "pooling"):
+        embedding_config["pooling"] = model.embedding.pooling
+    return {"state": model.state_dict(),
+            "subset": model.subset, "use_poly": model.use_poly,
+            "hparams": model.hparams, "bounds": bounds,
+            "multi": getattr(model, "is_multi", False),
+            "embedding_config": embedding_config,
+            "meta": meta or {}}
 
 
-def load_model(events, name: str) -> NPEModel:
-    ckpt = torch.load(CACHE_DIR / f"{name}.pt", weights_only=True)
+def save_model(model: NPEModel, name: str | None = None,
+               meta: dict | None = None, *, path: str | Path | None = None):
+    """Save a checkpoint under the cache name or at an explicit run path.
+
+    ``path`` is used by reproducible benchmark runs so checkpoints stay beside
+    their metrics. The historical ``save_model(model, name, meta)`` API is
+    retained unchanged.
+    """
+    if path is None:
+        if not name:
+            raise ValueError("provide either name or path")
+        path = CACHE_DIR / f"{name}.pt"
+    destination = Path(path)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    torch.save(_checkpoint_payload(model, meta), destination)
+    return destination
+
+
+def load_model(events, name: str | None = None, *,
+               path: str | Path | None = None) -> NPEModel:
+    """Load a named cache checkpoint or an explicit benchmark checkpoint.
+
+    Checkpoints written before pooling metadata was added are detected from
+    their state-dict buffers. This makes both historical multivariate encoder
+    layouts loadable without renaming or converting the artifacts.
+    """
+    if path is None:
+        if not name:
+            raise ValueError("provide either name or path")
+        path = CACHE_DIR / f"{name}.pt"
+    ckpt = torch.load(Path(path), weights_only=True)
     tr = ParamTransform(ckpt["hparams"]["dim"], ckpt["bounds"])
     emb = None
     if ckpt.get("multi"):          # absent in every pre-Phase-4 checkpoint
@@ -155,8 +189,17 @@ def load_model(events, name: str) -> NPEModel:
         from ..core.embedding import MultiEmbedding
         multi = load_multi_impacts_cached(events)
         _, avail = multi_event_totals(events, multi)
+        state = ckpt["state"]
+        pooling = ckpt.get("embedding_config", {}).get("pooling")
+        if pooling is None:
+            pooling = (
+                "pooled_across_impacts"
+                if "embedding.poly_counts" in state
+                and "embedding.poly_slot" not in state
+                else "per_impact"
+            )
         emb = MultiEmbedding(events, multi, avail, subset=ckpt["subset"],
-                             d_out=ckpt["hparams"]["d_ctx"])
+                             d_out=ckpt["hparams"]["d_ctx"], pooling=pooling)
     model = NPEModel(events, subset=ckpt["subset"], use_poly=ckpt["use_poly"],
                      transform=tr, embedding=emb, **ckpt["hparams"])
     model.load_state_dict(ckpt["state"])

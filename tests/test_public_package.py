@@ -19,6 +19,7 @@ import torch
 from oddrin_npe.core.config import PROJECT_ROOT
 from oddrin_npe.core.model_registry import load_registry
 from oddrin_npe.models import CORE_MODELS, get_core_model
+from oddrin_npe.benchmarks.core_models import CONFIRMATORY_RUNS, DEFAULT_RUNS
 from oddrin_npe.pipelines.runner import (
     _seed_python_command,
     _source_hashes,
@@ -57,6 +58,32 @@ class PublicPackageTests(unittest.TestCase):
         self.assertIs(
             get_core_model("multivariate_student_t_245k"),
             CORE_MODELS["multivariate_student_t"],
+        )
+
+    def test_seed_zero_core_benchmark_has_both_encoders_and_large_t_bank(self):
+        multivariate = [run for run in DEFAULT_RUNS
+                        if run.model_id.startswith("multivariate")]
+        self.assertEqual(
+            {run.encoder for run in multivariate},
+            {"pooled_across_impacts", "per_impact"},
+        )
+        large_t = [run for run in multivariate
+                   if run.model_id == "multivariate_student_t"
+                   and run.bank_size > 500_000]
+        self.assertEqual(len(large_t), 1)
+        self.assertEqual(large_t[0].encoder, "pooled_across_impacts")
+
+    def test_confirmatory_profile_is_the_exact_four_model_matrix(self):
+        self.assertEqual(len(CONFIRMATORY_RUNS), 4)
+        self.assertEqual(
+            {(run.model_id, run.encoder, run.bank_size)
+             for run in CONFIRMATORY_RUNS},
+            {
+                ("univariate_gaussian", "hierarchical_mortality", 61_440),
+                ("univariate_student_t", "hierarchical_mortality", 61_440),
+                ("multivariate_gaussian", "pooled_across_impacts", 245_760),
+                ("multivariate_student_t", "pooled_across_impacts", 524_288),
+            },
         )
 
     def test_legacy_import_resolves_to_canonical_simulator(self):

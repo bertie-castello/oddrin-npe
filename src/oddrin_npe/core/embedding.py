@@ -130,24 +130,30 @@ class HierarchicalEmbedding(nn.Module):
         return self.out_net(pooled)                           # (B, d_out)
 
 
+MULTI_POOLING_ALIASES = {
+    "pooled": "pooled_across_impacts",
+    "mixed": "pooled_across_impacts",
+    "pooled_across_impacts": "pooled_across_impacts",
+    "separate": "per_impact",
+    "per_impact": "per_impact",
+}
+
+
 class MultiEmbedding(nn.Module):
     """Hierarchical embedding for the multivariate observation (Phase 4).
 
     Same shape as HierarchicalEmbedding -- polygon MLP -> pool per event ->
-    event MLP -> pool over events -- with three changes:
+    event MLP -> pool over events -- with typed multivariate observations.
+    ``pooling`` makes the encoder comparison explicit:
 
       - a polygon token carries an impact-type one-hot alongside its value, so
         mortality / displacement / buildDam observations live in one
         permutation-invariant set rather than three parallel networks;
-      - tokens are pooled WITHIN each impact type and the three pooled vectors
-        concatenated, rather than pooled over the mixed set. Pooling the mixed
-        set lets polygon COUNT decide a channel's influence: EQ20131015PHL_16
-        has 346 buildDam polygons and 2 mortality ones, so its event summary
-        would be almost purely buildings. This is structural balance, not a
-        reweighting of the likelihood -- the target is still the posterior
-        (contrast ODDRIN's ABC, which weights impacts 7 : 1 : 0.8 inside its
-        energy score, and the GBI variants, which change the target on
-        purpose);
+      - ``per_impact`` pools within each impact type and concatenates the three
+        pooled vectors. ``pooled_across_impacts`` reproduces the original
+        single event-level pool that performed well in the first Phase-4 run.
+        The latter lets polygon count influence a channel's representation;
+        retaining both makes that empirical trade-off directly testable;
       - tokens are kept only where the simulator can produce a value
         (`usable`): non-empty, and for buildDam on an event that has a
         building-exposure layer. The other columns are the constant log(10)
@@ -165,8 +171,13 @@ class MultiEmbedding(nn.Module):
 
     def __init__(self, events, multi, avail, subset: str = "Train",
                  d_poly: int = 48, d_event: int = 64, d_out: int = 128,
-                 hidden: int = 96):
+                 hidden: int = 96, pooling: str = "per_impact"):
         super().__init__()
+        try:
+            self.pooling = MULTI_POOLING_ALIASES[pooling]
+        except KeyError as exc:
+            choices = ", ".join(sorted(set(MULTI_POOLING_ALIASES.values())))
+            raise ValueError(f"unknown multivariate pooling {pooling!r}; choose {choices}") from exc
         keep_ev = [i for i, e in enumerate(events)
                    if subset == "All" or e.flag == subset]
         self.n_events = len(keep_ev)
@@ -188,9 +199,6 @@ class MultiEmbedding(nn.Module):
         poly_impact = torch.tensor(poly_impact, dtype=torch.long)
         keep_poly = torch.tensor(keep_poly, dtype=torch.bool)
 
-        # pooling slot = (event, impact) pair, so each channel pools separately
-        poly_slot = poly_event * self.n_impacts + poly_impact
-        self.register_buffer("poly_slot", poly_slot[keep_poly])
         self.register_buffer("poly_feat", poly_feat[keep_poly])
         self.register_buffer("poly_event", poly_event[keep_poly])
         self.register_buffer("poly_onehot",
@@ -199,13 +207,23 @@ class MultiEmbedding(nn.Module):
         self.register_buffer("keep_poly", keep_poly)
         self.register_buffer("event_feat", event_feat)
         self.register_buffer("event_avail", avail[keep_ev].float())
-        n_slot = self.n_events * self.n_impacts
-        counts = torch.bincount(self.poly_slot, minlength=n_slot)
-        self.register_buffer("slot_counts", counts.clamp_min(1).float())
-        # (E, K) 1 where that event has at least one usable polygon of that
-        # impact -- empty slots must pool to 0, not to the max-pool sentinel
-        self.register_buffer("slot_has", (counts > 0).float().view(
-            self.n_events, self.n_impacts))
+        if self.pooling == "per_impact":
+            # pooling slot = (event, impact) pair, so each channel pools separately
+            poly_slot = poly_event * self.n_impacts + poly_impact
+            self.register_buffer("poly_slot", poly_slot[keep_poly])
+            n_slot = self.n_events * self.n_impacts
+            counts = torch.bincount(self.poly_slot, minlength=n_slot)
+            self.register_buffer("slot_counts", counts.clamp_min(1).float())
+            # (E, K) 1 where that event has at least one usable polygon of that
+            # impact -- empty slots must pool to 0, not to the max-pool sentinel
+            self.register_buffer("slot_has", (counts > 0).float().view(
+                self.n_events, self.n_impacts))
+        else:
+            # Historical Phase-4 encoder: all typed polygon tokens share one
+            # event-level pool. Keep its state-dict names so the original
+            # checkpoint remains loadable for controlled comparisons.
+            counts = torch.bincount(self.poly_event, minlength=self.n_events)
+            self.register_buffer("poly_counts", counts.clamp_min(1).float())
 
         n_keep = int(keep_poly.sum())
         self.register_buffer("poly_x_mean", torch.zeros(n_keep))
@@ -222,8 +240,9 @@ class MultiEmbedding(nn.Module):
                              event_feat.std(0).clamp_min(1e-6))
 
         self.poly_net = mlp(1 + self.n_impacts + poly_feat.shape[1], d_poly, hidden)
-        # mean+max per impact type -> 2 * K * d_poly
-        self.event_net = mlp(2 * self.n_impacts * d_poly + self.n_impacts
+        pooled_width = (2 * self.n_impacts * d_poly
+                        if self.pooling == "per_impact" else 2 * d_poly)
+        self.event_net = mlp(pooled_width + self.n_impacts
                              + event_feat.shape[1], d_event, hidden)
         self.out_net = mlp(2 * d_event, d_out, hidden)
         self.d_out = d_out
@@ -254,18 +273,22 @@ class MultiEmbedding(nn.Module):
         h = self.poly_net(h)                                  # (B, D_keep, d_poly)
         d = h.shape[-1]
         K, E = self.n_impacts, self.n_events
-        idx = self.poly_slot[None, :, None].expand(B, -1, d)
-        mean_pool = torch.zeros(B, E * K, d, device=h.device, dtype=h.dtype)
+        group = self.poly_slot if self.pooling == "per_impact" else self.poly_event
+        n_group = E * K if self.pooling == "per_impact" else E
+        counts = self.slot_counts if self.pooling == "per_impact" else self.poly_counts
+        idx = group[None, :, None].expand(B, -1, d)
+        mean_pool = torch.zeros(B, n_group, d, device=h.device, dtype=h.dtype)
         mean_pool.scatter_add_(1, idx, h)
-        mean_pool = mean_pool / self.slot_counts[None, :, None]
-        max_pool = torch.full((B, E * K, d), -1e9, device=h.device, dtype=h.dtype)
+        mean_pool = mean_pool / counts[None, :, None]
+        max_pool = torch.full((B, n_group, d), -1e9, device=h.device, dtype=h.dtype)
         max_pool.scatter_reduce_(1, idx, h, reduce="amax", include_self=True)
-        # empty (event, impact) slots: zero rather than the -1e9 sentinel
-        has = self.slot_has.view(1, E * K, 1)
-        mean_pool, max_pool = mean_pool * has, max_pool * has
-        # (B, E, K*d) -- each impact keeps its own pooled block
-        mean_pool = mean_pool.view(B, E, K * d)
-        max_pool = max_pool.view(B, E, K * d)
+        if self.pooling == "per_impact":
+            # empty (event, impact) slots: zero rather than the -1e9 sentinel
+            has = self.slot_has.view(1, E * K, 1)
+            mean_pool, max_pool = mean_pool * has, max_pool * has
+            # (B, E, K*d) -- each impact keeps its own pooled block
+            mean_pool = mean_pool.view(B, E, K * d)
+            max_pool = max_pool.view(B, E, K * d)
 
         ef = (self.event_feat - self.event_feat_mean) / self.event_feat_std
         he = self.event_net(torch.cat(

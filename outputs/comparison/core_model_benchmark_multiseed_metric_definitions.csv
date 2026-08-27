@@ -1,0 +1,39 @@
+column,direction,definition
+result_type,not a metric,"Reference, single seed, seed mean, or equal-weight seed ensemble."
+trial_seed,not a metric,Training trial seed for single-seed rows; blank for aggregate rows.
+seed_list,not a metric,Comma-separated training seeds represented by the row.
+n_seeds,more seeds give stronger initialization evidence,Number of independent training seeds represented.
+encoder,not a metric,Observation embedding/pooling architecture.
+bank_size,lower is cheaper,Prior-predictive simulations used per independent fit.
+total_training_simulations,lower is cheaper,Bank size multiplied by the number of independently trained seeds.
+total_bank_fraction_of_abc,lower is cheaper,"Total training simulations divided by the 2,500,000 ABC-SMC budget."
+mortality_event_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+mortality_event_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+mortality_event_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+mortality_polygon_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+mortality_polygon_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+mortality_polygon_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+displacement_event_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+displacement_event_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+displacement_event_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+displacement_polygon_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+displacement_polygon_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+displacement_polygon_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+building_damage_event_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+building_damage_event_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+building_damage_event_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+building_damage_polygon_crps,lower is better,Mean ensemble CRPS on log(count+10) for the named held-out impact and aggregation level.
+building_damage_polygon_crps_seed_sd,lower means less initialization sensitivity,Sample standard deviation of the single-seed CRPS values; populated on seed-mean rows.
+building_damage_polygon_crps_delta_vs_abc,negative favors NPE,CRPS minus the regenerated joint ABC-SMC reference.
+mortality_event_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+mortality_polygon_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+displacement_event_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+displacement_polygon_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+building_damage_event_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+building_damage_polygon_coverage90,closer to 0.90 is better,Empirical central 90% predictive-interval coverage.
+mortality_event_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.
+mortality_polygon_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.
+displacement_event_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.
+displacement_polygon_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.
+building_damage_event_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.
+building_damage_polygon_residual_mean,closer to zero is better,Observed minus predictive-median log(count+10); positive means underprediction.

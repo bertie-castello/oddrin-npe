@@ -19,6 +19,19 @@ damage, although the table scores its mortality marginal.
 
 Supporting tables:
 
+- `core_model_benchmark_all_seeds.csv`: every single seed, three-seed
+  means/SDs, equal-weight predictive ensembles, encoder, bank size, and all six
+  event/polygon impact CRPS values.
+- `core_model_benchmark_multiseed_metric_definitions.csv`: column-level
+  definitions and optimization directions for the multi-seed table.
+- `core_model_benchmark_paired_bootstrap.csv`: paired held-out-event bootstrap
+  intervals for every three-seed mortality ensemble's CRPS delta versus the
+  joint ABC-SMC reference; the adjacent `_definitions.csv` documents it.
+- `core_model_benchmark_seed0.csv`: controlled four-core-model comparison by
+  encoder and simulation-bank size, with CRPS for every observed impact and
+  explicit deltas from the joint ABC-SMC reference.
+- `core_model_benchmark_metric_definitions.csv`: definitions for the wide
+  benchmark CRPS and delta columns.
 - `metric_definitions.csv`: definition and optimization direction of every
   headline metric.
 - `legacy_model_runs.csv`: every row in the earlier common comparison.
@@ -39,6 +52,14 @@ Supporting tables:
   for every script retained in the active source tree.
 - `crosssplit_aggregates.csv`: multi-split compound score comparisons.
 - `plots/`: common CRPS, coverage, and budget figures.
+
+For core rows, `all_models.csv` also exposes the seed-0 benchmark fields and
+explicit `benchmark_seed_mean_*`, `benchmark_seed_sd_*`, and
+`benchmark_ensemble_*` fields. Headline mortality CRPS is promoted from the
+three-seed ensemble only when its encoder and bank size match the registered
+model. The historical 245k Student-t row therefore retains its 245k seed-0
+headline and identifies the 524,288 follow-up only in explicitly named
+multi-seed columns.
 
 Definitions are in `src/oddrin_npe/core/evaluation.py`; regenerate and verify
 everything with `make verify`.

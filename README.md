@@ -93,6 +93,7 @@ src/oddrin_npe/
 │                          priors, evaluation and model registry
 ├── simulation/            GRF, mortality, multivariate and robust simulators
 ├── models/                four canonical model definitions
+├── benchmarks/            controlled core-model/encoder/budget comparisons
 ├── modifications/         direct simulator/misspecification mechanisms
 ├── strategies/            NPE, RNPE, GBI and alternative inference methods
 ├── pipelines/             run orchestration and reproducibility manifests
@@ -157,6 +158,27 @@ The consolidated comparison is
 [`outputs/comparison/all_models.csv`](outputs/comparison/all_models.csv), with
 definitions in
 [`outputs/comparison/metric_definitions.csv`](outputs/comparison/metric_definitions.csv).
+
+For a controlled seed-level comparison of the four core models, both joint
+encoders, and simulation-bank sizes through 524,288, use:
+
+```bash
+python scripts/benchmark_core_models.py \
+  --seed 0 --sim-device cuda --train-device cuda
+```
+
+The resumable command writes one directory per fit plus a wide CRPS table and
+one common figure. Confirmatory seeds can be consolidated into seed means,
+initialization SDs, and equal-weight predictive ensembles with:
+
+```bash
+python scripts/summarize_core_model_seeds.py
+```
+
+The checked comparison is
+[`outputs/comparison/core_model_benchmark_all_seeds.csv`](outputs/comparison/core_model_benchmark_all_seeds.csv).
+See [the core benchmark protocol](docs/CORE_MODEL_BENCHMARK.md) for the exact
+matrix, output schema, and interpretation.
 
 ## Configuration
 

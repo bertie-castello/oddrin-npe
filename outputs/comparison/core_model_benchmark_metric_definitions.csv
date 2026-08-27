@@ -1,0 +1,34 @@
+column,direction,definition
+encoder,not a metric,Observation embedding/pooling architecture used by the fit.
+bank_size,cost; larger is more simulations,Number of prior-predictive simulations used to train the NPE.
+bank_fraction_of_abc,lower is cheaper,"Training bank size divided by 2,500,000 ABC-SMC simulations."
+mortality_event_crps,lower is better,Mean ensemble CRPS for held-out usable mortality event observations on log(count+10).
+mortality_event_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,mortality_event_crps minus the joint ABC-SMC reference value.
+mortality_event_n,not a metric,Number of held-out usable mortality event observations.
+mortality_event_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable mortality event observations, with randomized ties."
+mortality_event_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for mortality event observations; positive means underprediction.
+mortality_polygon_crps,lower is better,Mean ensemble CRPS for held-out usable mortality polygon observations on log(count+10).
+mortality_polygon_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,mortality_polygon_crps minus the joint ABC-SMC reference value.
+mortality_polygon_n,not a metric,Number of held-out usable mortality polygon observations.
+mortality_polygon_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable mortality polygon observations, with randomized ties."
+mortality_polygon_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for mortality polygon observations; positive means underprediction.
+displacement_event_crps,lower is better,Mean ensemble CRPS for held-out usable displacement event observations on log(count+10).
+displacement_event_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,displacement_event_crps minus the joint ABC-SMC reference value.
+displacement_event_n,not a metric,Number of held-out usable displacement event observations.
+displacement_event_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable displacement event observations, with randomized ties."
+displacement_event_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for displacement event observations; positive means underprediction.
+displacement_polygon_crps,lower is better,Mean ensemble CRPS for held-out usable displacement polygon observations on log(count+10).
+displacement_polygon_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,displacement_polygon_crps minus the joint ABC-SMC reference value.
+displacement_polygon_n,not a metric,Number of held-out usable displacement polygon observations.
+displacement_polygon_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable displacement polygon observations, with randomized ties."
+displacement_polygon_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for displacement polygon observations; positive means underprediction.
+building_damage_event_crps,lower is better,Mean ensemble CRPS for held-out usable building_damage event observations on log(count+10).
+building_damage_event_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,building_damage_event_crps minus the joint ABC-SMC reference value.
+building_damage_event_n,not a metric,Number of held-out usable building_damage event observations.
+building_damage_event_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable building_damage event observations, with randomized ties."
+building_damage_event_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for building_damage event observations; positive means underprediction.
+building_damage_polygon_crps,lower is better,Mean ensemble CRPS for held-out usable building_damage polygon observations on log(count+10).
+building_damage_polygon_crps_delta_vs_abc,negative means NPE outperforms ABC-SMC,building_damage_polygon_crps minus the joint ABC-SMC reference value.
+building_damage_polygon_n,not a metric,Number of held-out usable building_damage polygon observations.
+building_damage_polygon_coverage90,closer to 0.90 is better calibrated,"Empirical coverage of the central 90% predictive interval for held-out usable building_damage polygon observations, with randomized ties."
+building_damage_polygon_residual_mean,closer to zero is better,Mean observed minus predictive-median log(count+10) for building_damage polygon observations; positive means underprediction.
