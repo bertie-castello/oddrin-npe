@@ -34,7 +34,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--bank-root", type=Path, default=None)
     parser.add_argument("--sim-device", default="cpu")
     parser.add_argument("--train-device", default=None)
-    parser.add_argument("--epochs", type=int, default=350)
+    parser.add_argument("--epochs", type=int, default=600)
     parser.add_argument("--patience", type=int, default=30)
     parser.add_argument("--batch-size", type=int, default=512)
     parser.add_argument("--posterior-draws", type=int, default=2_000)

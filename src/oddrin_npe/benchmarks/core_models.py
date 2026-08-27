@@ -94,7 +94,7 @@ BOTTLENECK_RUNS = tuple(
     RunSpec(
         "multivariate_gaussian", 245_760, "pooled_across_impacts", context_dim,
     )
-    for context_dim in (32, 64, 96, 128)
+    for context_dim in (128, 64, 32)
 )
 
 IMPACT_TAIL_RUNS = (
@@ -271,7 +271,7 @@ def run_npe(
     output_root: str | Path,
     bank_root: str | Path | None = None,
     sim_device: str = "cpu",
-    max_epochs: int = 350,
+    max_epochs: int = 600,
     patience: int = 30,
     batch_size: int = 512,
     posterior_draws: int = 2_000,
@@ -321,6 +321,11 @@ def run_npe(
         "git_commit": _git_commit(),
         "source_sha256": _source_sha256(),
         "runtime": _runtime_versions(),
+        "training_config": {
+            "max_epochs": int(max_epochs),
+            "patience": int(patience),
+            "batch_size": int(batch_size),
+        },
         "epochs_run": len(history["train"]),
         "best_validation_loss": float(history["best_val"]),
         "training_seconds": train_seconds,
@@ -371,6 +376,9 @@ def run_npe(
         **seeds,
         "posterior_draws": posterior_draws,
         "predictive_draws": predictive_draws,
+        "max_epochs_configured": max_epochs,
+        "patience_configured": patience,
+        "batch_size": batch_size,
         "epochs_run": len(history["train"]),
         "best_validation_loss": float(history["best_val"]),
         "training_minutes": train_seconds / 60.0,
@@ -632,7 +640,7 @@ def run_benchmark(
     *, trial_seed: int, output_root: str | Path,
     runs: tuple[RunSpec, ...] = DEFAULT_RUNS,
     bank_root: str | Path | None = None, sim_device: str = "cpu",
-    train_device: str | None = None, max_epochs: int = 350,
+    train_device: str | None = None, max_epochs: int = 600,
     patience: int = 30, batch_size: int = 512,
     posterior_draws: int = 2_000, predictive_draws: int = 1_000,
     include_abc: bool = True, force: bool = False,

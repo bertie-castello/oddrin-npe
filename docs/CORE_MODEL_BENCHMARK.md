@@ -11,6 +11,13 @@ implementation fixed while varying only:
 - simulation-bank size;
 - the final pooled context width, in the dedicated bottleneck ablation.
 
+The benchmark training protocol permits at most 600 epochs and restores the
+lowest-validation-loss checkpoint. Early stopping requires 30 consecutive
+epochs without an improvement of at least `1e-4`; the plateau scheduler uses
+patience 8. The generous ceiling is intentional: a run reaching the ceiling
+before accumulating 30 bad epochs is not treated as converged. Every metrics
+row records `max_epochs_configured`, `patience_configured`, and `batch_size`.
+
 The exploratory seed-0 suite contains the two univariate models at 61,440
 simulations, both multivariate models and encoders at 61,440 and 245,760, and
 pooled multivariate Gaussian and Student-t at 524,288 simulations. The abandoned per-impact
@@ -98,7 +105,7 @@ python scripts/benchmark_core_models.py \
 
 This holds the Gaussian joint model, pooled encoder, 245,760-row bank,
 polygon/event feature widths, flow, optimizer, seeds, and evaluation fixed. It
-changes only the final context passed to the flow: 32, 64, 96, or 128. The
+changes only the final context passed to the flow: 128, 64, or 32. The
 `context_dim` column and nondefault `__ctx<width>` run suffix make the ablation
 explicit and safely resumable.
 

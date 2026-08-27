@@ -101,13 +101,13 @@ class PublicPackageTests(unittest.TestCase):
 
     def test_bottleneck_profile_changes_only_context_width(self):
         self.assertEqual(
-            [run.context_dim for run in BOTTLENECK_RUNS], [32, 64, 96, 128]
+            [run.context_dim for run in BOTTLENECK_RUNS], [128, 64, 32]
         )
         self.assertEqual(
             {(run.model_id, run.encoder, run.bank_size) for run in BOTTLENECK_RUNS},
             {("multivariate_gaussian", "pooled_across_impacts", 245_760)},
         )
-        self.assertEqual(len({run.run_stub for run in BOTTLENECK_RUNS}), 4)
+        self.assertEqual(len({run.run_stub for run in BOTTLENECK_RUNS}), 3)
 
     def test_impact_specific_tail_profile_is_isolated_from_core_models(self):
         from scripts.build_bank import VARIANTS

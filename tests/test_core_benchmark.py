@@ -18,6 +18,17 @@ from oddrin_npe.benchmarks import multiseed
 
 
 class CoreBenchmarkSummaryTests(unittest.TestCase):
+    def test_benchmark_training_ceiling_is_not_the_trainer_legacy_default(self):
+        import inspect
+
+        run_default = inspect.signature(core_models.run_benchmark).parameters[
+            "max_epochs"
+        ].default
+        fit_default = inspect.signature(core_models.run_npe).parameters[
+            "max_epochs"
+        ].default
+        self.assertEqual((run_default, fit_default), (600, 600))
+
     def test_model_seed_is_set_before_embedding_construction(self) -> None:
         spec = core_models.RunSpec(
             "multivariate_gaussian", 100, "pooled_across_impacts"
