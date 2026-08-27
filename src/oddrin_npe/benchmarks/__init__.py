@@ -1,6 +1,7 @@
 """Reproducible cross-model benchmarks."""
 
 from .core_models import (
+    BOTTLENECK_RUNS,
     CONFIRMATORY_RUNS,
     DEFAULT_RUNS,
     RunSpec,
@@ -10,6 +11,7 @@ from .core_models import (
 from .multiseed import write_multiseed_summary
 
 __all__ = [
+    "BOTTLENECK_RUNS",
     "CONFIRMATORY_RUNS",
     "DEFAULT_RUNS",
     "RunSpec",

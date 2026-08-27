@@ -19,7 +19,11 @@ import torch
 from oddrin_npe.core.config import PROJECT_ROOT
 from oddrin_npe.core.model_registry import load_registry
 from oddrin_npe.models import CORE_MODELS, get_core_model
-from oddrin_npe.benchmarks.core_models import CONFIRMATORY_RUNS, DEFAULT_RUNS
+from oddrin_npe.benchmarks.core_models import (
+    BOTTLENECK_RUNS,
+    CONFIRMATORY_RUNS,
+    DEFAULT_RUNS,
+)
 from oddrin_npe.pipelines.runner import (
     _seed_python_command,
     _source_hashes,
@@ -72,6 +76,13 @@ class PublicPackageTests(unittest.TestCase):
                    and run.bank_size > 500_000]
         self.assertEqual(len(large_t), 1)
         self.assertEqual(large_t[0].encoder, "pooled_across_impacts")
+        large_gaussian = [
+            run for run in multivariate
+            if run.model_id == "multivariate_gaussian"
+            and run.bank_size > 500_000
+        ]
+        self.assertEqual(len(large_gaussian), 1)
+        self.assertEqual(large_gaussian[0].encoder, "pooled_across_impacts")
 
     def test_confirmatory_profile_is_the_exact_four_model_matrix(self):
         self.assertEqual(len(CONFIRMATORY_RUNS), 4)
@@ -85,6 +96,16 @@ class PublicPackageTests(unittest.TestCase):
                 ("multivariate_student_t", "pooled_across_impacts", 524_288),
             },
         )
+
+    def test_bottleneck_profile_changes_only_context_width(self):
+        self.assertEqual(
+            [run.context_dim for run in BOTTLENECK_RUNS], [32, 64, 96, 128]
+        )
+        self.assertEqual(
+            {(run.model_id, run.encoder, run.bank_size) for run in BOTTLENECK_RUNS},
+            {("multivariate_gaussian", "pooled_across_impacts", 245_760)},
+        )
+        self.assertEqual(len({run.run_stub for run in BOTTLENECK_RUNS}), 4)
 
     def test_legacy_import_resolves_to_canonical_simulator(self):
         from npe_oddrin.simulator import MortalitySimulator as LegacySimulator

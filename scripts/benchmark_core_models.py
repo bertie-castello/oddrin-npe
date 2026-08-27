@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from oddrin_npe.benchmarks.core_models import (  # noqa: E402
+    BOTTLENECK_RUNS,
     CONFIRMATORY_RUNS,
     DEFAULT_RUNS,
     run_benchmark,
@@ -40,10 +41,16 @@ def main() -> None:
     parser.add_argument("--models", nargs="*", default=[])
     parser.add_argument("--encoders", nargs="*", default=[])
     parser.add_argument("--bank-sizes", nargs="*", type=int, default=[])
-    parser.add_argument(
+    profiles = parser.add_mutually_exclusive_group()
+    profiles.add_argument(
         "--confirmatory",
         action="store_true",
         help="run only the four predeclared multi-seed follow-up configurations",
+    )
+    profiles.add_argument(
+        "--bottleneck-sweep",
+        action="store_true",
+        help="run the seed-level pooled Gaussian context-width ablation",
     )
     parser.add_argument("--no-abc", action="store_true")
     parser.add_argument("--summary-only", action="store_true")
@@ -56,7 +63,12 @@ def main() -> None:
         frame = write_summary(output_root)
         print(frame.to_string(index=False))
         return
-    candidate_runs = CONFIRMATORY_RUNS if args.confirmatory else DEFAULT_RUNS
+    if args.confirmatory:
+        candidate_runs = CONFIRMATORY_RUNS
+    elif args.bottleneck_sweep:
+        candidate_runs = BOTTLENECK_RUNS
+    else:
+        candidate_runs = DEFAULT_RUNS
     runs = tuple(
         run for run in candidate_runs
         if (not args.models or run.model_id in args.models)
@@ -75,7 +87,7 @@ def main() -> None:
         include_abc=not args.no_abc, force=args.force,
     )
     print(frame[[
-        "model_id", "encoder", "bank_size",
+        "model_id", "encoder", "context_dim", "bank_size",
         "mortality_event_crps", "mortality_polygon_crps",
     ]].to_string(index=False))
 

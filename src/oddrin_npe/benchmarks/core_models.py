@@ -53,10 +53,12 @@ class RunSpec:
     model_id: str
     bank_size: int
     encoder: str
+    context_dim: int = 128
 
     @property
     def run_stub(self) -> str:
-        return f"{self.model_id}__{self.encoder}__n{self.bank_size}"
+        stub = f"{self.model_id}__{self.encoder}__n{self.bank_size}"
+        return stub if self.context_dim == 128 else f"{stub}__ctx{self.context_dim}"
 
 
 DEFAULT_RUNS = (
@@ -66,6 +68,7 @@ DEFAULT_RUNS = (
     RunSpec("multivariate_gaussian", 61_440, "per_impact"),
     RunSpec("multivariate_gaussian", 245_760, "pooled_across_impacts"),
     RunSpec("multivariate_gaussian", 245_760, "per_impact"),
+    RunSpec("multivariate_gaussian", 524_288, "pooled_across_impacts"),
     RunSpec("multivariate_student_t", 61_440, "pooled_across_impacts"),
     RunSpec("multivariate_student_t", 61_440, "per_impact"),
     RunSpec("multivariate_student_t", 245_760, "pooled_across_impacts"),
@@ -81,6 +84,16 @@ CONFIRMATORY_RUNS = (
     RunSpec("univariate_student_t", 61_440, "hierarchical_mortality"),
     RunSpec("multivariate_gaussian", 245_760, "pooled_across_impacts"),
     RunSpec("multivariate_student_t", 524_288, "pooled_across_impacts"),
+)
+
+# One-factor ablation of the final pooled observation bottleneck.  Polygon and
+# event feature widths, simulation bank, flow, optimizer, and evaluation
+# protocol remain fixed, so only the context passed to the flow changes.
+BOTTLENECK_RUNS = tuple(
+    RunSpec(
+        "multivariate_gaussian", 245_760, "pooled_across_impacts", context_dim,
+    )
+    for context_dim in (32, 64, 96, 128)
 )
 
 
@@ -209,21 +222,26 @@ def _conditioning_data(events, multi, bank: dict, model_id: str):
 
 
 def _build_model(events, multi, data: dict, spec: RunSpec, trial_seed: int) -> NPEModel:
+    # Seed before constructing either the embedding or the flow.  Seeding only
+    # immediately before NPEModel would leave the embedding initialization on
+    # PyTorch's process-global startup stream and make a nominal trial seed
+    # irreproducible across fresh processes.
+    torch.manual_seed(trial_seed)
     definition = get_core_model(spec.model_id)
     dim = len(definition.parameter_names)
     if definition.scope == "multivariate":
         embedding = MultiEmbedding(
             events, multi, data["available"], subset="Train", pooling=spec.encoder,
+            d_out=spec.context_dim,
         )
     else:
         if spec.encoder != "hierarchical_mortality":
             raise ValueError("univariate runs require encoder=hierarchical_mortality")
         embedding = None
-    torch.manual_seed(trial_seed)
     return NPEModel(
         events, subset="Train", dim=dim,
         transform=ParamTransform(dim, _bounds(spec.model_id)),
-        embedding=embedding,
+        embedding=embedding, d_ctx=spec.context_dim,
     )
 
 
@@ -335,6 +353,7 @@ def run_npe(
         "scope": definition.scope,
         "error_distribution": definition.error_distribution,
         "encoder": spec.encoder,
+        "context_dim": spec.context_dim,
         "bank_size": spec.bank_size,
         "bank_fraction_of_abc": spec.bank_size / ABC_SIMULATION_BUDGET,
         **seeds,
@@ -411,6 +430,7 @@ def run_abc_reference(
         "scope": "multivariate",
         "error_distribution": "gaussian",
         "encoder": "not_applicable",
+        "context_dim": None,
         "bank_size": ABC_SIMULATION_BUDGET,
         "bank_fraction_of_abc": 1.0,
         "trial_seed": None,
@@ -451,13 +471,18 @@ def write_summary(output_root: str | Path, *, publish: bool = True) -> pd.DataFr
     if not rows:
         raise RuntimeError(f"no completed benchmark runs under {root}")
     frame = pd.DataFrame(rows)
+    if "context_dim" not in frame:
+        frame["context_dim"] = np.nan
+    legacy_npe = frame["context_dim"].isna() & frame["inference"].eq("NPE")
+    frame.loc[legacy_npe, "context_dim"] = 128
     abc = frame.loc[frame["model_id"] == "abc_smc"]
     if len(abc) == 1:
         reference = abc.iloc[0]
         for metric in _metric_columns():
             frame[f"{metric}_delta_vs_abc"] = frame[metric] - reference[metric]
     frame = frame.sort_values(
-        ["scope", "model_id", "encoder", "bank_size"], kind="stable",
+        ["scope", "model_id", "encoder", "bank_size", "context_dim"],
+        kind="stable",
     ).reset_index(drop=True)
     csv_path = root / "core_model_benchmark.csv"
     frame.to_csv(csv_path, index=False)
@@ -472,6 +497,13 @@ def write_summary(output_root: str | Path, *, publish: bool = True) -> pd.DataFr
             "column": "encoder",
             "direction": "not a metric",
             "definition": "Observation embedding/pooling architecture used by the fit.",
+        },
+        {
+            "column": "context_dim",
+            "direction": "architecture hyperparameter; compare empirically",
+            "definition": (
+                "Width of the pooled observation context passed to the posterior flow."
+            ),
         },
         {
             "column": "bank_size",
@@ -561,11 +593,17 @@ def plot_crps_summary(frame: pd.DataFrame, destination: str | Path) -> None:
         if len(abc) == 1 and pd.notna(abc.iloc[0].get(metric)):
             axis.axhline(abc.iloc[0][metric], color="black", linestyle="--",
                          linewidth=1.2, label="ABC-SMC")
-        for (model_id, encoder), group in npe.groupby(["model_id", "encoder"]):
+        group_columns = ["model_id", "encoder"]
+        if "context_dim" in npe and npe["context_dim"].nunique(dropna=True) > 1:
+            group_columns.append("context_dim")
+        for keys, group in npe.groupby(group_columns):
             valid = group.loc[group[metric].notna()].sort_values("bank_size")
             if valid.empty:
                 continue
+            model_id, encoder, *context = keys
             label = f"{model_id.replace('_', ' ')} | {encoder.replace('_', ' ')}"
+            if context:
+                label += f" | ctx={int(context[0])}"
             axis.plot(valid["bank_size"], valid[metric], marker="o", label=label)
         axis.set_title(metric.replace("_crps", "").replace("_", " "))
         axis.set_xlabel("simulation-bank size")

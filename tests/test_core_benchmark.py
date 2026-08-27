@@ -18,6 +18,39 @@ from oddrin_npe.benchmarks import multiseed
 
 
 class CoreBenchmarkSummaryTests(unittest.TestCase):
+    def test_model_seed_is_set_before_embedding_construction(self) -> None:
+        spec = core_models.RunSpec(
+            "multivariate_gaussian", 100, "pooled_across_impacts"
+        )
+        fake_embedding = torch.nn.Linear(2, 2)
+        fake_definition = mock.Mock(scope="multivariate", parameter_names=("x",))
+        data = {"available": object()}
+
+        def embedding_factory(*args, **kwargs):
+            return torch.nn.Linear(2, 2)
+
+        with (
+            mock.patch.object(core_models, "get_core_model", return_value=fake_definition),
+            mock.patch.object(
+                core_models, "MultiEmbedding", side_effect=embedding_factory,
+            ) as embedding_mock,
+            mock.patch.object(core_models, "ParamTransform", return_value=mock.Mock()),
+            mock.patch.object(
+                core_models, "NPEModel", return_value=fake_embedding,
+            ) as model_mock,
+            mock.patch.object(core_models, "_bounds", return_value={}),
+        ):
+            torch.manual_seed(999)
+            core_models._build_model([], [], data, spec, trial_seed=17)
+            after_first = torch.rand(4)
+            torch.manual_seed(12345)
+            core_models._build_model([], [], data, spec, trial_seed=17)
+            after_second = torch.rand(4)
+
+        torch.testing.assert_close(after_first, after_second)
+        self.assertEqual(embedding_mock.call_args.kwargs["d_out"], 128)
+        self.assertEqual(model_mock.call_args.kwargs["d_ctx"], 128)
+
     def test_clustered_bootstrap_preserves_polygon_groups(self) -> None:
         indices = torch.tensor([[0, 1], [0, 0], [1, 1]]).numpy()
         rows = _bootstrap_interval(

@@ -8,11 +8,12 @@ implementation fixed while varying only:
 - Gaussian versus Student-t latent errors;
 - mortality-only versus joint-impact conditioning;
 - pooled-across-impact versus per-impact polygon pooling for joint models;
-- simulation-bank size.
+- simulation-bank size;
+- the final pooled context width, in the dedicated bottleneck ablation.
 
 The exploratory seed-0 suite contains the two univariate models at 61,440
 simulations, both multivariate models and encoders at 61,440 and 245,760, and
-pooled multivariate Student-t at 524,288 simulations. The abandoned per-impact
+pooled multivariate Gaussian and Student-t at 524,288 simulations. The abandoned per-impact
 524,288 fit is deliberately absent: seed 0 already showed that its larger,
 separate impact encoders were inferior. The confirmatory matrix uses seeds 0,
 1, and 2 for univariate Gaussian/Student-t at 61,440, pooled multivariate
@@ -82,6 +83,24 @@ consolidate the completed roots and score the equal-weight predictive mixtures:
 python scripts/summarize_core_model_seeds.py
 python scripts/bootstrap_core_model_comparison.py
 ```
+
+To isolate whether a more compressed pooled representation helps, run the
+predeclared one-seed bottleneck sweep:
+
+```bash
+python scripts/benchmark_core_models.py \
+  --seed 0 \
+  --bottleneck-sweep \
+  --output-root outputs/benchmarks/gaussian_bottleneck_seed0 \
+  --sim-device cuda --train-device cuda \
+  --no-abc
+```
+
+This holds the Gaussian joint model, pooled encoder, 245,760-row bank,
+polygon/event feature widths, flow, optimizer, seeds, and evaluation fixed. It
+changes only the final context passed to the flow: 32, 64, 96, or 128. The
+`context_dim` column and nondefault `__ctx<width>` run suffix make the ablation
+explicit and safely resumable.
 
 ## Outputs
 
