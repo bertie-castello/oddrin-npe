@@ -1,0 +1,13 @@
+{
+  "totals_and_maximum": 159,
+  "totals_mean_maximum": 205,
+  "direct_counts": 546,
+  "evidence": {
+    "totals_and_maximum": "marginal_flow_rnpe.pt meta.dim=159",
+    "direct_counts": "marginal_flow_rnpe_direct_v2_cdf_white.pt meta.dim=546, n_retained_totals=47",
+    "totals_mean_maximum": "Draft-9 Table 5.1 recorded fitted dimension"
+  },
+  "nominal_training_events": 113,
+  "nominal_nonempty_training_polygons": 499,
+  "note": "Retained dimensions describe the historical fitted representations; the report duplicate count refers to full-event coverage, not simply the number of single-polygon event records."
+}

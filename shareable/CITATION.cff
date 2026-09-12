@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying MSc thesis when using this research software."
+type: software
+title: "ODDRIN NPE: Earthquake Impact Prediction"
+version: 1.0.0
+authors:
+  - family-names: Castello
+    given-names: Umberto
+preferred-citation:
+  type: thesis
+  title: "Neural Posterior Estimation for Earthquake Impact Prediction: Extensions to the ODDRIN Model"
+  authors:
+    - family-names: Castello
+      given-names: Umberto
+  institution:
+    name: University of Oxford
+  year: 2026
+  thesis-type: MSc in Statistical Science

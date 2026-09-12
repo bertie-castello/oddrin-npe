@@ -1,0 +1,126 @@
+impact,impact_label,event_index,event_id,event_name,split,observed,posterior_lower95,posterior_median,posterior_upper95,true_lower95,true_median,true_upper95,display_selected,display_rank
+mortality,Mortality,113,1,EQ20080203COD_1,Test,9.0,0.0,9.0,71.0,0.0,13.0,121.0,True,8
+mortality,Mortality,114,3,EQ20110720UZB_3,Test,5.0,0.0,7.0,55.0,0.0,6.0,74.0,True,6
+mortality,Mortality,115,5,EQ20130209COL_5,Test,1.0,0.0,0.0,3.0,0.0,0.0,4.0,True,2
+mortality,Mortality,116,8,EQ20130420CHN_8,Test,20.0,6.0,35.0,181.0,3.0,45.0,441.0,False,
+mortality,Mortality,117,9,EQ20130501IND_9,Test,0.0,0.0,0.0,1.0,0.0,0.0,1.0,True,1
+mortality,Mortality,118,17,EQ20131128IRN_17,Test,5.0,0.0,1.0,6.0,0.0,2.0,18.0,False,
+mortality,Mortality,119,18,EQ20140126GRC_18,Test,0.0,0.0,1.0,7.0,0.0,0.0,5.0,False,
+mortality,Mortality,120,20,EQ20140410NIC_20,Test,0.0,0.0,0.0,3.0,0.0,0.0,5.0,False,
+mortality,Mortality,121,23,EQ20140707GTM_23,Test,53.0,0.0,11.0,68.0,1.0,24.0,186.0,True,14
+mortality,Mortality,122,24,EQ20140801DZA_24,Test,238.0,2.0,25.0,217.0,1.0,26.0,236.0,True,20
+mortality,Mortality,123,25,EQ20140803CHN_25,Test,129.0,7.0,47.0,244.0,6.0,54.0,482.0,False,
+mortality,Mortality,124,26,EQ20140818IRN_26,Test,1.0,0.0,2.0,12.0,0.0,1.0,10.0,False,
+mortality,Mortality,125,34,EQ20151104TLS_34,Test,4.0,0.0,1.0,7.0,0.0,1.0,10.0,True,5
+mortality,Mortality,126,40,EQ20160518ECU_40,Test,25.0,0.0,6.0,73.0,0.0,6.0,51.0,False,
+mortality,Mortality,127,42,EQ20160814PER_42,Test,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,
+mortality,Mortality,128,46,EQ20161017CHN_46,Test,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,
+mortality,Mortality,129,47,EQ20161021JPN_47,Test,4.0,0.0,4.0,22.0,0.0,4.0,32.0,False,
+mortality,Mortality,130,50,EQ20161201PER_50,Test,0.0,0.0,0.0,1.0,0.0,0.0,1.0,False,
+mortality,Mortality,131,51,EQ20161207IDN_51,Test,1191.0,118.0,520.0,1873.0,44.0,431.0,2597.0,True,23
+mortality,Mortality,132,53,EQ20161219ECU_53,Test,9.0,0.0,4.0,36.0,0.0,7.0,50.0,False,
+mortality,Mortality,133,58,EQ20170408PHL_58,Test,1.0,0.0,1.0,10.0,0.0,1.0,15.0,False,
+mortality,Mortality,134,65,EQ20170706PHL_65,Test,15.0,2.0,29.0,183.0,4.0,53.0,386.0,False,
+mortality,Mortality,135,68,EQ20170919MEX_68,Test,3250.0,101.0,856.0,3439.0,70.0,973.0,5830.0,True,24
+mortality,Mortality,136,69,EQ20170924PHL_69,Test,1.0,0.0,3.0,21.0,0.0,6.0,40.0,False,
+mortality,Mortality,137,70,EQ20171112IRN_70,Test,170.0,33.0,237.0,1228.0,27.0,241.0,1546.0,True,18
+mortality,Mortality,138,74,EQ20171201IRN_74,Test,0.0,0.0,0.0,1.0,0.0,0.0,2.0,False,
+mortality,Mortality,139,78,EQ20180114PER_78,Test,6.0,0.0,1.0,6.0,0.0,2.0,17.0,True,7
+mortality,Mortality,140,82,EQ20180308MWI_82,Test,0.0,0.0,1.0,6.0,0.0,1.0,8.0,False,
+mortality,Mortality,141,84,EQ20180418IDN_84,Test,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,
+mortality,Mortality,142,86,EQ20180506SLV_86,Test,0.0,0.0,0.0,0.0,0.0,0.0,1.0,False,
+mortality,Mortality,143,88,EQ20180618JPN_88,Test,38.0,13.0,206.0,1346.0,15.0,206.0,1457.0,True,13
+mortality,Mortality,144,91,EQ20180822VUT_91,Test,0.0,0.0,0.0,1.0,0.0,0.0,2.0,False,
+mortality,Mortality,145,97,EQ20181006HTI_97,Test,4.0,0.0,0.0,6.0,0.0,1.0,10.0,False,
+mortality,Mortality,146,98,EQ20181125IRN_98,Test,0.0,0.0,0.0,1.0,0.0,0.0,2.0,False,
+mortality,Mortality,147,99,EQ20181130USA_99,Test,15.0,1.0,15.0,121.0,1.0,18.0,183.0,False,
+mortality,Mortality,148,103,EQ20190205AZE_103,Test,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,
+mortality,Mortality,149,108,EQ20190514PAN_108,Test,22.0,1.0,9.0,70.0,1.0,14.0,117.0,True,11
+mortality,Mortality,150,111,EQ20190617CHN_111,Test,273.0,16.0,102.0,540.0,9.0,105.0,639.0,True,21
+mortality,Mortality,151,112,EQ20190618JPN_112,Test,2.0,0.0,7.0,36.0,0.0,5.0,44.0,True,3
+mortality,Mortality,152,116,EQ20190709PHL_116,Test,0.0,0.0,0.0,1.0,0.0,0.0,4.0,False,
+mortality,Mortality,153,117,EQ20190713PHL_117,Test,17.0,0.0,1.0,8.0,0.0,2.0,13.0,True,10
+mortality,Mortality,154,123,EQ20190926IDN_123,Test,5.0,0.0,7.0,54.0,0.0,9.0,161.0,False,
+mortality,Mortality,155,124,EQ20191016PHL_124,Test,145.0,8.0,56.0,324.0,6.0,113.0,887.0,True,17
+mortality,Mortality,156,128,EQ20191111FRA_128,Test,0.0,0.0,0.0,4.0,0.0,0.0,1.0,False,
+mortality,Mortality,157,131,EQ20191121LAO_131,Test,3.0,0.0,1.0,8.0,0.0,0.0,5.0,True,4
+mortality,Mortality,158,133,EQ20191126ALB_133,Test,67.0,87.0,384.0,2338.0,54.0,416.0,2385.0,True,15
+mortality,Mortality,159,138,EQ20200119CHN_138,Test,14.0,0.0,2.0,12.0,0.0,2.0,29.0,True,9
+mortality,Mortality,160,139,EQ20200124TUR_139,Test,198.0,20.0,115.0,668.0,15.0,144.0,808.0,True,19
+mortality,Mortality,161,140,EQ20200128CUB_140,Test,0.0,0.0,0.0,4.0,0.0,0.0,5.0,False,
+mortality,Mortality,162,146,EQ20200807DZA_146,Test,0.0,0.0,0.0,3.0,0.0,0.0,7.0,False,
+mortality,Mortality,163,150,EQ20201030TUR_150,Test,53.0,7.0,64.0,414.0,8.0,103.0,1152.0,False,
+mortality,Mortality,164,153,EQ20210118ARG_153,Test,7.0,0.0,7.0,41.0,0.0,8.0,127.0,False,
+mortality,Mortality,165,156,EQ20210217IRN_156,Test,0.0,0.0,0.0,5.0,0.0,0.0,7.0,False,
+mortality,Mortality,166,160,EQ20210418IRN_160,Test,28.0,10.0,54.0,279.0,8.0,60.0,349.0,True,12
+mortality,Mortality,167,164,EQ20210814HTI_164,Test,880.0,80.0,573.0,2227.0,84.0,705.0,3889.0,True,22
+mortality,Mortality,168,167,EQ20220727PHL_167,Test,126.0,13.0,101.0,673.0,14.0,178.0,1115.0,True,16
+mortality,Mortality,169,169,EQ20230206TUR_169,Test,28593.0,5707.0,15419.0,52554.0,2913.0,16174.0,71212.0,True,25
+displacement,Displacement,113,1,EQ20080203COD_1,Test,27628.0,1062.0,22793.0,108052.0,1417.0,27206.0,240673.0,False,
+displacement,Displacement,115,5,EQ20130209COL_5,Test,93830.0,0.0,11.0,8057.0,0.0,37.0,38224.0,False,
+displacement,Displacement,116,8,EQ20130420CHN_8,Test,13398.0,9167.0,93336.0,557571.0,3712.0,91400.0,707821.0,False,
+displacement,Displacement,117,9,EQ20130501IND_9,Test,2.0,0.0,19.0,2107.0,0.0,52.0,6756.0,True,2
+displacement,Displacement,118,17,EQ20131128IRN_17,Test,32073.0,21.0,4038.0,53335.0,39.0,4311.0,64553.0,False,
+displacement,Displacement,119,18,EQ20140126GRC_18,Test,13033.0,57.0,2163.0,15351.0,4.0,1239.0,14655.0,True,12
+displacement,Displacement,120,20,EQ20140410NIC_20,Test,0.0,0.0,116.0,17804.0,0.0,351.0,52172.0,True,1
+displacement,Displacement,121,23,EQ20140707GTM_23,Test,61862.0,503.0,31407.0,309699.0,227.0,47059.0,835692.0,True,16
+displacement,Displacement,122,24,EQ20140801DZA_24,Test,1409763.0,1335.0,89725.0,860100.0,290.0,58958.0,1045867.0,True,24
+displacement,Displacement,123,25,EQ20140803CHN_25,Test,134963.0,10677.0,93645.0,372986.0,6991.0,98138.0,554812.0,True,18
+displacement,Displacement,124,26,EQ20140818IRN_26,Test,2942.0,254.0,6424.0,22768.0,56.0,2282.0,16447.0,False,
+displacement,Displacement,126,40,EQ20160518ECU_40,Test,45779.0,346.0,14180.0,287411.0,107.0,19656.0,249519.0,False,
+displacement,Displacement,128,46,EQ20161017CHN_46,Test,24.0,0.0,0.0,29.0,0.0,0.0,85.0,True,4
+displacement,Displacement,130,50,EQ20161201PER_50,Test,5.0,0.0,14.0,984.0,0.0,22.0,1625.0,True,3
+displacement,Displacement,131,51,EQ20161207IDN_51,Test,310828.0,96021.0,301458.0,610986.0,58300.0,251518.0,619390.0,True,20
+displacement,Displacement,132,53,EQ20161219ECU_53,Test,52027.0,27.0,12252.0,115172.0,419.0,22146.0,144866.0,False,
+displacement,Displacement,133,58,EQ20170408PHL_58,Test,434.0,5.0,922.0,61004.0,1.0,1153.0,132734.0,True,8
+displacement,Displacement,134,65,EQ20170706PHL_65,Test,7215.0,3868.0,91534.0,354490.0,5882.0,110579.0,418409.0,False,
+displacement,Displacement,135,68,EQ20170919MEX_68,Test,11002023.0,85280.0,2438422.0,12474812.0,49915.0,2419031.0,13569931.0,False,
+displacement,Displacement,136,69,EQ20170924PHL_69,Test,6666.0,290.0,12219.0,112227.0,192.0,15319.0,144942.0,False,
+displacement,Displacement,137,70,EQ20171112IRN_70,Test,576531.0,62078.0,395743.0,1980856.0,28730.0,329612.0,2412319.0,True,21
+displacement,Displacement,138,74,EQ20171201IRN_74,Test,315.0,1.0,133.0,1551.0,0.0,101.0,5202.0,True,7
+displacement,Displacement,139,78,EQ20180114PER_78,Test,2929.0,89.0,3430.0,31824.0,40.0,5322.0,48711.0,False,
+displacement,Displacement,141,84,EQ20180418IDN_84,Test,0.0,0.0,0.0,2.0,0.0,0.0,52.0,False,
+displacement,Displacement,142,86,EQ20180506SLV_86,Test,322.0,0.0,7.0,801.0,0.0,30.0,3234.0,False,
+displacement,Displacement,143,88,EQ20180618JPN_88,Test,49573.0,14534.0,613429.0,3236190.0,4708.0,505040.0,3653440.0,False,
+displacement,Displacement,144,91,EQ20180822VUT_91,Test,6169.0,0.0,98.0,2009.0,1.0,270.0,4092.0,True,11
+displacement,Displacement,145,97,EQ20181006HTI_97,Test,2340.0,0.0,706.0,21825.0,1.0,1384.0,87090.0,True,9
+displacement,Displacement,146,98,EQ20181125IRN_98,Test,2.0,0.0,24.0,3484.0,0.0,51.0,4709.0,False,
+displacement,Displacement,147,99,EQ20181130USA_99,Test,99195.0,1997.0,56813.0,260116.0,1989.0,58212.0,284770.0,True,17
+displacement,Displacement,148,103,EQ20190205AZE_103,Test,0.0,0.0,9.0,482.0,0.0,9.0,415.0,False,
+displacement,Displacement,149,108,EQ20190514PAN_108,Test,21715.0,993.0,31794.0,138371.0,869.0,38829.0,202276.0,False,
+displacement,Displacement,150,111,EQ20190617CHN_111,Test,189348.0,26510.0,217308.0,708969.0,8298.0,136195.0,689025.0,True,19
+displacement,Displacement,151,112,EQ20190618JPN_112,Test,46572.0,687.0,24074.0,214772.0,161.0,11583.0,125465.0,False,
+displacement,Displacement,152,116,EQ20190709PHL_116,Test,184.0,0.0,67.0,9693.0,1.0,294.0,13483.0,True,6
+displacement,Displacement,153,117,EQ20190713PHL_117,Test,18635.0,13.0,1908.0,40386.0,16.0,4483.0,48198.0,True,13
+displacement,Displacement,154,123,EQ20190926IDN_123,Test,42926.0,288.0,20471.0,202904.0,116.0,21498.0,328839.0,True,15
+displacement,Displacement,155,124,EQ20191016PHL_124,Test,91241.0,4414.0,230677.0,1320110.0,4289.0,237337.0,2099802.0,False,
+displacement,Displacement,156,128,EQ20191111FRA_128,Test,0.0,0.0,303.0,11513.0,0.0,76.0,5633.0,False,
+displacement,Displacement,157,131,EQ20191121LAO_131,Test,3371.0,32.0,3078.0,28167.0,6.0,1074.0,21819.0,True,10
+displacement,Displacement,158,133,EQ20191126ALB_133,Test,852381.0,88052.0,607644.0,1240623.0,92850.0,523014.0,1452114.0,True,22
+displacement,Displacement,159,138,EQ20200119CHN_138,Test,49546.0,60.0,5599.0,41334.0,184.0,6408.0,50646.0,False,
+displacement,Displacement,160,139,EQ20200124TUR_139,Test,201409.0,34664.0,217148.0,980973.0,18000.0,173162.0,1243607.0,False,
+displacement,Displacement,162,146,EQ20200807DZA_146,Test,83.0,2.0,732.0,20035.0,1.0,1286.0,29322.0,True,5
+displacement,Displacement,163,150,EQ20201030TUR_150,Test,28425.0,4144.0,240560.0,1642625.0,5497.0,250880.0,2115826.0,True,14
+displacement,Displacement,164,153,EQ20210118ARG_153,Test,54808.0,120.0,24094.0,328568.0,40.0,16902.0,289622.0,False,
+displacement,Displacement,165,156,EQ20210217IRN_156,Test,2822.0,35.0,1719.0,14420.0,15.0,1409.0,24913.0,False,
+displacement,Displacement,166,160,EQ20210418IRN_160,Test,26331.0,11725.0,50707.0,94089.0,12403.0,53759.0,94878.0,False,
+displacement,Displacement,167,164,EQ20210814HTI_164,Test,1148977.0,168396.0,734153.0,1430146.0,96953.0,770937.0,1596744.0,True,23
+displacement,Displacement,168,167,EQ20220727PHL_167,Test,55800.0,26394.0,241926.0,1007174.0,16511.0,249792.0,1353766.0,False,
+displacement,Displacement,169,169,EQ20230206TUR_169,Test,13440349.0,2932940.0,6408418.0,18974872.0,1564081.0,6413695.0,18605560.0,True,25
+buildDam,Building damage,117,9,EQ20130501IND_9,Test,7.0,0.0,2.0,4230.0,0.0,6.0,201.0,False,
+buildDam,Building damage,127,42,EQ20160814PER_42,Test,0.0,0.0,0.0,164.0,0.0,0.0,45.0,True,1
+buildDam,Building damage,129,47,EQ20161021JPN_47,Test,1329.0,1.0,2295.0,32208.0,12.0,1839.0,21432.0,True,4
+buildDam,Building damage,132,53,EQ20161219ECU_53,Test,7396.0,2.0,1431.0,28435.0,54.0,2204.0,13267.0,True,6
+buildDam,Building damage,133,58,EQ20170408PHL_58,Test,45.0,0.0,129.0,55998.0,0.0,121.0,5484.0,True,3
+buildDam,Building damage,134,65,EQ20170706PHL_65,Test,1530.0,12.0,9571.0,128994.0,575.0,10185.0,54156.0,False,
+buildDam,Building damage,136,69,EQ20170924PHL_69,Test,1668.0,1.0,1112.0,41460.0,18.0,1530.0,15861.0,False,
+buildDam,Building damage,141,84,EQ20180418IDN_84,Test,0.0,0.0,0.0,15.0,0.0,0.0,1.0,False,
+buildDam,Building damage,142,86,EQ20180506SLV_86,Test,8.0,0.0,0.0,444.0,0.0,1.0,59.0,True,2
+buildDam,Building damage,143,88,EQ20180618JPN_88,Test,15602.0,448.0,62750.0,869441.0,1748.0,48969.0,405767.0,False,
+buildDam,Building damage,148,103,EQ20190205AZE_103,Test,0.0,0.0,1.0,113.0,0.0,0.0,27.0,False,
+buildDam,Building damage,153,117,EQ20190713PHL_117,Test,2280.0,0.0,240.0,13940.0,2.0,333.0,5346.0,True,5
+buildDam,Building damage,155,124,EQ20191016PHL_124,Test,13351.0,80.0,27356.0,381545.0,525.0,30936.0,206176.0,True,7
+buildDam,Building damage,156,128,EQ20191111FRA_128,Test,0.0,0.0,87.0,14136.0,0.0,10.0,636.0,False,
+buildDam,Building damage,157,131,EQ20191121LAO_131,Test,76.0,0.0,254.0,7131.0,0.0,55.0,1791.0,False,
+buildDam,Building damage,160,139,EQ20200124TUR_139,Test,81609.0,1033.0,33925.0,397988.0,3887.0,30865.0,123810.0,True,8
+buildDam,Building damage,162,146,EQ20200807DZA_146,Test,42.0,0.0,104.0,5662.0,0.0,94.0,2565.0,False,

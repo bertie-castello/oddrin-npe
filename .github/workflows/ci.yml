@@ -1,46 +1,55 @@
-name: CI
-
+name: Reproduce thesis
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 concurrency:
-  group: ci-${{ github.ref }}
+  group: thesis-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  source-and-cpu-tests:
+  validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-
+      - name: Locate standalone project
+        run: |
+          if [ -f shareable/pyproject.toml ]; then
+            echo "PROJECT_DIR=shareable" >> "$GITHUB_ENV"
+          else
+            echo "PROJECT_DIR=." >> "$GITHUB_ENV"
+          fi
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-          cache: pip
-
-      - name: Install package and test dependencies
+          python-version: '3.13'
+      - name: Install Python dependencies
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m pip install -e '.[test]'
+      - name: Verify all supplied assets
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m tools.verify_assets
+      - name: Train, sample and score synthetic test models
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m pytest -q
+      - name: Recompute numerical report tables
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m evaluation.report_tables
+      - name: Install diagram typesetting dependencies
         run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements-dev.txt
-          python -m pip install -e . --no-deps
-
-      - name: Validate source-only checkout
-        run: python scripts/check_project.py --source-only
-
-      - name: Compile public and compatibility modules
-        run: python -m compileall -q src scripts legacy tests
-
-      - name: Verify every registered recipe and implementation
-        run: python scripts/verify_models.py
-
-      - name: Exercise public CLI and runners
-        run: |
-          oddrin-npe list models
-          python scripts/core_models/run_univariate_gaussian.py --device cpu --dry-run
-          python scripts/core_models/run_multivariate_student_t.py --device cuda --dry-run
-          python scripts/alternative_strategies/run_rnpe.py --device cpu --dry-run
-
-      - name: Run source-only package-contract tests
-        run: pytest -q tests/test_public_package.py
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-pictures texlive-fonts-recommended
+      - name: Reproduce every report figure
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: python -m plots.reproduce
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reproduced-report
+          path: |
+            ${{ env.PROJECT_DIR }}/figures/*.pdf
+            ${{ env.PROJECT_DIR }}/tables/*.csv
+            ${{ env.PROJECT_DIR }}/tables/*.tex

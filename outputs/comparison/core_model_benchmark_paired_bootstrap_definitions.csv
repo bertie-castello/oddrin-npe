@@ -1,6 +1,0 @@
-column,direction,definition
-delta_vs_abc,negative favors NPE,NPE seed-ensemble CRPS minus joint ABC-SMC CRPS.
-delta_lower95,negative favors NPE,2.5th percentile of the paired held-out-event bootstrap delta.
-delta_upper95,negative favors NPE,97.5th percentile of the paired held-out-event bootstrap delta.
-bootstrap_fraction_npe_better,closer to one favors NPE,"Fraction of paired bootstrap resamples with CRPS delta below zero; descriptive, not a posterior probability."
-cluster_unit,not a metric,Events are resampled as clusters; every selected polygon for a sampled event is retained.

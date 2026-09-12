@@ -1,0 +1,47 @@
+{
+  "schema": "rnpe-mcmc-convergence-figure-v2",
+  "status": "invalid_for_scientific_inference_nonconverged",
+  "source_run": "phase6_rnpe_direct_v7_l48_evidence_event_micro",
+  "source_trace": "results/robustness/rnpe_latent_traces.pt",
+  "source_trace_sha256": "30f5fac40cd7ef7e09e78a622c9b9043be39a570cf816fff996571286ddff9ba",
+  "source_diagnostics": "results/robustness/rnpe_diagnostics.json",
+  "source_diagnostics_sha256": "a3fb2a9fc165740bfd46e06bb4343d7cde6fea6796cf8c658fa024d64b9c9534",
+  "figure_pdf": "figures/rnpe_mcmc_convergence.pdf",
+  "figure_png": "figures/rnpe_mcmc_convergence.png",
+  "coordinate_table": "tables/rnpe/coordinate_diagnostics.csv",
+  "caption": "tables/rnpe/caption.txt",
+  "release_gates": {
+    "split_rhat_strictly_below": 1.01,
+    "ess_strictly_above": 400.0,
+    "divergences_equal": 0
+  },
+  "run_diagnostics": {
+    "chains": 32,
+    "retained_draws_per_chain": 300,
+    "clean_rhat_max": 1.2622746709842192,
+    "clean_ess_min": 100.90009656445775,
+    "responsibility_rhat_max": 1.235958454605752,
+    "responsibility_ess_min": 78.34912493339296,
+    "log_target_rhat": 1.0508938505276704,
+    "log_target_ess": 637.677977483505,
+    "mean_hmc_acceptance": 0.9262372255325317,
+    "divergences": 0,
+    "converged": false
+  },
+  "figure_summary": {
+    "clean_coordinates": 546,
+    "active_responsibility_coordinates": 100,
+    "clean_rhat_failures": 491,
+    "responsibility_rhat_failures": 85,
+    "clean_ess_failures": 71,
+    "responsibility_ess_failures": 23,
+    "trace_coordinate": "polygon:EQ20160824ITA_43[0]",
+    "trace_coordinate_display": "Italy, 24 Aug 2016, polygon 1",
+    "trace_coordinate_global_index": 112,
+    "low_responsibility_chain_one_based": 30,
+    "high_responsibility_chain_one_based": 31,
+    "low_responsibility_chain_mean": 0.012610686011612415,
+    "high_responsibility_chain_mean": 0.805359423160553,
+    "median_hard_responsibility_switches": 6
+  }
+}

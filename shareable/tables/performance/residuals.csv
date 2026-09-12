@@ -1,0 +1,115 @@
+schema,method,event_position,event_id,event_name,observed_count,observed_log_count_plus_10,predictive_median_log_count_plus_10,signed_residual,residual_definition
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,113,1,EQ20080203COD_1,30,3.6888794898986816,3.1354942321777344,0.5533852577209473,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,114,3,EQ20110720UZB_3,14,3.178053855895996,2.5649492740631104,0.6131045818328857,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,115,5,EQ20130209COL_5,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,116,8,EQ20130420CHN_8,198,5.337538242340088,4.158883094787598,1.1786551475524902,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,117,9,EQ20130501IND_9,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,118,17,EQ20131128IRN_17,8,2.890371799468994,2.3025851249694824,0.5877866744995117,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,119,18,EQ20140126GRC_18,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,120,20,EQ20140410NIC_20,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,121,23,EQ20140707GTM_23,5,2.70805025100708,2.944438934326172,-0.2363886833190918,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,122,24,EQ20140801DZA_24,6,2.7725887298583984,2.397895336151123,0.3746933937072754,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,123,25,EQ20140803CHN_25,731,6.608000755310059,4.762174129486084,1.8458266258239746,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,124,26,EQ20140818IRN_26,0,2.3025851249694824,2.4849066734313965,-0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,125,34,EQ20151104TLS_34,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,126,40,EQ20160518ECU_40,1,2.397895336151123,2.4849066734313965,-0.08701133728027344,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,127,42,EQ20160814PER_42,9,2.944438934326172,2.3025851249694824,0.6418538093566895,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,128,46,EQ20161017CHN_46,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,129,47,EQ20161021JPN_47,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,130,50,EQ20161201PER_50,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,131,51,EQ20161207IDN_51,104,4.736198425292969,4.795790672302246,-0.059592247009277344,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,132,53,EQ20161219ECU_53,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,133,58,EQ20170408PHL_58,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,134,65,EQ20170706PHL_65,4,2.6390573978424072,3.1132683753967285,-0.4742109775543213,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,135,68,EQ20170919MEX_68,369,5.937536239624023,5.937536239624023,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,136,69,EQ20170924PHL_69,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,137,70,EQ20171112IRN_70,630,6.46146821975708,6.294342756271362,0.16712546348571777,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,138,74,EQ20171201IRN_74,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,139,78,EQ20180114PER_78,2,2.4849066734313965,2.397895336151123,0.08701133728027344,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,140,82,EQ20180308MWI_82,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,141,84,EQ20180418IDN_84,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,142,86,EQ20180506SLV_86,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,143,88,EQ20180618JPN_88,5,2.70805025100708,2.944438934326172,-0.2363886833190918,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,144,91,EQ20180822VUT_91,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,145,97,EQ20181006HTI_97,18,3.332204580307007,2.3025851249694824,1.0296194553375244,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,146,98,EQ20181125IRN_98,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,147,99,EQ20181130USA_99,0,2.3025851249694824,2.7725887298583984,-0.470003604888916,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,148,103,EQ20190205AZE_103,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,149,108,EQ20190514PAN_108,0,2.3025851249694824,3.2188758850097656,-0.9162907600402832,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,150,111,EQ20190617CHN_111,13,3.1354942321777344,4.143134593963623,-1.0076403617858887,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,151,112,EQ20190618JPN_112,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,152,116,EQ20190709PHL_116,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,153,117,EQ20190713PHL_117,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,154,123,EQ20190926IDN_123,41,3.931825637817383,2.6390573978424072,1.2927682399749756,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,155,124,EQ20191016PHL_124,7,2.8332133293151855,3.8501477241516113,-1.0169343948364258,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,156,128,EQ20191111FRA_128,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,157,131,EQ20191121LAO_131,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,158,133,EQ20191126ALB_133,51,4.110873699188232,4.127134323120117,-0.016260623931884766,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,159,138,EQ20200119CHN_138,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,160,139,EQ20200124TUR_139,44,3.9889841079711914,5.435900688171387,-1.4469165802001953,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,161,140,EQ20200128CUB_140,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,162,146,EQ20200807DZA_146,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,163,150,EQ20201030TUR_150,118,4.852030277252197,3.5553481578826904,1.2966821193695068,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,164,153,EQ20210118ARG_153,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,165,156,EQ20210217IRN_156,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,166,160,EQ20210418IRN_160,0,2.3025851249694824,2.890371799468994,-0.5877866744995117,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,167,164,EQ20210814HTI_164,2577,7.8582539558410645,7.15851354598999,0.6997404098510742,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,168,167,EQ20220727PHL_167,11,3.044522523880005,4.955827236175537,-1.9113047122955322,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,Multivariate Gaussian NPE,169,169,EQ20230206TUR_169,58875,10.983341217041016,9.308147430419922,1.6751937866210938,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,113,1,EQ20080203COD_1,30,3.6888794898986816,3.367295742034912,0.32158374786376953,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,114,3,EQ20110720UZB_3,14,3.178053855895996,2.4849066734313965,0.6931471824645996,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,115,5,EQ20130209COL_5,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,116,8,EQ20130420CHN_8,198,5.337538242340088,3.4965076446533203,1.8410305976867676,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,117,9,EQ20130501IND_9,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,118,17,EQ20131128IRN_17,8,2.890371799468994,2.3025851249694824,0.5877866744995117,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,119,18,EQ20140126GRC_18,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,120,20,EQ20140410NIC_20,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,121,23,EQ20140707GTM_23,5,2.70805025100708,2.7725887298583984,-0.06453847885131836,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,122,24,EQ20140801DZA_24,6,2.7725887298583984,2.397895336151123,0.3746933937072754,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,123,25,EQ20140803CHN_25,731,6.608000755310059,4.016342401504517,2.591658353805542,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,124,26,EQ20140818IRN_26,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,125,34,EQ20151104TLS_34,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,126,40,EQ20160518ECU_40,1,2.397895336151123,2.397895336151123,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,127,42,EQ20160814PER_42,9,2.944438934326172,2.3025851249694824,0.6418538093566895,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,128,46,EQ20161017CHN_46,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,129,47,EQ20161021JPN_47,0,2.3025851249694824,2.397895336151123,-0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,130,50,EQ20161201PER_50,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,131,51,EQ20161207IDN_51,104,4.736198425292969,4.158883094787598,0.5773153305053711,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,132,53,EQ20161219ECU_53,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,133,58,EQ20170408PHL_58,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,134,65,EQ20170706PHL_65,4,2.6390573978424072,2.890371799468994,-0.2513144016265869,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,135,68,EQ20170919MEX_68,369,5.937536239624023,5.310736894607544,0.6267993450164795,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,136,69,EQ20170924PHL_69,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,137,70,EQ20171112IRN_70,630,6.46146821975708,5.23377537727356,1.2276928424835205,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,138,74,EQ20171201IRN_74,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,139,78,EQ20180114PER_78,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,140,82,EQ20180308MWI_82,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,141,84,EQ20180418IDN_84,3,2.5649492740631104,2.3025851249694824,0.26236414909362793,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,142,86,EQ20180506SLV_86,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,143,88,EQ20180618JPN_88,5,2.70805025100708,2.8332133293151855,-0.12516307830810547,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,144,91,EQ20180822VUT_91,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,145,97,EQ20181006HTI_97,18,3.332204580307007,2.397895336151123,0.9343092441558838,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,146,98,EQ20181125IRN_98,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,147,99,EQ20181130USA_99,0,2.3025851249694824,2.4849066734313965,-0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,148,103,EQ20190205AZE_103,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,149,108,EQ20190514PAN_108,0,2.3025851249694824,2.7725887298583984,-0.470003604888916,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,150,111,EQ20190617CHN_111,13,3.1354942321777344,3.465735912322998,-0.33024168014526367,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,151,112,EQ20190618JPN_112,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,152,116,EQ20190709PHL_116,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,153,117,EQ20190713PHL_117,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,154,123,EQ20190926IDN_123,41,3.931825637817383,2.5649492740631104,1.3668763637542725,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,155,124,EQ20191016PHL_124,7,2.8332133293151855,3.5553481578826904,-0.7221348285675049,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,156,128,EQ20191111FRA_128,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,157,131,EQ20191121LAO_131,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,158,133,EQ20191126ALB_133,51,4.110873699188232,3.526360511779785,0.5845131874084473,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,159,138,EQ20200119CHN_138,1,2.397895336151123,2.3025851249694824,0.09531021118164062,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,160,139,EQ20200124TUR_139,44,3.9889841079711914,4.337269306182861,-0.3482851982116699,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,161,140,EQ20200128CUB_140,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,162,146,EQ20200807DZA_146,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,163,150,EQ20201030TUR_150,118,4.852030277252197,2.995732307434082,1.8562979698181152,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,164,153,EQ20210118ARG_153,0,2.3025851249694824,2.3025851249694824,0.0,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,165,156,EQ20210217IRN_156,2,2.4849066734313965,2.3025851249694824,0.18232154846191406,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,166,160,EQ20210418IRN_160,0,2.3025851249694824,2.7725887298583984,-0.470003604888916,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,167,164,EQ20210814HTI_164,2577,7.8582539558410645,6.519881963729858,1.338371992111206,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,168,167,EQ20220727PHL_167,11,3.044522523880005,3.9889841079711914,-0.9444615840911865,observed minus predictive median
+real-data-multivariate-gaussian-245k-v1,ABC-SMC,169,169,EQ20230206TUR_169,58875,10.983341217041016,8.11087703704834,2.872464179992676,observed minus predictive median

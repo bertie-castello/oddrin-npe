@@ -1,0 +1,405 @@
+schema,level,method,predictive_quantile,empirical_cdf,ci95_low,ci95_high,pit_seed,bootstrap_resamples,cluster_unit
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.0,0.0,0.0,0.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.01,0.017543859649122806,0.0,0.05263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.02,0.017543859649122806,0.0,0.05263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.03,0.017543859649122806,0.0,0.05263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.04,0.03508771929824561,0.0,0.08771929824561403,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.05,0.05263157894736842,0.0,0.12280701754385964,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.06,0.07017543859649122,0.017543859649122806,0.14035087719298245,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.07,0.07017543859649122,0.017543859649122806,0.14035087719298245,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.08,0.07017543859649122,0.017543859649122806,0.14035087719298245,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.09,0.07017543859649122,0.017543859649122806,0.14035087719298245,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.1,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.11,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.12,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.13,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.14,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.15,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.16,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.17,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.18,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.19,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.2,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.21,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.22,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.23,0.17543859649122806,0.08771929824561403,0.2807017543859649,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.24,0.17543859649122806,0.08771929824561403,0.2807017543859649,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.25,0.17543859649122806,0.08771929824561403,0.2807017543859649,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.26,0.17543859649122806,0.08771929824561403,0.2807017543859649,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.27,0.19298245614035087,0.08771929824561403,0.2982456140350877,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.28,0.21052631578947367,0.10526315789473684,0.3157894736842105,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.29,0.24561403508771928,0.14035087719298245,0.3684210526315789,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.3,0.24561403508771928,0.14035087719298245,0.3684210526315789,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.31,0.2631578947368421,0.15789473684210525,0.38596491228070173,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.32,0.2807017543859649,0.17543859649122806,0.40350877192982454,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.33,0.2807017543859649,0.17543859649122806,0.40350877192982454,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.34,0.2807017543859649,0.17543859649122806,0.40350877192982454,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.35000000000000003,0.2807017543859649,0.17543859649122806,0.40350877192982454,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.36,0.2982456140350877,0.19298245614035087,0.42105263157894735,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.37,0.3157894736842105,0.19298245614035087,0.43859649122807015,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.38,0.3157894736842105,0.19298245614035087,0.43859649122807015,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.39,0.3333333333333333,0.21052631578947367,0.45614035087719296,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.4,0.3508771929824561,0.22807017543859648,0.47368421052631576,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.41000000000000003,0.3684210526315789,0.24561403508771928,0.49122807017543857,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.42,0.40350877192982454,0.2807017543859649,0.5263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.43,0.40350877192982454,0.2807017543859649,0.5263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.44,0.40350877192982454,0.2807017543859649,0.5263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.45,0.42105263157894735,0.2982456140350877,0.543859649122807,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.46,0.47368421052631576,0.3508771929824561,0.5964912280701754,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.47000000000000003,0.49122807017543857,0.3684210526315789,0.6140350877192983,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.48,0.49122807017543857,0.3684210526315789,0.6140350877192983,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.49,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.5,0.5614035087719298,0.43859649122807015,0.6842105263157895,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.51,0.5614035087719298,0.43859649122807015,0.6842105263157895,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.52,0.5789473684210527,0.45614035087719296,0.7017543859649122,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.53,0.5789473684210527,0.45614035087719296,0.7017543859649122,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.54,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.55,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.56,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.5700000000000001,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.58,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.59,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.6,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.61,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.62,0.631578947368421,0.5087719298245614,0.7543859649122807,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.63,0.631578947368421,0.5087719298245614,0.7543859649122807,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.64,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.65,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.66,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.67,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.68,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.6900000000000001,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.7000000000000001,0.6842105263157895,0.5614035087719298,0.8070175438596491,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.71,0.6842105263157895,0.5614035087719298,0.8070175438596491,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.72,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.73,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.74,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.75,0.7368421052631579,0.6140350877192983,0.8421052631578947,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.76,0.7368421052631579,0.6140350877192983,0.8421052631578947,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.77,0.7543859649122807,0.631578947368421,0.8596491228070176,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.78,0.7543859649122807,0.631578947368421,0.8596491228070176,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.79,0.7894736842105263,0.6842105263157895,0.8947368421052632,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.8,0.7894736842105263,0.6842105263157895,0.8947368421052632,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.81,0.8070175438596491,0.7017543859649122,0.8947368421052632,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.8200000000000001,0.8421052631578947,0.7368421052631579,0.9298245614035088,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.8300000000000001,0.8771929824561403,0.7894736842105263,0.9473684210526315,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.84,0.8947368421052632,0.8070175438596491,0.9649122807017544,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.85,0.9122807017543859,0.8245614035087719,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.86,0.9122807017543859,0.8245614035087719,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.87,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.88,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.89,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.9,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.91,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.92,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.93,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.9400000000000001,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.9500000000000001,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.96,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.97,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.98,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,0.99,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,1.0,1.0,1.0,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.0,0.0,0.0,0.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.01,0.012089810017271158,0.005089058524173028,0.019704433497536946,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.02,0.024179620034542316,0.014084507042253521,0.0326530612244898,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.03,0.037996545768566495,0.026935703185703184,0.047058823529411764,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.04,0.0535405872193437,0.04,0.06306348092062374,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.05,0.06390328151986183,0.046296296296296294,0.07412617554858932,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.06,0.07253886010362694,0.053475515420576464,0.08261617900172118,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.07,0.08290155440414508,0.06521637924054732,0.0988238714090287,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.08,0.09499136442141623,0.07233914380927967,0.10891089108910891,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.09,0.10535405872193437,0.07971014492753623,0.12132391397981783,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.1,0.11398963730569948,0.08498537280823566,0.1345566832133482,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.11,0.1226252158894646,0.08936170212765958,0.14302564585276517,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.12,0.13126079447322972,0.09580633604585702,0.15384615384615385,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.13,0.14507772020725387,0.10067114093959731,0.16526164739252222,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.14,0.16062176165803108,0.1189799422497108,0.1837947204243169,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.15,0.16753022452504318,0.12878706593835348,0.1873015873015873,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.16,0.17616580310880828,0.1364627821842587,0.19559228650137742,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.17,0.18825561312607944,0.14673860584186674,0.2111618560467665,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.18,0.19689119170984457,0.15789168396629624,0.2222222222222222,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.19,0.20552677029360966,0.1683746302327666,0.2344334975369457,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.2,0.2141623488773748,0.17897652511961723,0.2418774028318252,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.21,0.22625215889464595,0.18577044506173596,0.25109194351999686,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.22,0.22797927461139897,0.18874148866710194,0.25333333333333335,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.23,0.23661485319516407,0.19711503623188406,0.2570624800127918,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.24,0.24870466321243523,0.20138772371364655,0.2710474267051768,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.25,0.2538860103626943,0.21067858816179916,0.273894502076865,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.26,0.2694300518134715,0.2289156626506024,0.29110527103923334,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.27,0.2849740932642487,0.24844671666861987,0.3046684899626076,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.28,0.29533678756476683,0.25781163194444445,0.31742738589211617,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.29,0.3126079447322971,0.2669902912621359,0.33458189011855477,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.3,0.31951640759930916,0.2697361596418432,0.3405643842937533,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.31,0.3333333333333333,0.2764970181621036,0.358187288073124,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.32,0.3471502590673575,0.29372814604880565,0.3723685198356251,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.33,0.3488773747841105,0.29376854599406527,0.37511805110989815,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.34,0.3609671848013817,0.30459521536809453,0.38758044746363435,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.35000000000000003,0.37305699481865284,0.3146067415730337,0.4013931508785935,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.36,0.38169257340241797,0.31543624161073824,0.4110241051156948,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.37,0.3955094991364421,0.329764070210986,0.422131640923085,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.38,0.40414507772020725,0.3333333333333333,0.43355510768301464,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.39,0.41450777202072536,0.33986769465067584,0.4459168605691784,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.4,0.4231433506044905,0.35294117647058826,0.45390938307692913,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.41000000000000003,0.43523316062176165,0.3649979838709677,0.46496815286624205,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.42,0.4438687392055268,0.37735849056603776,0.4704643426691917,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.43,0.4542314335060449,0.394576724619999,0.48133339882121806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.44,0.4680483592400691,0.41509433962264153,0.49429711804355336,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.45,0.48186528497409326,0.42957685978413435,0.5053862385854332,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.46,0.4991364421416235,0.4420279846264713,0.525305686261515,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.47000000000000003,0.5043177892918825,0.4480506493506493,0.5322408778424114,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.48,0.5146804835924007,0.4558783826705628,0.5428885681727782,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.49,0.5302245250431779,0.4639175257731959,0.5647518073584348,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.5,0.5474956822107081,0.47499714611872146,0.585820895522388,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.51,0.5578583765112263,0.48407558612278084,0.5987529195862529,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.52,0.5682210708117443,0.5029940119760479,0.6059960748284972,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.53,0.5803108808290155,0.5203244532445325,0.6215385735080058,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.54,0.5941278065630398,0.5404618964637878,0.6340694006309149,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.55,0.6027633851468048,0.5418173958606236,0.6483302010980356,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.56,0.6096718480138169,0.546583850931677,0.6578956442831215,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.5700000000000001,0.6183074265975821,0.5538461538461539,0.667861533957845,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.58,0.6303972366148531,0.5738903265365509,0.6780307649667405,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.59,0.6355785837651122,0.5783778741427995,0.687302336028751,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.6,0.6390328151986183,0.586274263474234,0.6903774287843181,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.61,0.6545768566493955,0.6,0.7064846416382252,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.62,0.6718480138169257,0.6182565762427578,0.716273230481638,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.63,0.6804835924006909,0.6282051282051282,0.7283243851096071,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.64,0.687392055267703,0.6363636363636364,0.7355213625279414,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.65,0.690846286701209,0.6388888888888888,0.739205780757899,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.66,0.697754749568221,0.6446696516936437,0.741514769812384,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.67,0.7046632124352331,0.6540284360189573,0.75107327192661,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.68,0.7098445595854922,0.6607142857142857,0.7511213298703406,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.6900000000000001,0.7150259067357513,0.665427159907203,0.7513520979543078,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.7000000000000001,0.7236614853195165,0.6806059354462518,0.7564327311459081,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.71,0.7305699481865285,0.6854295334474291,0.7573225299167903,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.72,0.7461139896373057,0.7027001908972169,0.7725259139505641,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.73,0.7599309153713298,0.7178768760617152,0.7844612745455872,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.74,0.7737478411053541,0.7341040462427746,0.7963990993083085,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.75,0.7841105354058722,0.746031746031746,0.8039539455750062,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.76,0.7892918825561313,0.7539362389271653,0.8108651911468813,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.77,0.7927461139896373,0.7595298637662868,0.813072200842954,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.78,0.7996545768566494,0.7669892627941418,0.8199154571725437,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.79,0.8186528497409327,0.7864077669902912,0.8404045776918116,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.8,0.8324697754749568,0.7961783439490446,0.8524149236856979,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.81,0.8393782383419689,0.8021949404761906,0.8588589409978906,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.8200000000000001,0.844559585492228,0.8070161558960692,0.8660385781671158,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.8300000000000001,0.8566493955094991,0.8190249971128912,0.8829529857481291,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.84,0.8756476683937824,0.8387096774193549,0.8988607990012484,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.85,0.8860103626943006,0.8502645178171352,0.9095239048381563,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.86,0.8946459412780656,0.8627450980392157,0.9145455595213101,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.87,0.9015544041450777,0.8638608336280057,0.9250459594534352,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.88,0.9067357512953368,0.8663588766710772,0.93048128342246,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.89,0.918825561312608,0.8835338513143483,0.9406528846987827,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.9,0.9326424870466321,0.8958333333333334,0.9503107568144954,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.91,0.9464594127806563,0.9111091340450771,0.9603448275862069,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.92,0.9499136442141624,0.915965777615394,0.9627586206896551,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.93,0.9568221070811744,0.9243345635861463,0.972779613277976,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.9400000000000001,0.9637305699481865,0.9368904140162928,0.9768216431780861,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.9500000000000001,0.9740932642487047,0.9537037037037037,0.9838056680161943,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.96,0.9810017271157168,0.9646464646464646,0.9888888888888889,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.97,0.9879101899827288,0.9776119402985075,0.9948785248108039,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.98,0.9948186528497409,0.9801973185987154,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.99,0.9965457685664939,0.9846933888497928,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,1.0,1.0,1.0,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.0,0.0,0.0,0.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.01,0.0,0.0,0.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.02,0.017543859649122806,0.0,0.05263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.03,0.017543859649122806,0.0,0.05263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.04,0.03508771929824561,0.0,0.08771929824561403,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.05,0.03508771929824561,0.0,0.08771929824561403,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.06,0.03508771929824561,0.0,0.08771929824561403,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.07,0.05263157894736842,0.0,0.12280701754385964,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.08,0.05263157894736842,0.0,0.12280701754385964,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.09,0.05263157894736842,0.0,0.12280701754385964,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.1,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.11,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.12,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.13,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.14,0.08771929824561403,0.017543859649122806,0.17543859649122806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.15,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.16,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.17,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.18,0.10526315789473684,0.03508771929824561,0.19298245614035087,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.19,0.12280701754385964,0.05263157894736842,0.21052631578947367,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.2,0.12280701754385964,0.05263157894736842,0.21052631578947367,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.21,0.12280701754385964,0.05263157894736842,0.21052631578947367,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.22,0.12280701754385964,0.05263157894736842,0.21052631578947367,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.23,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.24,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.25,0.14035087719298245,0.05263157894736842,0.22807017543859648,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.26,0.15789473684210525,0.07017543859649122,0.2631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.27,0.15789473684210525,0.07017543859649122,0.2631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.28,0.15789473684210525,0.07017543859649122,0.2631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.29,0.15789473684210525,0.07017543859649122,0.2631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.3,0.17543859649122806,0.08771929824561403,0.2807017543859649,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.31,0.21052631578947367,0.10526315789473684,0.3157894736842105,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.32,0.21052631578947367,0.10526315789473684,0.3157894736842105,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.33,0.21052631578947367,0.10526315789473684,0.3157894736842105,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.34,0.22807017543859648,0.12280701754385964,0.3333333333333333,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.35000000000000003,0.22807017543859648,0.12280701754385964,0.3333333333333333,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.36,0.22807017543859648,0.12280701754385964,0.3333333333333333,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.37,0.2631578947368421,0.15789473684210525,0.38596491228070173,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.38,0.2631578947368421,0.15789473684210525,0.38596491228070173,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.39,0.2631578947368421,0.15789473684210525,0.38596491228070173,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.4,0.2807017543859649,0.17543859649122806,0.40350877192982454,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.41000000000000003,0.2982456140350877,0.17543859649122806,0.42105263157894735,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.42,0.2982456140350877,0.17543859649122806,0.42105263157894735,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.43,0.3333333333333333,0.21052631578947367,0.45614035087719296,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.44,0.3684210526315789,0.24561403508771928,0.49122807017543857,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.45,0.40350877192982454,0.2807017543859649,0.5263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.46,0.40350877192982454,0.2807017543859649,0.5263157894736842,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.47000000000000003,0.43859649122807015,0.3157894736842105,0.5614035087719298,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.48,0.43859649122807015,0.3157894736842105,0.5614035087719298,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.49,0.47368421052631576,0.3508771929824561,0.5964912280701754,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.5,0.47368421052631576,0.3508771929824561,0.5964912280701754,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.51,0.47368421052631576,0.3508771929824561,0.5964912280701754,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.52,0.47368421052631576,0.3508771929824561,0.5964912280701754,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.53,0.49122807017543857,0.3684210526315789,0.6140350877192983,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.54,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.55,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.56,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.5700000000000001,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.58,0.5087719298245614,0.38596491228070173,0.631578947368421,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.59,0.5263157894736842,0.40350877192982454,0.6491228070175439,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.6,0.5263157894736842,0.40350877192982454,0.6491228070175439,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.61,0.543859649122807,0.42105263157894735,0.6666666666666666,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.62,0.5614035087719298,0.43859649122807015,0.6842105263157895,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.63,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.64,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.65,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.66,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.67,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.68,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.6900000000000001,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.7000000000000001,0.5964912280701754,0.47368421052631576,0.7192982456140351,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.71,0.631578947368421,0.5087719298245614,0.7543859649122807,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.72,0.631578947368421,0.5087719298245614,0.7543859649122807,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.73,0.6491228070175439,0.5263157894736842,0.7719298245614035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.74,0.6842105263157895,0.5614035087719298,0.8070175438596491,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.75,0.7017543859649122,0.5789473684210527,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.76,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.77,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.78,0.7192982456140351,0.5964912280701754,0.8245614035087719,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.79,0.7368421052631579,0.6140350877192983,0.8421052631578947,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.8,0.7368421052631579,0.6140350877192983,0.8421052631578947,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.81,0.7543859649122807,0.631578947368421,0.8596491228070176,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.8200000000000001,0.7894736842105263,0.6842105263157895,0.8947368421052632,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.8300000000000001,0.8070175438596491,0.7017543859649122,0.895175438596453,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.84,0.8421052631578947,0.7368421052631579,0.9298245614035088,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.85,0.8596491228070176,0.7543859649122807,0.9473684210526315,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.86,0.8596491228070176,0.7543859649122807,0.9473684210526315,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.87,0.8947368421052632,0.8070175438596491,0.9649122807017544,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.88,0.9122807017543859,0.8421052631578947,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.89,0.9122807017543859,0.8421052631578947,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.9,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.91,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.92,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.93,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.9400000000000001,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.9500000000000001,0.9298245614035088,0.8596491228070176,0.9824561403508771,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.96,0.9473684210526315,0.8771929824561403,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.97,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.98,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,0.99,0.9649122807017544,0.9122807017543859,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,1.0,1.0,1.0,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.0,0.0,0.0,0.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.01,0.013816925734024179,0.005089058524173028,0.022304832713754646,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.02,0.024179620034542316,0.014084507042253521,0.0326530612244898,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.03,0.03626943005181347,0.026785714285714284,0.04504504504504504,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.04,0.046632124352331605,0.03333333333333333,0.05555555555555555,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.05,0.05872193436960276,0.04198473282442748,0.06687924717210231,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.06,0.0690846286701209,0.05483028720626632,0.08223684210526316,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.07,0.07772020725388601,0.05737574396992796,0.09225119706554206,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.08,0.09499136442141623,0.06874946305841925,0.10759493670886076,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.09,0.10362694300518134,0.07621878629500581,0.11853479181776222,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.1,0.11398963730569948,0.08211143695014662,0.13320888710384104,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.11,0.12089810017271158,0.08595865457517304,0.14058686636838924,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.12,0.13471502590673576,0.0967741935483871,0.15542521994134897,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.13,0.14507772020725387,0.10050191147123176,0.16666666666666666,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.14,0.153713298791019,0.11173110067752287,0.17570098149607777,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.15,0.16234887737478412,0.12037037037037036,0.18181818181818182,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.16,0.17271157167530224,0.1274131274131274,0.1928722729223821,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.17,0.18134715025906736,0.13864233768509596,0.20568945101515107,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.18,0.18652849740932642,0.14634146341463414,0.2094400263094953,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.19,0.19689119170984457,0.15021416817927363,0.22100676275647732,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.2,0.21070811744386875,0.16012745098039213,0.2326066249803895,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.21,0.22107081174438686,0.16577466245162054,0.24462809917355371,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.22,0.231433506044905,0.18518518518518517,0.2531880517023959,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.23,0.23488773747841105,0.18918506921555703,0.2553191489361702,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.24,0.24352331606217617,0.19207317073170732,0.2644110275689223,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.25,0.2538860103626943,0.20331893210523916,0.27469135802469136,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.26,0.2607944732297064,0.20627671825653018,0.2842377260981912,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.27,0.27461139896373055,0.22033898305084745,0.29718004338394793,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.28,0.29360967184801384,0.228068970503181,0.32142857142857145,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.29,0.30569948186528495,0.24468085106382978,0.3311347092996343,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.3,0.3143350604490501,0.25,0.34146409289454405,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.31,0.32642487046632124,0.2616822429906542,0.35611553210261976,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.32,0.3316062176165803,0.2711864406779661,0.3619750047537981,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.33,0.34024179620034545,0.28108019784490373,0.3700159489633174,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.34,0.3540587219343696,0.2907338955345865,0.3857617444254285,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.35000000000000003,0.36614853195164077,0.30197971267715007,0.40367010895455874,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.36,0.3765112262521589,0.3024889630798205,0.4108527131782946,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.37,0.38341968911917096,0.30612244897959184,0.4166666666666667,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.38,0.38860103626943004,0.3062302969968475,0.42463407737036923,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.39,0.4075993091537133,0.32413417123214094,0.44020430418623274,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.4,0.4231433506044905,0.3382899628252788,0.4542732521580868,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.41000000000000003,0.4317789291882556,0.3495551432105814,0.461864406779661,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.42,0.44905008635578586,0.375,0.47630933432998035,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.43,0.459412780656304,0.3966470978127072,0.4847003563421034,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.44,0.47150259067357514,0.39901477832512317,0.49810865672563365,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.45,0.48013816925734026,0.40772532188841204,0.5060506716531217,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.46,0.4905008635578584,0.40772532188841204,0.523474237030575,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.47000000000000003,0.49740932642487046,0.41379310344827586,0.5322245322245323,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.48,0.5112262521588946,0.4271839882271997,0.549649219768148,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.49,0.5250431778929189,0.4461538461538462,0.5698539294750157,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.5,0.5457685664939551,0.4641493797560721,0.5867851234786718,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.51,0.5578583765112263,0.47856886534518117,0.6022739642433038,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.52,0.5734024179620034,0.5,0.6128138326718761,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.53,0.5837651122625216,0.5080645161290323,0.6278409090909091,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.54,0.5924006908462867,0.5202312138728323,0.6363636363636364,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.55,0.6010362694300518,0.5204081632653061,0.6531049250535332,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.56,0.6096718480138169,0.5310302256279268,0.6631301139684395,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.5700000000000001,0.6183074265975821,0.5396825396825397,0.6700291101284579,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.58,0.6269430051813472,0.5532967923101847,0.6827804543700173,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.59,0.6321243523316062,0.5635348153994563,0.6854373857554098,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.6,0.6390328151986183,0.572463768115942,0.696566196762584,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.61,0.6511226252158895,0.5842681845062093,0.7131636321005348,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.62,0.6718480138169257,0.6102778235326416,0.7260067220832095,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.63,0.6787564766839378,0.6211809790717596,0.7296706208985361,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.64,0.6839378238341969,0.6240869052192525,0.7347768723892452,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.65,0.697754749568221,0.6373612139156181,0.7383368453688426,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.66,0.7046632124352331,0.6446280991735537,0.7432303923637147,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.67,0.7150259067357513,0.6535076862949453,0.7470246848739495,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.68,0.7184801381692574,0.6574784922717994,0.7529796307726839,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.6900000000000001,0.7236614853195165,0.6666666666666666,0.7552159408988541,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.7000000000000001,0.7340241796200345,0.6785714285714286,0.7598908901528163,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.71,0.7495682210708118,0.6875,0.7733817379593861,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.72,0.7616580310880829,0.709198434566705,0.7847309351613865,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.73,0.7668393782383419,0.72,0.7875187183742748,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.74,0.7841105354058722,0.7389162561576355,0.8050194505345258,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.75,0.7892918825561313,0.744613707165109,0.8105939004815409,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.76,0.7927461139896373,0.7457034741672129,0.8120004622496148,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.77,0.8031088082901554,0.7538928828181164,0.8213359628521589,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.78,0.8134715025906736,0.7608674339300938,0.8322888835302628,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.79,0.8272884283246977,0.7787604262028278,0.8465266558966075,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.8,0.8341968911917098,0.7802547770700637,0.8529411764705882,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.81,0.844559585492228,0.7908163265306123,0.8635236481221755,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.8200000000000001,0.853195164075993,0.8,0.87215423996975,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.8300000000000001,0.8670120898100173,0.8144645983271738,0.8861482236116727,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.84,0.8842832469775475,0.8325581395348837,0.9043153964494995,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.85,0.8894645941278065,0.8387054771505377,0.9104730534105534,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.86,0.8998272884283247,0.8498923557063092,0.9192201682109251,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.87,0.9084628670120898,0.8601543535620053,0.928699105204638,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.88,0.918825561312608,0.8817179177972063,0.9373495373605791,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.89,0.9291882556131261,0.8888888888888888,0.9488449899977209,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.9,0.9430051813471503,0.9102893917867533,0.9605916024561689,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.91,0.9481865284974094,0.9170501881552734,0.9643708717014284,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.92,0.9550949913644214,0.9183673469387755,0.9718935777337416,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.93,0.9602763385146805,0.9250933279654504,0.975609756097561,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.9400000000000001,0.9654576856649395,0.9315457306018854,0.9798657718120806,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.9500000000000001,0.9758203799654577,0.9554441643049063,0.9846940169510427,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.96,0.9810017271157168,0.9597691506595696,0.9886685552407932,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.97,0.9913644214162349,0.9787234042553191,0.9982624182474177,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.98,0.9948186528497409,0.9801973185987154,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.99,0.9965457685664939,0.9846933888497928,1.0,20260831,20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,1.0,1.0,1.0,1.0,20260831,20000,held-out event

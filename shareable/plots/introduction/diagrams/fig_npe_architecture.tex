@@ -1,0 +1,60 @@
+\documentclass[10pt,border=8pt]{standalone}
+\input{npe_style}
+
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize]
+
+% ---------------- prior and simulator ----------------
+\node[io,  text width=5.0cm] (A)  at (0,  0.00) {\nd{Prior}{$\theta \sim p(\theta)$, \quad shape $(B,19)$}};
+\node[net, text width=5.4cm] (B)  at (0, -1.45) {\textbf{Gaussian multivariate simulator}};
+\node[io,  text width=6.4cm] (X)  at (0, -2.90) {\nd{Joint simulated observation $x$}{mortality, displacement, building damage}};
+
+% ---------------- polygon branch / event totals ----------------
+\node[io,  text width=3.9cm] (P)  at (-3.10,-4.80) {\nd{Polygon tokens}{log impact 1, impact one-hot 3,\\ polygon features 12\\ $\Rightarrow$ 16 dimensions per token}};
+\node[io,  text width=3.9cm] (T)  at ( 3.10,-4.80) {\nd{Event totals}{3 dimensions}};
+
+\node[net, text width=3.9cm] (PM) at (-3.10,-6.80) {\nd{Polygon MLP}{$16 \to 96 \to 96 \to 48$\\ ReLU after hidden layers}};
+\node[op,  text width=3.9cm] (PP) at (-3.10,-8.70) {\nd{For each event}{mean pool $+$ max pool\\ $48 + 48 = 96$}};
+
+% ---------------- event level ----------------
+\node[op,  text width=6.0cm] (EI) at (0,-10.60) {\nd{Event input}{pooled polygons 96 $+$ totals 3\\ $+$ event features 19 $=$ 118}};
+\node[net, text width=5.0cm] (EM) at (0,-12.35) {\nd{Event MLP}{$118 \to 96 \to 96 \to 64$}};
+\node[op,  text width=6.0cm] (GP) at (0,-13.95) {\nd{Across training events}{mean pool $+$ max pool, \; $64 + 64 = 128$}};
+\node[net, text width=5.0cm] (OM) at (0,-15.60) {\nd{Output MLP}{$128 \to 96 \to 96 \to 128$}};
+\node[io,  text width=5.0cm] (C)  at (0,-17.20) {\nd{Context $c = \operatorname{embed}(x)$}{shape $(B,128)$}};
+
+% ---------------- parameter branch ----------------
+\node[op, text width=3.9cm] (PT) at (6.40,-1.75) {\nd{Parameter transform}{bounded $\theta$ coordinates\\ $\to$ logits, then standardise\\ $z^{(0)} \in \mathbb{R}^{19}$}};
+
+% ---------------- flow ----------------
+\node[net, text width=6.0cm] (F)  at (0,-19.20) {\nd{8 conditional spline-coupling layers}{alternating / rotated masks}};
+\node[io,  text width=5.0cm] (U)  at (0,-20.80) {\nd{Base variable $u \in \mathbb{R}^{19}$}{target density $\mathcal{N}(0,I)$}};
+
+% ---------------- edges ----------------
+\draw[arr] (A) -- (B);
+\draw[arr] (B) -- (X);
+\draw[arr] (X.south -| P.north) -- (P.north);
+\draw[arr] (X.south -| T.north) -- (T.north);
+\draw[arr] (P)  -- (PM);
+\draw[arr] (PM) -- (PP);
+\draw[arr] (PP.south) -- (PP.south |- EI.north);
+\draw[arr] (T.south)  -- (T.south  |- EI.north);
+\draw[arr] (EI) -- (EM);
+\draw[arr] (EM) -- (GP);
+\draw[arr] (GP) -- (OM);
+\draw[arr] (OM) -- (C);
+\draw[arr] (C)  -- (F);
+\draw[arr] (F)  -- (U);
+\draw[arr] (A.east) -| (PT.north);
+\draw[arr] (PT.south) -- (PT.south |- F.east) -- (F.east);
+
+% ---------------- grouping ----------------
+\begin{scope}[on background layer]
+  \node[draw=grpline, dashed, dash pattern=on 2pt off 2pt, line width=0.4pt,
+        rounded corners=4pt, inner sep=8pt,
+        fit=(P)(T)(PM)(PP)(EI)(EM)(GP)(OM)(C)] (GRP) {};
+\end{scope}
+\node[grouplab, rotate=90, anchor=south] at (GRP.west) {embedding network};
+
+\end{tikzpicture}
+\end{document}

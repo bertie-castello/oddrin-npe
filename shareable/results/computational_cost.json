@@ -1,0 +1,9 @@
+{
+  "extension_minutes": 20.5,
+  "extension_initial_rows": 245760,
+  "extension_final_rows": 1000448,
+  "abc_weeks": 3,
+  "abc_cpus": 48,
+  "provenance": "Draft-9 Table 4.2 and ch4_computational_cost.tex; ABC timing attributed to Anderson-Loake 2025 thesis p.107.",
+  "notes": "NPE bank time is scaled from a later extension, not an original measured build time. Original fitted GPU model not recorded. ABC budget in runtime discussion 18,750,000 differs from 2.5 million in thesis conclusion."
+}

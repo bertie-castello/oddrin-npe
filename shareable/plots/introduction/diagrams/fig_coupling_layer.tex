@@ -1,0 +1,39 @@
+\documentclass[10pt,border=8pt]{standalone}
+\input{npe_style}
+
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize]
+
+% ---------------- input and split ----------------
+\node[io, text width=4.2cm] (Z) at (1.0,  0.00) {\textbf{$z^{(t)} \in \mathbb{R}^{19}$}};
+\node[op, text width=4.2cm] (S) at (1.0, -1.65) {\textbf{Split using mask}};
+
+\node[io, text width=4.2cm] (ID) at (-2.80,-3.80) {\nd{Identity coordinates $z_{\mathrm{ID}}$}{10 or 9 dimensions}};
+\node[io, text width=4.2cm] (TR) at ( 4.80,-3.80) {\nd{Transform coordinates $z_{\mathrm{TR}}$}{9 or 10 dimensions}};
+
+% ---------------- conditioner branch ----------------
+\node[io, text width=2.5cm] (C)   at ( 2.15,-6.25) {\nd{Context}{$\operatorname{embed}(x)$: 128}};
+\node[op, text width=4.2cm] (CAT) at (-2.80,-6.25) {\nd{Concatenate}{$[\,z_{\mathrm{ID}},\ \operatorname{embed}(x)\,]$\\ 138 or 137 dimensions}};
+
+\node[net, text width=4.2cm] (MLP) at (-2.80,-8.55) {\nd{Conditioner MLP}{$(138$ or $137) \to 128 \to 128$\\ $\to n_{\mathrm{TR}} \times 25$}};
+\node[op,  text width=4.2cm] (PAR) at (-2.80,-10.95) {\nd{Spline parameters}{per transformed coordinate:\\ 8 widths $+$ 8 heights\\ $+$ 9 derivatives $= 25$}};
+
+% ---------------- transform and output ----------------
+\node[net, text width=5.0cm] (RQS) at (-2.80,-13.25) {\nd{8-bin rational-quadratic spline $\tau$}{applied to $z_{\mathrm{TR}}$}};
+\node[io,  text width=4.2cm] (OUT) at (-2.80,-15.35) {\textbf{$z^{(t+1)} \in \mathbb{R}^{19}$}};
+
+% ---------------- edges ----------------
+\draw[arr] (Z) -- (S);
+\draw[arr] (S.south) -- ++(0,-0.55) -| (ID.north);
+\draw[arr] (S.south) -- ++(0,-0.55) -| (TR.north);
+\draw[arr] (ID) -- (CAT);
+\draw[arr] (C.west) -- (CAT.east);
+\draw[arr] (CAT) -- (MLP);
+\draw[arr] (MLP) -- (PAR);
+\draw[arr] (PAR) -- (RQS);
+\draw[arr] (TR.south) |- (RQS.east);
+\draw[arr] (RQS) -- (OUT);
+\draw[arr] (ID.west) -- ++(-1.30,0) |- (OUT.west);
+
+\end{tikzpicture}
+\end{document}

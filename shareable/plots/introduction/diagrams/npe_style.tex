@@ -1,0 +1,31 @@
+% ---- shared style for the two architecture figures ----
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds}
+
+\definecolor{ink}{RGB}{35,36,42}
+\definecolor{stroke}{RGB}{110,116,126}
+\definecolor{ioFill}{RGB}{255,255,255}
+\definecolor{netFill}{RGB}{255,255,255}
+\definecolor{grpline}{RGB}{176,181,188}
+
+% no hyphenation inside the boxes
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\pretolerance=10000
+
+% node content: bold title + smaller detail block
+\newcommand{\nd}[2]{\textbf{#1}\\[1.8pt]{\scriptsize #2}}
+
+\tikzset{
+  box/.style={draw=stroke, line width=0.5pt, rounded corners=2pt, text=ink,
+              align=center, inner xsep=6pt, inner ysep=5pt},
+  io/.style={box, fill=ioFill},
+  net/.style={box, fill=netFill},
+  op/.style={box, fill=white},
+  arr/.style={draw=ink, line width=0.5pt, rounded corners=3pt,
+              -{Latex[length=2.1mm,width=1.5mm]}},
+  grouplab/.style={font=\scriptsize\itshape, text=stroke},
+}

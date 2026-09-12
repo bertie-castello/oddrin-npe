@@ -1,0 +1,430 @@
+{
+  "date": "2026-09-12",
+  "scope": "Standalone copy outside the original research workspace; fresh virtual environment, empty cache, actual model fitting and output regeneration.",
+  "environment": {
+    "python": "3.13.3",
+    "torch": "2.14.0",
+    "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "requirements": "requirements-tested.txt"
+  },
+  "tests_passed": 41,
+  "assets_verified": 455,
+  "asset_bytes": 429536410,
+  "report_figures": 21,
+  "report_pdf_files": 22,
+  "numerical_report_tables": 10,
+  "full_budget_retraining_performed": false,
+  "checks": [
+    {
+      "step": "isolation",
+      "command": [
+        "python",
+        "-c",
+        "from pathlib import Path; import oddrin_npe; assert Path(oddrin_npe.__file__).resolve().is_relative_to(Path.cwd()); print(oddrin_npe.__file__)"
+      ],
+      "returncode": 0,
+      "seconds": 0.023
+    },
+    {
+      "step": "assets",
+      "command": [
+        "python",
+        "-m",
+        "tools.verify_assets"
+      ],
+      "returncode": 0,
+      "seconds": 0.369
+    },
+    {
+      "step": "tests",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 4.407
+    },
+    {
+      "step": "train_univariate_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_gaussian",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.752
+    },
+    {
+      "step": "train_univariate_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.327
+    },
+    {
+      "step": "train_multivariate_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "multivariate_gaussian",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.452
+    },
+    {
+      "step": "train_multivariate_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "multivariate_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.34
+    },
+    {
+      "step": "train_univariate_local_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_local_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.291
+    },
+    {
+      "step": "train_spatial_exponential_km",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_exponential_km",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.311
+    },
+    {
+      "step": "train_spatial_matern32_km",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_matern32_km",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.309
+    },
+    {
+      "step": "train_spatial_matern32_nugget",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_matern32_nugget",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.314
+    },
+    {
+      "step": "train_spatial_range_mixture",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_range_mixture",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.301
+    },
+    {
+      "step": "train_smooth_mmi",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "smooth_mmi",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.308
+    },
+    {
+      "step": "train_zero_deflation",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "zero_deflation",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.4
+    },
+    {
+      "step": "train_nonlinear_mmi",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "nonlinear_mmi",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.332
+    },
+    {
+      "step": "repeated_splits",
+      "command": [
+        "python",
+        "-m",
+        "models.repeated_splits",
+        "run",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.592
+    },
+    {
+      "step": "rosenbrock_training",
+      "command": [
+        "python",
+        "-m",
+        "models.train_rosenbrock",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.173
+    },
+    {
+      "step": "predict_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.predict",
+        "--checkpoint",
+        "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n245760__seed0.pt",
+        "--draws",
+        "4",
+        "--output",
+        "results/predictions/gaussian.pt"
+      ],
+      "returncode": 0,
+      "seconds": 2.209
+    },
+    {
+      "step": "predict_gbi",
+      "command": [
+        "python",
+        "-m",
+        "models.predict_gbi",
+        "--candidates",
+        "256",
+        "--draws",
+        "4",
+        "--output",
+        "results/predictions/gbi.pt"
+      ],
+      "returncode": 0,
+      "seconds": 1.79
+    },
+    {
+      "step": "fresh_simulated_studies",
+      "command": [
+        "python",
+        "-m",
+        "evaluation.simulated_studies",
+        "--observations",
+        "2",
+        "--posterior-draws",
+        "4",
+        "--predictive-draws",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 5.152
+    },
+    {
+      "step": "tables",
+      "command": [
+        "python",
+        "-m",
+        "evaluation.report_tables"
+      ],
+      "returncode": 0,
+      "seconds": 1.796
+    },
+    {
+      "step": "figures",
+      "command": [
+        "python",
+        "-m",
+        "plots.reproduce"
+      ],
+      "returncode": 0,
+      "seconds": 65.046
+    },
+    {
+      "step": "final_assets",
+      "command": [
+        "python",
+        "-m",
+        "tools.verify_assets"
+      ],
+      "returncode": 0,
+      "seconds": 0.324
+    }
+  ],
+  "checkpoint_load_checks": [
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_gaussian__per_impact__n245760__seed0.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_gaussian__per_impact__n61440__seed0.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n245760__seed0.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n61440__seed0.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_student_t__per_impact__n245760__seed0.pt",
+      "model": "multivariate_student_t",
+      "dimension": 20,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_student_t__per_impact__n61440__seed0.pt",
+      "model": "multivariate_student_t",
+      "dimension": 20,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n245760__seed0.pt",
+      "model": "multivariate_student_t",
+      "dimension": 20,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n524288__seed0.pt",
+      "model": "multivariate_student_t",
+      "dimension": 20,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n61440__seed0.pt",
+      "model": "multivariate_student_t",
+      "dimension": 20,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/univariate_gaussian__hierarchical_mortality__n61440__seed0.pt",
+      "model": "univariate_gaussian",
+      "dimension": 12,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/univariate_local_student_t__hierarchical_mortality__n61440__seed0.pt",
+      "model": "univariate_local_student_t",
+      "dimension": 13,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/core_models/univariate_student_t__hierarchical_mortality__n61440__seed0.pt",
+      "model": "univariate_student_t",
+      "dimension": 13,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/embedding_width/context_128.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/embedding_width/context_192.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 192,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/embedding_width/context_32.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 32,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/embedding_width/context_64.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 64,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/sbc/mortality_gaussian_245k.pt",
+      "model": "univariate_gaussian",
+      "dimension": 12,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/sbc/multivariate_gaussian_per_impact_245k.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    },
+    {
+      "checkpoint": "checkpoints/sbc/multivariate_gaussian_per_impact_61k.pt",
+      "model": "multivariate_gaussian",
+      "dimension": 19,
+      "context": 128,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Comparison,Simulator,Encoder,Simulations,Event-total CRPS,Polygon-equal CRPS
+Context width,Gaussian,"Pooled, context 32",245760,0.3429072965419878,0.07181401158940401
+Context width,Gaussian,"Pooled, context 64",245760,0.3219709316874931,0.0704069701034364
+Context width,Gaussian,"Pooled, context 128",245760,0.3048391811229639,0.06744120041529214
+Context width,Gaussian,"Pooled, context 192",245760,0.32868191423001625,0.0674758573280509
+Impact pooling,gaussian,pooled_across_impacts,61440,0.33290816965532716,0.0644425414730016
+Impact pooling,gaussian,per_impact,61440,0.3468932531280058,0.07520336759417744
+Impact pooling,gaussian,pooled_across_impacts,245760,0.2989893082204283,0.0686289207468671
+Impact pooling,gaussian,per_impact,245760,0.34584262486864814,0.07367356782089038
+Impact pooling,student_t,pooled_across_impacts,61440,0.33090455179332845,0.06941945808292217
+Impact pooling,student_t,per_impact,61440,0.34829800377113357,0.0670016106464768
+Impact pooling,student_t,pooled_across_impacts,245760,0.34679618763391173,0.07117892595562869
+Impact pooling,student_t,per_impact,245760,0.3525388555329474,0.07156472451125567

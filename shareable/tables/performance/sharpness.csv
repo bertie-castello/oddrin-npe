@@ -1,0 +1,5 @@
+schema,level,method,median_width90,ci95_low,ci95_high,n_observations,scale,bootstrap_resamples,cluster_unit
+real-data-multivariate-gaussian-245k-v1,Event totals,Multivariate Gaussian NPE,2.0800626754760705,1.686398983001709,3.238874149322509,57,log(count + 10),20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,Multivariate Gaussian NPE,0.0,0.0,0.26236414909362793,579,log(count + 10),20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Event totals,ABC-SMC,1.7413357019424431,1.5696468830108632,2.5280728816986064,57,log(count + 10),20000,held-out event
+real-data-multivariate-gaussian-245k-v1,Polygons,ABC-SMC,0.09531021118164062,0.00476551055907759,0.29941821098327637,579,log(count + 10),20000,held-out event

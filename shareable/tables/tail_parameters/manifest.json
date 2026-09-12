@@ -1,0 +1,96 @@
+{
+  "sources": [
+    {
+      "model": "Multivariate Student-t NPE",
+      "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/posterior.pt",
+      "draws": 2000,
+      "sha256": "878fd802966d305c90fcde5ec51c145bf400fb37318478474e19e52a65950c58"
+    },
+    {
+      "model": "Multivariate Student-t NPE",
+      "path": "results/benchmarks/core_models_seed1/runs/multivariate_student_t__pooled_across_impacts__n524288__seed1/posterior.pt",
+      "draws": 2000,
+      "sha256": "9e8af018bbaccc3bad41d88246d86a15b5b74d1dff5e77e10f183188c9c94f04"
+    },
+    {
+      "model": "Multivariate Student-t NPE",
+      "path": "results/benchmarks/core_models_seed2/runs/multivariate_student_t__pooled_across_impacts__n524288__seed2/posterior.pt",
+      "draws": 2000,
+      "sha256": "14e8d5ca99e286cdad60566754f85e13cb21a0636a1d375ceb7021ef41006d99"
+    },
+    {
+      "model": "Mortality-only Student-t NPE",
+      "path": "results/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/posterior.pt",
+      "draws": 2000,
+      "sha256": "9d67cccd2e4c9a05750f2990cf64400fae1dfce721b04c5ef593c9e348a018f5"
+    },
+    {
+      "model": "Mortality-only Student-t NPE",
+      "path": "results/benchmarks/core_models_seed1/runs/univariate_student_t__hierarchical_mortality__n61440__seed1/posterior.pt",
+      "draws": 2000,
+      "sha256": "41a18cd3fc02442b841cf9290d5ba8f2a169bc3d589292dfe684b6e58b7a70b1"
+    },
+    {
+      "model": "Mortality-only Student-t NPE",
+      "path": "results/benchmarks/core_models_seed2/runs/univariate_student_t__hierarchical_mortality__n61440__seed2/posterior.pt",
+      "draws": 2000,
+      "sha256": "684ec6afe074cd5650fe69d65a24bf7e0fc90e1d84edd4b5355657227e8cb926"
+    },
+    {
+      "model": "Multivariate Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/posterior.pt",
+      "draws": 2000,
+      "sha256": "a9a65aa97992563ef301d083b1f78c744b5fac63b0cf70d5b7b3b100d80abc9a"
+    },
+    {
+      "model": "Multivariate Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed1/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed1/posterior.pt",
+      "draws": 2000,
+      "sha256": "585c29ae012d8e46a76ad1cf3dee29c2a165a7dce46d290f4a7a58003f8b2a8b"
+    },
+    {
+      "model": "Multivariate Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed2/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed2/posterior.pt",
+      "draws": 2000,
+      "sha256": "8060b8d00dfe85c78d5efb58d6ac118e9146fcca88e20e7edd29033c1ab164f0"
+    },
+    {
+      "model": "Mortality-only Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/posterior.pt",
+      "draws": 2000,
+      "sha256": "c34d9f7be3664cfbf611db12676664403923e3c49d69388903f518f573c6ccfb"
+    },
+    {
+      "model": "Mortality-only Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed1/runs/univariate_gaussian__hierarchical_mortality__n61440__seed1/posterior.pt",
+      "draws": 2000,
+      "sha256": "87a75406883f2e9ea46b9a1e4123dc254751322bbb071b1fe6b6fdb644457939"
+    },
+    {
+      "model": "Mortality-only Gaussian NPE",
+      "path": "results/benchmarks/core_models_seed2/runs/univariate_gaussian__hierarchical_mortality__n61440__seed2/posterior.pt",
+      "draws": 2000,
+      "sha256": "bf288bf67bc81de1f9fdcf134a33426f56a1920c6df48c69b8df5cd4d6c27e2f"
+    }
+  ],
+  "parameters": [
+    "tau",
+    "nu"
+  ],
+  "aggregation": "Equal-weight mixture of the archived posterior fits",
+  "histogram_bins": 28,
+  "prior": {
+    "tau": [
+      0,
+      2
+    ],
+    "nu": [
+      2,
+      30
+    ]
+  },
+  "outputs": [
+    "figures/posterior_marginals_gaussian_student_t_tau_nu.pdf",
+    "figures/posterior_marginals_gaussian_student_t_tau_nu.png"
+  ]
+}

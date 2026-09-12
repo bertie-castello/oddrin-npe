@@ -1,0 +1,108 @@
+{
+  "n_synthetic_datasets": 512,
+  "posterior_draws_per_dataset": 512,
+  "fresh_simulations_excluded_from_training": true,
+  "familywise95_dkw_radius": 0.07814892640851935,
+  "all_inside_familywise95": true,
+  "context_margin_mean": 47.76260757446289,
+  "context_margin_se": 0.8346720933914185,
+  "parameters": [
+    {
+      "parameter": "sigma",
+      "rank_ecdf_max_deviation": 0.05120718479156494,
+      "inside_familywise95": true,
+      "coverage90": 0.8984375,
+      "variance_contraction": 0.71173095703125
+    },
+    {
+      "parameter": "tau",
+      "rank_ecdf_max_deviation": 0.0735747218132019,
+      "inside_familywise95": true,
+      "coverage90": 0.908203125,
+      "variance_contraction": 0.5891293287277222
+    },
+    {
+      "parameter": "mu",
+      "rank_ecdf_max_deviation": 0.03788071870803833,
+      "inside_familywise95": true,
+      "coverage90": 0.8828125,
+      "variance_contraction": 0.5987486839294434
+    },
+    {
+      "parameter": "kappa",
+      "rank_ecdf_max_deviation": 0.05974692106246948,
+      "inside_familywise95": true,
+      "coverage90": 0.89453125,
+      "variance_contraction": 0.9334572553634644
+    },
+    {
+      "parameter": "b_PDens",
+      "rank_ecdf_max_deviation": 0.06242653727531433,
+      "inside_familywise95": true,
+      "coverage90": 0.869140625,
+      "variance_contraction": 0.5946459770202637
+    },
+    {
+      "parameter": "b_SHDI",
+      "rank_ecdf_max_deviation": 0.03591960668563843,
+      "inside_familywise95": true,
+      "coverage90": 0.8828125,
+      "variance_contraction": 0.4549521803855896
+    },
+    {
+      "parameter": "b_GNIc",
+      "rank_ecdf_max_deviation": 0.039839670062065125,
+      "inside_familywise95": true,
+      "coverage90": 0.875,
+      "variance_contraction": 0.4627126455307007
+    },
+    {
+      "parameter": "b_Vs30",
+      "rank_ecdf_max_deviation": 0.04044598340988159,
+      "inside_familywise95": true,
+      "coverage90": 0.87109375,
+      "variance_contraction": 0.6440476775169373
+    },
+    {
+      "parameter": "b_EQFreq",
+      "rank_ecdf_max_deviation": 0.04506045579910278,
+      "inside_familywise95": true,
+      "coverage90": 0.89453125,
+      "variance_contraction": 0.2770129442214966
+    },
+    {
+      "parameter": "b_night",
+      "rank_ecdf_max_deviation": 0.05899554491043091,
+      "inside_familywise95": true,
+      "coverage90": 0.88671875,
+      "variance_contraction": 0.4261900782585144
+    },
+    {
+      "parameter": "b_firsthaz",
+      "rank_ecdf_max_deviation": 0.05787113308906555,
+      "inside_familywise95": true,
+      "coverage90": 0.900390625,
+      "variance_contraction": 0.49743926525115967
+    },
+    {
+      "parameter": "b_night_x_firsthaz",
+      "rank_ecdf_max_deviation": 0.031532347202301025,
+      "inside_familywise95": true,
+      "coverage90": 0.87890625,
+      "variance_contraction": 0.4392773509025574
+    },
+    {
+      "parameter": "nu_local",
+      "rank_ecdf_max_deviation": 0.03946113586425781,
+      "inside_familywise95": true,
+      "coverage90": 0.89453125,
+      "variance_contraction": -0.005201578140258789
+    }
+  ],
+  "seeds": [
+    910001,
+    910101,
+    910201,
+    910301
+  ]
+}

@@ -1,0 +1,4 @@
+Stage,Minutes,Evidence
+NPE bank generation,6.675712347354138,Estimate scaled from later CUDA bank extension; excludes initialisation
+NPE training,70.03058501879374,"Recorded seed-0 training loop, 350 epochs; hardware model not recorded"
+ABC-SMC fitting,30240.0,"Published approximate runtime, 48 CPUs; different hardware"

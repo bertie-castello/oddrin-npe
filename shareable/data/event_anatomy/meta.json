@@ -1,0 +1,1 @@
+{"event":"EQ20191029PHL_125","nrow":62,"ncol":47,"ext":[124.0237,125.9821,5.8663,8.4496],"layers":["Population","ISO3C","hazMean1","hazSD1","hazMean2","hazSD2","hazMean3","hazSD3","hazMean4","hazSD4","GNIc","SHDI","Vs30","EQFreq","PDens","nBuildings"],"hazdates":["2019-10-29","2019-10-29","2019-10-29","2019-10-29"],"I0":4.3}

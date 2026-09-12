@@ -1,0 +1,3642 @@
+[
+  {
+    "source": "data/processed/oddrin/Train/EQ20110222NZL_2",
+    "path": "data/oddrin/Train/EQ20110222NZL_2",
+    "bytes": 60096,
+    "sha256": "c3c26c42ab7e691d7559003b027070e0ffee397a04db4ce002b5ae6b62f7628c",
+    "role": "runtime event input",
+    "source_sha256": "c3c26c42ab7e691d7559003b027070e0ffee397a04db4ce002b5ae6b62f7628c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20120522BGR_4",
+    "path": "data/oddrin/Train/EQ20120522BGR_4",
+    "bytes": 26344,
+    "sha256": "5fd0634cd8a847ce0f89cea326aeecab61a7f753e64891f4e25c1728f715957f",
+    "role": "runtime event input",
+    "source_sha256": "5fd0634cd8a847ce0f89cea326aeecab61a7f753e64891f4e25c1728f715957f"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130409IRN_6",
+    "path": "data/oddrin/Train/EQ20130409IRN_6",
+    "bytes": 104936,
+    "sha256": "6b51cf6925ca80e0b340f721ecc37d4ebf3198101f21226f5f1b50bb7b5bbe0f",
+    "role": "runtime event input",
+    "source_sha256": "6b51cf6925ca80e0b340f721ecc37d4ebf3198101f21226f5f1b50bb7b5bbe0f"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130416IRN_7",
+    "path": "data/oddrin/Train/EQ20130416IRN_7",
+    "bytes": 1513888,
+    "sha256": "b52db79ebea7ffcd624c036ecadc5bcdc27f93165a7b214dbd2b869b3d196ae1",
+    "role": "runtime event input",
+    "source_sha256": "b52db79ebea7ffcd624c036ecadc5bcdc27f93165a7b214dbd2b869b3d196ae1"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130621ITA_10",
+    "path": "data/oddrin/Train/EQ20130621ITA_10",
+    "bytes": 4816,
+    "sha256": "81324a81647763a335ea517c9accd7650f48663e19afbf6c4e7a4ccb93df7a1c",
+    "role": "runtime event input",
+    "source_sha256": "81324a81647763a335ea517c9accd7650f48663e19afbf6c4e7a4ccb93df7a1c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130702IDN_11",
+    "path": "data/oddrin/Train/EQ20130702IDN_11",
+    "bytes": 49736,
+    "sha256": "a899d2762d28e154bb52d07ec9b4decca315fd51802bc49049bd3f6f8b8e4496",
+    "role": "runtime event input",
+    "source_sha256": "a899d2762d28e154bb52d07ec9b4decca315fd51802bc49049bd3f6f8b8e4496"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130722CHN_12",
+    "path": "data/oddrin/Train/EQ20130722CHN_12",
+    "bytes": 43576,
+    "sha256": "f3b51f92001a925d7619fd196c5d8427924c578db3f7f1da04b906c4c24c3ac3",
+    "role": "runtime event input",
+    "source_sha256": "f3b51f92001a925d7619fd196c5d8427924c578db3f7f1da04b906c4c24c3ac3"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130828CHN_13",
+    "path": "data/oddrin/Train/EQ20130828CHN_13",
+    "bytes": 13856,
+    "sha256": "6a8a8323fe103d25c399cb75ca6de57275730dee37e0486ae93a798caf393b32",
+    "role": "runtime event input",
+    "source_sha256": "6a8a8323fe103d25c399cb75ca6de57275730dee37e0486ae93a798caf393b32"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130924PAK_14",
+    "path": "data/oddrin/Train/EQ20130924PAK_14",
+    "bytes": 700824,
+    "sha256": "4958281b4167ca1abf4f30fa842bb3dbbdf5eb14beb76143273f282c350a4d00",
+    "role": "runtime event input",
+    "source_sha256": "4958281b4167ca1abf4f30fa842bb3dbbdf5eb14beb76143273f282c350a4d00"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20130925PER_15",
+    "path": "data/oddrin/Train/EQ20130925PER_15",
+    "bytes": 126808,
+    "sha256": "f23d960941a191b024a8aa2604913ecec9bf93709f4c9cc0c23d99021681108b",
+    "role": "runtime event input",
+    "source_sha256": "f23d960941a191b024a8aa2604913ecec9bf93709f4c9cc0c23d99021681108b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20131015PHL_16",
+    "path": "data/oddrin/Train/EQ20131015PHL_16",
+    "bytes": 146184,
+    "sha256": "6ad81db136434bf907348da9b87f49efad8f9ab0dab71ad52b7def259505b673",
+    "role": "runtime event input",
+    "source_sha256": "6ad81db136434bf907348da9b87f49efad8f9ab0dab71ad52b7def259505b673"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20140212CHN_19",
+    "path": "data/oddrin/Train/EQ20140212CHN_19",
+    "bytes": 547520,
+    "sha256": "83c3f0504a095f7d6ec63d8b527117d9de2a119ed2116e4579570fee5ca4f750",
+    "role": "runtime event input",
+    "source_sha256": "83c3f0504a095f7d6ec63d8b527117d9de2a119ed2116e4579570fee5ca4f750"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20140524CHN_21",
+    "path": "data/oddrin/Train/EQ20140524CHN_21",
+    "bytes": 48712,
+    "sha256": "381adbb86075f160dac4fa51b3461b0ff66ef16e18ce2e49617c767103d7df09",
+    "role": "runtime event input",
+    "source_sha256": "381adbb86075f160dac4fa51b3461b0ff66ef16e18ce2e49617c767103d7df09"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20140524TUR_22",
+    "path": "data/oddrin/Train/EQ20140524TUR_22",
+    "bytes": 151640,
+    "sha256": "470875825e7fbd8264c1c3295ca6cabe16814e3144d7d8fbf0ab6164c90b584b",
+    "role": "runtime event input",
+    "source_sha256": "470875825e7fbd8264c1c3295ca6cabe16814e3144d7d8fbf0ab6164c90b584b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20141007CHN_27",
+    "path": "data/oddrin/Train/EQ20141007CHN_27",
+    "bytes": 46168,
+    "sha256": "38fc5f2295a7a9645e9fd59c7c3094f84a8986447cc1910b731bf6fc57add51e",
+    "role": "runtime event input",
+    "source_sha256": "38fc5f2295a7a9645e9fd59c7c3094f84a8986447cc1910b731bf6fc57add51e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20141122CHN_28",
+    "path": "data/oddrin/Train/EQ20141122CHN_28",
+    "bytes": 31664,
+    "sha256": "857b51be5138287a02e7fbec8ab650ea877510034fa37443473bbe08c3036488",
+    "role": "runtime event input",
+    "source_sha256": "857b51be5138287a02e7fbec8ab650ea877510034fa37443473bbe08c3036488"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20141122JPN_29",
+    "path": "data/oddrin/Train/EQ20141122JPN_29",
+    "bytes": 37216,
+    "sha256": "801a813e188b6ab14af9c941ca86db29ec1a3743bbbde24f712ba30786e7cbb3",
+    "role": "runtime event input",
+    "source_sha256": "801a813e188b6ab14af9c941ca86db29ec1a3743bbbde24f712ba30786e7cbb3"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20150415CYP_30",
+    "path": "data/oddrin/Train/EQ20150415CYP_30",
+    "bytes": 2864,
+    "sha256": "6e758a5784e847ce667c4e1973cd6ca05d706f07ec39565e27f39b387f2f10da",
+    "role": "runtime event input",
+    "source_sha256": "6e758a5784e847ce667c4e1973cd6ca05d706f07ec39565e27f39b387f2f10da"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20150425NPL_31",
+    "path": "data/oddrin/Train/EQ20150425NPL_31",
+    "bytes": 2888720,
+    "sha256": "50a8a4941f6eadcafe6bb2bef8854d0477fb0b087c8641e210054a90111675e3",
+    "role": "runtime event input",
+    "source_sha256": "50a8a4941f6eadcafe6bb2bef8854d0477fb0b087c8641e210054a90111675e3"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20150703CHN_32",
+    "path": "data/oddrin/Train/EQ20150703CHN_32",
+    "bytes": 160728,
+    "sha256": "7d80ca3fd52fdef21326859bbc395c0eceb60e945a7b94fb1f4a6c233c455af9",
+    "role": "runtime event input",
+    "source_sha256": "7d80ca3fd52fdef21326859bbc395c0eceb60e945a7b94fb1f4a6c233c455af9"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20151017ARG_33",
+    "path": "data/oddrin/Train/EQ20151017ARG_33",
+    "bytes": 35776,
+    "sha256": "9ebe8ff0a11bd90550db83f94ace019d1ae73757fe9a345d7700fde01fddcd00",
+    "role": "runtime event input",
+    "source_sha256": "9ebe8ff0a11bd90550db83f94ace019d1ae73757fe9a345d7700fde01fddcd00"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20151026AFG_170",
+    "path": "data/oddrin/Train/EQ20151026AFG_170",
+    "bytes": 1399872,
+    "sha256": "a4bda448266f8ef1d2fc38e498bf248749bd11509575d13b805f8aff4346264e",
+    "role": "runtime event input",
+    "source_sha256": "a4bda448266f8ef1d2fc38e498bf248749bd11509575d13b805f8aff4346264e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20151207TJK_35",
+    "path": "data/oddrin/Train/EQ20151207TJK_35",
+    "bytes": 461112,
+    "sha256": "f20ac91b481a69358e15c8f3ca99e9683f10c494213fb38b899546fc412d171c",
+    "role": "runtime event input",
+    "source_sha256": "f20ac91b481a69358e15c8f3ca99e9683f10c494213fb38b899546fc412d171c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160104IND_36",
+    "path": "data/oddrin/Train/EQ20160104IND_36",
+    "bytes": 222240,
+    "sha256": "bb54227422af7b9959dd4ec922e52ebb6e0f97cee4f78ef5208463d5d08712cf",
+    "role": "runtime event input",
+    "source_sha256": "bb54227422af7b9959dd4ec922e52ebb6e0f97cee4f78ef5208463d5d08712cf"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160206TWN_37",
+    "path": "data/oddrin/Train/EQ20160206TWN_37",
+    "bytes": 51032,
+    "sha256": "dab5a86f83160f52a4a0546aee9369a827992ea6eed4694d64244a6e343ad4ab",
+    "role": "runtime event input",
+    "source_sha256": "dab5a86f83160f52a4a0546aee9369a827992ea6eed4694d64244a6e343ad4ab"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160414JPN_38",
+    "path": "data/oddrin/Train/EQ20160414JPN_38",
+    "bytes": 245720,
+    "sha256": "7261593b0526b2b23e9468777d48f371e55608327548f968b6f231bce74ba195",
+    "role": "runtime event input",
+    "source_sha256": "7261593b0526b2b23e9468777d48f371e55608327548f968b6f231bce74ba195"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160416ECU_39",
+    "path": "data/oddrin/Train/EQ20160416ECU_39",
+    "bytes": 1027472,
+    "sha256": "56b765c832097c474842f4dce9f0a243d43e476439a1774c794e5281990646a6",
+    "role": "runtime event input",
+    "source_sha256": "56b765c832097c474842f4dce9f0a243d43e476439a1774c794e5281990646a6"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160609NIC_41",
+    "path": "data/oddrin/Train/EQ20160609NIC_41",
+    "bytes": 32040,
+    "sha256": "1e6bf967d28c368e618cb039f6c7611f279456381c15574b967001f2e2e5c73e",
+    "role": "runtime event input",
+    "source_sha256": "1e6bf967d28c368e618cb039f6c7611f279456381c15574b967001f2e2e5c73e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160824ITA_43",
+    "path": "data/oddrin/Train/EQ20160824ITA_43",
+    "bytes": 95936,
+    "sha256": "3d72dcc2abb8561827e33e3855416d2aa2cc236cffc2f8625b4710c27a5e0f5d",
+    "role": "runtime event input",
+    "source_sha256": "3d72dcc2abb8561827e33e3855416d2aa2cc236cffc2f8625b4710c27a5e0f5d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160910TZA_44",
+    "path": "data/oddrin/Train/EQ20160910TZA_44",
+    "bytes": 35272,
+    "sha256": "c80ef0fd5361f0cfa4b05c016086a26708d103b6cb52b0c69e1ff5d9c6386fbf",
+    "role": "runtime event input",
+    "source_sha256": "c80ef0fd5361f0cfa4b05c016086a26708d103b6cb52b0c69e1ff5d9c6386fbf"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20160911MKD_45",
+    "path": "data/oddrin/Train/EQ20160911MKD_45",
+    "bytes": 8136,
+    "sha256": "478120af58ad929f0ae87d0b839b5e5f0b52a91d6722c7d6f041fb348139ecf3",
+    "role": "runtime event input",
+    "source_sha256": "478120af58ad929f0ae87d0b839b5e5f0b52a91d6722c7d6f041fb348139ecf3"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20161026ITA_48",
+    "path": "data/oddrin/Train/EQ20161026ITA_48",
+    "bytes": 57496,
+    "sha256": "12c5fe69353f71f66d63586edb43c30ac74be84dcf82a80467bd8948ad67b62a",
+    "role": "runtime event input",
+    "source_sha256": "12c5fe69353f71f66d63586edb43c30ac74be84dcf82a80467bd8948ad67b62a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20161125CHN_49",
+    "path": "data/oddrin/Train/EQ20161125CHN_49",
+    "bytes": 92776,
+    "sha256": "5bf5bffdae8f80d5bd8b2eca4b3b32724f6a575ecdaf01ea82a2b2ebb0a97fc6",
+    "role": "runtime event input",
+    "source_sha256": "5bf5bffdae8f80d5bd8b2eca4b3b32724f6a575ecdaf01ea82a2b2ebb0a97fc6"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20161209SLB_52",
+    "path": "data/oddrin/Train/EQ20161209SLB_52",
+    "bytes": 123744,
+    "sha256": "ae1a06b992c4529c4bbd088dd0b9f593162c4144597ba4be943978eccae386b1",
+    "role": "runtime event input",
+    "source_sha256": "ae1a06b992c4529c4bbd088dd0b9f593162c4144597ba4be943978eccae386b1"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20161225CHL_54",
+    "path": "data/oddrin/Train/EQ20161225CHL_54",
+    "bytes": 856664,
+    "sha256": "72bcef5e17fe103c3ec82e37aecb1d809983f77a0430aef8eed6df73f053fc89",
+    "role": "runtime event input",
+    "source_sha256": "72bcef5e17fe103c3ec82e37aecb1d809983f77a0430aef8eed6df73f053fc89"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170103BGD_55",
+    "path": "data/oddrin/Train/EQ20170103BGD_55",
+    "bytes": 30808,
+    "sha256": "c77f33b9f5984e1dd0adadec608c18f6887a759a8c071eaa4c1e19a2e3170140",
+    "role": "runtime event input",
+    "source_sha256": "c77f33b9f5984e1dd0adadec608c18f6887a759a8c071eaa4c1e19a2e3170140"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170210PHL_56",
+    "path": "data/oddrin/Train/EQ20170210PHL_56",
+    "bytes": 34192,
+    "sha256": "7b2da51c5b6bb97ef085c4001861f8b9810c2355f628a0a1b68895b78c0cfb83",
+    "role": "runtime event input",
+    "source_sha256": "7b2da51c5b6bb97ef085c4001861f8b9810c2355f628a0a1b68895b78c0cfb83"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170224ZMB_57",
+    "path": "data/oddrin/Train/EQ20170224ZMB_57",
+    "bytes": 38520,
+    "sha256": "d6eedeb1491d306870de50e1da58f1c8577f0ea27bddf986555fe68e0d852bb1",
+    "role": "runtime event input",
+    "source_sha256": "d6eedeb1491d306870de50e1da58f1c8577f0ea27bddf986555fe68e0d852bb1"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170503KGZ_59",
+    "path": "data/oddrin/Train/EQ20170503KGZ_59",
+    "bytes": 40552,
+    "sha256": "eee52af1b0b0642f2277c8bd06d30edd6feda40477489202fc35e783d9d6a11d",
+    "role": "runtime event input",
+    "source_sha256": "eee52af1b0b0642f2277c8bd06d30edd6feda40477489202fc35e783d9d6a11d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170511CHN_60",
+    "path": "data/oddrin/Train/EQ20170511CHN_60",
+    "bytes": 8728,
+    "sha256": "76d8c8bff3758cd349d7eea07b24d89e5993b7e786396426250950f66d38fd5d",
+    "role": "runtime event input",
+    "source_sha256": "76d8c8bff3758cd349d7eea07b24d89e5993b7e786396426250950f66d38fd5d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170513IRN_61",
+    "path": "data/oddrin/Train/EQ20170513IRN_61",
+    "bytes": 48376,
+    "sha256": "f2e82251c871a13f822cec3e42034bdd5cc4f93715eb37ad1b153e19ac82cdd3",
+    "role": "runtime event input",
+    "source_sha256": "f2e82251c871a13f822cec3e42034bdd5cc4f93715eb37ad1b153e19ac82cdd3"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170529IDN_62",
+    "path": "data/oddrin/Train/EQ20170529IDN_62",
+    "bytes": 61400,
+    "sha256": "1475209d15418a0034090a935cc64ce1acced432632d099f64c9ecbf72e93249",
+    "role": "runtime event input",
+    "source_sha256": "1475209d15418a0034090a935cc64ce1acced432632d099f64c9ecbf72e93249"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170612GRC_63",
+    "path": "data/oddrin/Train/EQ20170612GRC_63",
+    "bytes": 56664,
+    "sha256": "6ba0f5ffcba045e160d45c910207f1539447cf25d0e3295bc41062a20479d511",
+    "role": "runtime event input",
+    "source_sha256": "6ba0f5ffcba045e160d45c910207f1539447cf25d0e3295bc41062a20479d511"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170614GTM_64",
+    "path": "data/oddrin/Train/EQ20170614GTM_64",
+    "bytes": 248800,
+    "sha256": "3ff72d6e34611ddb513c8ffd7e3db3c82594e63ac837be34a552a3b52a94baca",
+    "role": "runtime event input",
+    "source_sha256": "3ff72d6e34611ddb513c8ffd7e3db3c82594e63ac837be34a552a3b52a94baca"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170808CHN_66",
+    "path": "data/oddrin/Train/EQ20170808CHN_66",
+    "bytes": 110168,
+    "sha256": "d15fda17618094dc221339e0da4c6f3623112d8f37badd1d7dd324e6e13810ec",
+    "role": "runtime event input",
+    "source_sha256": "d15fda17618094dc221339e0da4c6f3623112d8f37badd1d7dd324e6e13810ec"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20170907MEX_67",
+    "path": "data/oddrin/Train/EQ20170907MEX_67",
+    "bytes": 351896,
+    "sha256": "83ba6f7e2a0eaa3443416635da855a45715c6a6eb7dd75bcd1a6b660d9ba88bc",
+    "role": "runtime event input",
+    "source_sha256": "83ba6f7e2a0eaa3443416635da855a45715c6a6eb7dd75bcd1a6b660d9ba88bc"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20171112CRI_71",
+    "path": "data/oddrin/Train/EQ20171112CRI_71",
+    "bytes": 32144,
+    "sha256": "8f54bc45a3f557d4755fdad8bbd279064cba4cf5483131c2540a467fc9b380e2",
+    "role": "runtime event input",
+    "source_sha256": "8f54bc45a3f557d4755fdad8bbd279064cba4cf5483131c2540a467fc9b380e2"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20171115KOR_72",
+    "path": "data/oddrin/Train/EQ20171115KOR_72",
+    "bytes": 14680,
+    "sha256": "0cd7f9625ddc1d158d1504b98dcf1b51e2732eeac071483508f88420aa7d8c5a",
+    "role": "runtime event input",
+    "source_sha256": "0cd7f9625ddc1d158d1504b98dcf1b51e2732eeac071483508f88420aa7d8c5a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20171118CHN_73",
+    "path": "data/oddrin/Train/EQ20171118CHN_73",
+    "bytes": 63328,
+    "sha256": "295ba5da3e8a358fdb084bdd032382943da21188fe7d570da30bdc7ce857cf1c",
+    "role": "runtime event input",
+    "source_sha256": "295ba5da3e8a358fdb084bdd032382943da21188fe7d570da30bdc7ce857cf1c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20171215IDN_75",
+    "path": "data/oddrin/Train/EQ20171215IDN_75",
+    "bytes": 75480,
+    "sha256": "6fbf42547c3ea3863fbcb288ba6ce74bc92c8a04921700216957ddbca12fbb4d",
+    "role": "runtime event input",
+    "source_sha256": "6fbf42547c3ea3863fbcb288ba6ce74bc92c8a04921700216957ddbca12fbb4d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20171220IRN_76",
+    "path": "data/oddrin/Train/EQ20171220IRN_76",
+    "bytes": 10208,
+    "sha256": "70820b296335f5592284de887bfb3bffbe41153a98ebac53ad5e65ad69bf22ba",
+    "role": "runtime event input",
+    "source_sha256": "70820b296335f5592284de887bfb3bffbe41153a98ebac53ad5e65ad69bf22ba"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180112MMR_77",
+    "path": "data/oddrin/Train/EQ20180112MMR_77",
+    "bytes": 47440,
+    "sha256": "9f6408d560c9bb2be2387799780f45526c359edbcd38ae83400e0a372a1a1a3e",
+    "role": "runtime event input",
+    "source_sha256": "9f6408d560c9bb2be2387799780f45526c359edbcd38ae83400e0a372a1a1a3e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180204TWN_79",
+    "path": "data/oddrin/Train/EQ20180204TWN_79",
+    "bytes": 38936,
+    "sha256": "962a665f7d2b15a251e6b4c5e5f631063d375d8ae8406ad14ee26461327c3bdf",
+    "role": "runtime event input",
+    "source_sha256": "962a665f7d2b15a251e6b4c5e5f631063d375d8ae8406ad14ee26461327c3bdf"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180216MEX_80",
+    "path": "data/oddrin/Train/EQ20180216MEX_80",
+    "bytes": 197880,
+    "sha256": "02105ee3b523e42e6ad27b47d6a9c240f5bc19e577ddaf61195299db13cdb939",
+    "role": "runtime event input",
+    "source_sha256": "02105ee3b523e42e6ad27b47d6a9c240f5bc19e577ddaf61195299db13cdb939"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180226PNG_81",
+    "path": "data/oddrin/Train/EQ20180226PNG_81",
+    "bytes": 1302216,
+    "sha256": "c89dd2ba2c386e9150fef0bf282608154b2ecc0439a0e04e06b65be68bdebd11",
+    "role": "runtime event input",
+    "source_sha256": "c89dd2ba2c386e9150fef0bf282608154b2ecc0439a0e04e06b65be68bdebd11"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180409JPN_83",
+    "path": "data/oddrin/Train/EQ20180409JPN_83",
+    "bytes": 11152,
+    "sha256": "0726748c4a1097f0f47280f50283b6aef6aa1b7c44c8d9444b5047c4975d5b19",
+    "role": "runtime event input",
+    "source_sha256": "0726748c4a1097f0f47280f50283b6aef6aa1b7c44c8d9444b5047c4975d5b19"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180502IRN_85",
+    "path": "data/oddrin/Train/EQ20180502IRN_85",
+    "bytes": 11056,
+    "sha256": "d1712f7848c89351794fd4e4b2c725ac5cbbbe5be8f550d94d5de8d257422b0e",
+    "role": "runtime event input",
+    "source_sha256": "d1712f7848c89351794fd4e4b2c725ac5cbbbe5be8f550d94d5de8d257422b0e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180528CHN_87",
+    "path": "data/oddrin/Train/EQ20180528CHN_87",
+    "bytes": 69208,
+    "sha256": "62666ab28f21580fb8f21f9ac96e4c134410200e51d2d722aae680745fa96a6d",
+    "role": "runtime event input",
+    "source_sha256": "62666ab28f21580fb8f21f9ac96e4c134410200e51d2d722aae680745fa96a6d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180729IDN_89",
+    "path": "data/oddrin/Train/EQ20180729IDN_89",
+    "bytes": 126256,
+    "sha256": "fe3af376a68f93587449287834465bcfd97d412d572a1cf64e1a8f01af4fd627",
+    "role": "runtime event input",
+    "source_sha256": "fe3af376a68f93587449287834465bcfd97d412d572a1cf64e1a8f01af4fd627"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180817CRI_90",
+    "path": "data/oddrin/Train/EQ20180817CRI_90",
+    "bytes": 25768,
+    "sha256": "d7b9c2777e7c99483fd747de3d12c4a2bfb162a1f22d3b1aeaf209da79c9fc0b",
+    "role": "runtime event input",
+    "source_sha256": "d7b9c2777e7c99483fd747de3d12c4a2bfb162a1f22d3b1aeaf209da79c9fc0b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180821VEN_92",
+    "path": "data/oddrin/Train/EQ20180821VEN_92",
+    "bytes": 298792,
+    "sha256": "2c666b11bbb2ab9ac11639c7c38ef0065c1914a84873141d102ead3bcb66de5d",
+    "role": "runtime event input",
+    "source_sha256": "2c666b11bbb2ab9ac11639c7c38ef0065c1914a84873141d102ead3bcb66de5d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180826IRN_93",
+    "path": "data/oddrin/Train/EQ20180826IRN_93",
+    "bytes": 53912,
+    "sha256": "c2645e9b1f5c6e1831d9bc39e98a84dbb0ddd1f607550a26d0d7383627d47c70",
+    "role": "runtime event input",
+    "source_sha256": "c2645e9b1f5c6e1831d9bc39e98a84dbb0ddd1f607550a26d0d7383627d47c70"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180906ECU_95",
+    "path": "data/oddrin/Train/EQ20180906ECU_95",
+    "bytes": 89984,
+    "sha256": "9bcf67b337d08feb8e6740991b9214664ebef49de8408fb02bc62c6cbe2d009b",
+    "role": "runtime event input",
+    "source_sha256": "9bcf67b337d08feb8e6740991b9214664ebef49de8408fb02bc62c6cbe2d009b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180906JPN_94",
+    "path": "data/oddrin/Train/EQ20180906JPN_94",
+    "bytes": 128912,
+    "sha256": "a0996cfe139cf4f26af43f5fbeb569152f3cf348b4626d15516bec99f975ba04",
+    "role": "runtime event input",
+    "source_sha256": "a0996cfe139cf4f26af43f5fbeb569152f3cf348b4626d15516bec99f975ba04"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20180908CHN_96",
+    "path": "data/oddrin/Train/EQ20180908CHN_96",
+    "bytes": 20568,
+    "sha256": "a0f8e3aab9b68aab8c9c3c2d52881b88101854dbe05b1cbd6ec4b7ef8f09e26e",
+    "role": "runtime event input",
+    "source_sha256": "a0f8e3aab9b68aab8c9c3c2d52881b88101854dbe05b1cbd6ec4b7ef8f09e26e"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20181216CHN_100",
+    "path": "data/oddrin/Train/EQ20181216CHN_100",
+    "bytes": 43792,
+    "sha256": "2cfa8b9aa561fc02ffb85fa7c269942565e443f523f592088ac801861e520be5",
+    "role": "runtime event input",
+    "source_sha256": "2cfa8b9aa561fc02ffb85fa7c269942565e443f523f592088ac801861e520be5"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20181222MOZ_101",
+    "path": "data/oddrin/Train/EQ20181222MOZ_101",
+    "bytes": 24616,
+    "sha256": "cf3901c862d45ff5cc19c4162d8e0de6de8f04ec4b18d8d1f36cc1dea0899eaa",
+    "role": "runtime event input",
+    "source_sha256": "cf3901c862d45ff5cc19c4162d8e0de6de8f04ec4b18d8d1f36cc1dea0899eaa"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20181226ITA_102",
+    "path": "data/oddrin/Train/EQ20181226ITA_102",
+    "bytes": 4160,
+    "sha256": "a525a019e350c37ea7eb695b366aee5f83f07531840e4e190ff397e7d180ce5c",
+    "role": "runtime event input",
+    "source_sha256": "a525a019e350c37ea7eb695b366aee5f83f07531840e4e190ff397e7d180ce5c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190228IDN_104",
+    "path": "data/oddrin/Train/EQ20190228IDN_104",
+    "bytes": 15536,
+    "sha256": "02f4273903d41053cf55e7a65c46b8690e37c1bff24718feb803464fbb0191fc",
+    "role": "runtime event input",
+    "source_sha256": "02f4273903d41053cf55e7a65c46b8690e37c1bff24718feb803464fbb0191fc"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190317IDN_105",
+    "path": "data/oddrin/Train/EQ20190317IDN_105",
+    "bytes": 9920,
+    "sha256": "edf1b01ad4910db7564b89b0a448c99365ad61967ad0e811a87e4c7c153f6f69",
+    "role": "runtime event input",
+    "source_sha256": "edf1b01ad4910db7564b89b0a448c99365ad61967ad0e811a87e4c7c153f6f69"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190422PHL_106",
+    "path": "data/oddrin/Train/EQ20190422PHL_106",
+    "bytes": 47504,
+    "sha256": "a91ee97f6bc46d389b92feae31460ffbc01d18bc80810286fc59f64dfaeea404",
+    "role": "runtime event input",
+    "source_sha256": "a91ee97f6bc46d389b92feae31460ffbc01d18bc80810286fc59f64dfaeea404"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190507PNG_107",
+    "path": "data/oddrin/Train/EQ20190507PNG_107",
+    "bytes": 329616,
+    "sha256": "2549ac8c2cabf742f80cc30e00a3037762438d6be3acb9b1f63ddd1a31c9da64",
+    "role": "runtime event input",
+    "source_sha256": "2549ac8c2cabf742f80cc30e00a3037762438d6be3acb9b1f63ddd1a31c9da64"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190514PNG_109",
+    "path": "data/oddrin/Train/EQ20190514PNG_109",
+    "bytes": 79520,
+    "sha256": "f9d6917801644f0f720d92d0fd89cb017020413ce0869406b23e9f23ee28dda7",
+    "role": "runtime event input",
+    "source_sha256": "f9d6917801644f0f720d92d0fd89cb017020413ce0869406b23e9f23ee28dda7"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190601ALB_110",
+    "path": "data/oddrin/Train/EQ20190601ALB_110",
+    "bytes": 8776,
+    "sha256": "c253480e5c5bced4b713f7ab5067ebc6e9841c2e461db1eadc0064437af9a186",
+    "role": "runtime event input",
+    "source_sha256": "c253480e5c5bced4b713f7ab5067ebc6e9841c2e461db1eadc0064437af9a186"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190620IDN_113",
+    "path": "data/oddrin/Train/EQ20190620IDN_113",
+    "bytes": 56432,
+    "sha256": "cf9dcecbf00932975fe2d1406753a1459fba1ad5b41a97139357262de4a3cf7a",
+    "role": "runtime event input",
+    "source_sha256": "cf9dcecbf00932975fe2d1406753a1459fba1ad5b41a97139357262de4a3cf7a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190704USA_114",
+    "path": "data/oddrin/Train/EQ20190704USA_114",
+    "bytes": 76448,
+    "sha256": "6b72ab1af08be32ec8739e572e39d40aab6fff0ce8329188ab9536ebd85d1006",
+    "role": "runtime event input",
+    "source_sha256": "6b72ab1af08be32ec8739e572e39d40aab6fff0ce8329188ab9536ebd85d1006"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190708IRN_115",
+    "path": "data/oddrin/Train/EQ20190708IRN_115",
+    "bytes": 33112,
+    "sha256": "ef384da77ea991ed4ec9bdb245b7fdbb9efbc690c6509159e3e0ddab84a70c8c",
+    "role": "runtime event input",
+    "source_sha256": "ef384da77ea991ed4ec9bdb245b7fdbb9efbc690c6509159e3e0ddab84a70c8c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190714IDN_118",
+    "path": "data/oddrin/Train/EQ20190714IDN_118",
+    "bytes": 71488,
+    "sha256": "ae9f8343a893979a47af27bfca71bc5ef19cbac33fd5280f3d7e9ad5c7e515ca",
+    "role": "runtime event input",
+    "source_sha256": "ae9f8343a893979a47af27bfca71bc5ef19cbac33fd5280f3d7e9ad5c7e515ca"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190808TUR_119",
+    "path": "data/oddrin/Train/EQ20190808TUR_119",
+    "bytes": 30736,
+    "sha256": "83433ec1c26bb56f55549b9a6ff98d32b3ade874dc2857a3048b1160e98cd5c5",
+    "role": "runtime event input",
+    "source_sha256": "83433ec1c26bb56f55549b9a6ff98d32b3ade874dc2857a3048b1160e98cd5c5"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190908CHN_120",
+    "path": "data/oddrin/Train/EQ20190908CHN_120",
+    "bytes": 7640,
+    "sha256": "dd05d96f5dcb29969ef4fbd5f35d5b94449827b615059de84028f742837d1e1a",
+    "role": "runtime event input",
+    "source_sha256": "dd05d96f5dcb29969ef4fbd5f35d5b94449827b615059de84028f742837d1e1a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190921ALB_121",
+    "path": "data/oddrin/Train/EQ20190921ALB_121",
+    "bytes": 28360,
+    "sha256": "2ed2ec93c91604c84b4157921991931119b5f3606abf8d2fbc0a06ca068c8138",
+    "role": "runtime event input",
+    "source_sha256": "2ed2ec93c91604c84b4157921991931119b5f3606abf8d2fbc0a06ca068c8138"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20190924PAK_122",
+    "path": "data/oddrin/Train/EQ20190924PAK_122",
+    "bytes": 30888,
+    "sha256": "d74a0b00a62c06e4a4b422b042ed64b9f594ed21575d8883bf6550d304f1e641",
+    "role": "runtime event input",
+    "source_sha256": "d74a0b00a62c06e4a4b422b042ed64b9f594ed21575d8883bf6550d304f1e641"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191029PHL_125",
+    "path": "data/oddrin/Train/EQ20191029PHL_125",
+    "bytes": 134264,
+    "sha256": "f5b4b4b2fa0527bf007ff54f765d18ccf21a8cde35b04bf6f9debc00466d095d",
+    "role": "runtime event input",
+    "source_sha256": "f5b4b4b2fa0527bf007ff54f765d18ccf21a8cde35b04bf6f9debc00466d095d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191108IRN_127",
+    "path": "data/oddrin/Train/EQ20191108IRN_127",
+    "bytes": 97816,
+    "sha256": "5e6a72f29dfcc24de69fc240927e5bd376f1c89139bb606bec09bd07e3b5e80c",
+    "role": "runtime event input",
+    "source_sha256": "5e6a72f29dfcc24de69fc240927e5bd376f1c89139bb606bec09bd07e3b5e80c"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191117MAR_129",
+    "path": "data/oddrin/Train/EQ20191117MAR_129",
+    "bytes": 6416,
+    "sha256": "d3fb51593262b7ec5f89340c1ebc687c3822acd97579224f4b8313c725530977",
+    "role": "runtime event input",
+    "source_sha256": "d3fb51593262b7ec5f89340c1ebc687c3822acd97579224f4b8313c725530977"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191118PHL_130",
+    "path": "data/oddrin/Train/EQ20191118PHL_130",
+    "bytes": 73568,
+    "sha256": "209897450ae3b96e3bf71564ba17f5a5a3a306a4a848f33c18e5d045ce765f95",
+    "role": "runtime event input",
+    "source_sha256": "209897450ae3b96e3bf71564ba17f5a5a3a306a4a848f33c18e5d045ce765f95"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191125CHN_132",
+    "path": "data/oddrin/Train/EQ20191125CHN_132",
+    "bytes": 24088,
+    "sha256": "44a1319237746cbc0e4fad51094932e95d1d8a2680608f1b86aa63d863621e74",
+    "role": "runtime event input",
+    "source_sha256": "44a1319237746cbc0e4fad51094932e95d1d8a2680608f1b86aa63d863621e74"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191126BIH_136",
+    "path": "data/oddrin/Train/EQ20191126BIH_136",
+    "bytes": 44064,
+    "sha256": "168778af0b8148827f11fb36de050ef9b4445ef12f6d672035660bd40d0364f8",
+    "role": "runtime event input",
+    "source_sha256": "168778af0b8148827f11fb36de050ef9b4445ef12f6d672035660bd40d0364f8"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191209ITA_134",
+    "path": "data/oddrin/Train/EQ20191209ITA_134",
+    "bytes": 4528,
+    "sha256": "28f66f5785104411fc7010bcc22c0978da8e68fb1c7be155eeffa72822d81f29",
+    "role": "runtime event input",
+    "source_sha256": "28f66f5785104411fc7010bcc22c0978da8e68fb1c7be155eeffa72822d81f29"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20191215PHL_135",
+    "path": "data/oddrin/Train/EQ20191215PHL_135",
+    "bytes": 139480,
+    "sha256": "855803835c0cdfd13855196565da6f2fe5f60cc2810b09a0c73e1a96ac07248f",
+    "role": "runtime event input",
+    "source_sha256": "855803835c0cdfd13855196565da6f2fe5f60cc2810b09a0c73e1a96ac07248f"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200106PRI_137",
+    "path": "data/oddrin/Train/EQ20200106PRI_137",
+    "bytes": 57544,
+    "sha256": "93b40d0e75c3e849110c68e9349dcd4da2725442cdc0deec81b5728fdf9ae32a",
+    "role": "runtime event input",
+    "source_sha256": "93b40d0e75c3e849110c68e9349dcd4da2725442cdc0deec81b5728fdf9ae32a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200223IRN_141",
+    "path": "data/oddrin/Train/EQ20200223IRN_141",
+    "bytes": 43968,
+    "sha256": "ce1c95daf402d4bde184af6329286bb883844f0faf82397d66c7c30709b9fc24",
+    "role": "runtime event input",
+    "source_sha256": "ce1c95daf402d4bde184af6329286bb883844f0faf82397d66c7c30709b9fc24"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200318USA_142",
+    "path": "data/oddrin/Train/EQ20200318USA_142",
+    "bytes": 25264,
+    "sha256": "ad9d6e3cc706c8aeef5ecf174aa93fe41ca72e3eb9894c214df49aca3450809b",
+    "role": "runtime event input",
+    "source_sha256": "ad9d6e3cc706c8aeef5ecf174aa93fe41ca72e3eb9894c214df49aca3450809b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200322HRV_143",
+    "path": "data/oddrin/Train/EQ20200322HRV_143",
+    "bytes": 48528,
+    "sha256": "c6a37489877c08eb4da4c59800f7979ca21b84b580457ba8a6b13e8f3929e062",
+    "role": "runtime event input",
+    "source_sha256": "c6a37489877c08eb4da4c59800f7979ca21b84b580457ba8a6b13e8f3929e062"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200502PRI_144",
+    "path": "data/oddrin/Train/EQ20200502PRI_144",
+    "bytes": 7408,
+    "sha256": "39fd119a8cc31dc446c1ab8d49416856ce894008101552d9fcffa96c283172ff",
+    "role": "runtime event input",
+    "source_sha256": "39fd119a8cc31dc446c1ab8d49416856ce894008101552d9fcffa96c283172ff"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200623MEX_145",
+    "path": "data/oddrin/Train/EQ20200623MEX_145",
+    "bytes": 284408,
+    "sha256": "02d2357993e6b7ff66341dc515d4c511e48ab0ef4365ccfa3875d361d8e900a0",
+    "role": "runtime event input",
+    "source_sha256": "02d2357993e6b7ff66341dc515d4c511e48ab0ef4365ccfa3875d361d8e900a0"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200809USA_147",
+    "path": "data/oddrin/Train/EQ20200809USA_147",
+    "bytes": 15472,
+    "sha256": "d1065224cd5c671f7de384d543feb2ef84f2d579cd2ba90d8ba47b894dc90b1d",
+    "role": "runtime event input",
+    "source_sha256": "d1065224cd5c671f7de384d543feb2ef84f2d579cd2ba90d8ba47b894dc90b1d"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200813PAK_148",
+    "path": "data/oddrin/Train/EQ20200813PAK_148",
+    "bytes": 26048,
+    "sha256": "2d07ac1d3a7da1ebe79d23271960cc54b3344c79cfba1762f9efbdb2f591d52a",
+    "role": "runtime event input",
+    "source_sha256": "2d07ac1d3a7da1ebe79d23271960cc54b3344c79cfba1762f9efbdb2f591d52a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20200818PHL_149",
+    "path": "data/oddrin/Train/EQ20200818PHL_149",
+    "bytes": 96896,
+    "sha256": "7c2c6dc6347275e2b7e9b134fcb48032dea9015317bb21367e4769260fe06347",
+    "role": "runtime event input",
+    "source_sha256": "7c2c6dc6347275e2b7e9b134fcb48032dea9015317bb21367e4769260fe06347"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20201229HRV_151",
+    "path": "data/oddrin/Train/EQ20201229HRV_151",
+    "bytes": 279864,
+    "sha256": "ffcd102aaedfd3705456d360c754b21fafabfc4074f965ea903ef7a912bccc5a",
+    "role": "runtime event input",
+    "source_sha256": "ffcd102aaedfd3705456d360c754b21fafabfc4074f965ea903ef7a912bccc5a"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210114IDN_152",
+    "path": "data/oddrin/Train/EQ20210114IDN_152",
+    "bytes": 32976,
+    "sha256": "c00dc95a6894f55ebdb352da5ed7bd70f256e58a6891d68bbfad503d9c74e7b0",
+    "role": "runtime event input",
+    "source_sha256": "c00dc95a6894f55ebdb352da5ed7bd70f256e58a6891d68bbfad503d9c74e7b0"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210207PHL_154",
+    "path": "data/oddrin/Train/EQ20210207PHL_154",
+    "bytes": 54848,
+    "sha256": "d042513e6272f98d523d92c6e2f85e4b0f0216e601aa18e4e9f4746fb384bff2",
+    "role": "runtime event input",
+    "source_sha256": "d042513e6272f98d523d92c6e2f85e4b0f0216e601aa18e4e9f4746fb384bff2"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210213JPN_155",
+    "path": "data/oddrin/Train/EQ20210213JPN_155",
+    "bytes": 231384,
+    "sha256": "15932af81ab687cf32b9c6a0c6971ae3386667f3d649aec32940dd57986545b8",
+    "role": "runtime event input",
+    "source_sha256": "15932af81ab687cf32b9c6a0c6971ae3386667f3d649aec32940dd57986545b8"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210303GRC_157",
+    "path": "data/oddrin/Train/EQ20210303GRC_157",
+    "bytes": 64400,
+    "sha256": "a341f95035c40cc15f3910a282ce11ce30d073b0cfa00bbe9693bb37ec4c3563",
+    "role": "runtime event input",
+    "source_sha256": "a341f95035c40cc15f3910a282ce11ce30d073b0cfa00bbe9693bb37ec4c3563"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210324CHN_158",
+    "path": "data/oddrin/Train/EQ20210324CHN_158",
+    "bytes": 11864,
+    "sha256": "d89f0abe3dd3b93b5bb36c7746e03e6f0ed1fe2010819951e111924fbe00669b",
+    "role": "runtime event input",
+    "source_sha256": "d89f0abe3dd3b93b5bb36c7746e03e6f0ed1fe2010819951e111924fbe00669b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210410IDN_159",
+    "path": "data/oddrin/Train/EQ20210410IDN_159",
+    "bytes": 19984,
+    "sha256": "4476852c4e08b56f9e67e97ea391a61d2e1a4a2e666aae5a1525270f8f044b75",
+    "role": "runtime event input",
+    "source_sha256": "4476852c4e08b56f9e67e97ea391a61d2e1a4a2e666aae5a1525270f8f044b75"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210517IRN_161",
+    "path": "data/oddrin/Train/EQ20210517IRN_161",
+    "bytes": 19928,
+    "sha256": "97e9717362f27bfd2125c0bdfc093dc7e53e8abfce89bb413ec6177e5abb1d7b",
+    "role": "runtime event input",
+    "source_sha256": "97e9717362f27bfd2125c0bdfc093dc7e53e8abfce89bb413ec6177e5abb1d7b"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210521CHN_162",
+    "path": "data/oddrin/Train/EQ20210521CHN_162",
+    "bytes": 48656,
+    "sha256": "12aa18d4a154baa581e950168a4c5afaff4012116b7f3bcab55a3e7cef2a36b0",
+    "role": "runtime event input",
+    "source_sha256": "12aa18d4a154baa581e950168a4c5afaff4012116b7f3bcab55a3e7cef2a36b0"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20210710TJK_163",
+    "path": "data/oddrin/Train/EQ20210710TJK_163",
+    "bytes": 23680,
+    "sha256": "826811b05136a3212caecf577ef76761793b249abf642b7346a14912ba6b4dfb",
+    "role": "runtime event input",
+    "source_sha256": "826811b05136a3212caecf577ef76761793b249abf642b7346a14912ba6b4dfb"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20220622AFG_165",
+    "path": "data/oddrin/Train/EQ20220622AFG_165",
+    "bytes": 51544,
+    "sha256": "3e2a7a51ee2c139e91cdcf0bd0dfb02c6bc4c8b99dd2f61a86a968993f6afa68",
+    "role": "runtime event input",
+    "source_sha256": "3e2a7a51ee2c139e91cdcf0bd0dfb02c6bc4c8b99dd2f61a86a968993f6afa68"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20220702IRN_166",
+    "path": "data/oddrin/Train/EQ20220702IRN_166",
+    "bytes": 68360,
+    "sha256": "781c9e34b0221f1d1dd36c3304933f0a8fe18afaa196eee3cd564fee38ad63be",
+    "role": "runtime event input",
+    "source_sha256": "781c9e34b0221f1d1dd36c3304933f0a8fe18afaa196eee3cd564fee38ad63be"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20221121IDN_168",
+    "path": "data/oddrin/Train/EQ20221121IDN_168",
+    "bytes": 19648,
+    "sha256": "ae6529c31307f92c11f43a46a308bbeb9d2b382720d83ee017ac6885ed29a14f",
+    "role": "runtime event input",
+    "source_sha256": "ae6529c31307f92c11f43a46a308bbeb9d2b382720d83ee017ac6885ed29a14f"
+  },
+  {
+    "source": "data/processed/oddrin/Train/EQ20230908MAR_171",
+    "path": "data/oddrin/Train/EQ20230908MAR_171",
+    "bytes": 333336,
+    "sha256": "eca08152ad98b54e5767d83bd4d02bb721d600eec29eb7bc806ca81c548ffc03",
+    "role": "runtime event input",
+    "source_sha256": "eca08152ad98b54e5767d83bd4d02bb721d600eec29eb7bc806ca81c548ffc03"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20080203COD_1",
+    "path": "data/oddrin/Test/EQ20080203COD_1",
+    "bytes": 19664,
+    "sha256": "2fb68096c46ff817018ba0666f03e8132cac04e7213099bc7da2f3c9c7199dae",
+    "role": "runtime event input",
+    "source_sha256": "2fb68096c46ff817018ba0666f03e8132cac04e7213099bc7da2f3c9c7199dae"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20110720UZB_3",
+    "path": "data/oddrin/Test/EQ20110720UZB_3",
+    "bytes": 76960,
+    "sha256": "6e9d0bcf08ca55699fa92a5db1367b1cb44ba65ed44ea0505c97641a60065920",
+    "role": "runtime event input",
+    "source_sha256": "6e9d0bcf08ca55699fa92a5db1367b1cb44ba65ed44ea0505c97641a60065920"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20130209COL_5",
+    "path": "data/oddrin/Test/EQ20130209COL_5",
+    "bytes": 340832,
+    "sha256": "436f33ede2b2566e2b3c1306a2d8a4dc06750da72f89e0e2db5078e63933e816",
+    "role": "runtime event input",
+    "source_sha256": "436f33ede2b2566e2b3c1306a2d8a4dc06750da72f89e0e2db5078e63933e816"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20130420CHN_8",
+    "path": "data/oddrin/Test/EQ20130420CHN_8",
+    "bytes": 172432,
+    "sha256": "2306cc3eaef4659d69bc202c8b4a836bca15ea6cd95b9ac799270f4fcd4d533d",
+    "role": "runtime event input",
+    "source_sha256": "2306cc3eaef4659d69bc202c8b4a836bca15ea6cd95b9ac799270f4fcd4d533d"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20130501IND_9",
+    "path": "data/oddrin/Test/EQ20130501IND_9",
+    "bytes": 11872,
+    "sha256": "179280b06ce9a266d03517de33073c2d5aeb862339b9e1e21e5a3bf2e88bd8db",
+    "role": "runtime event input",
+    "source_sha256": "179280b06ce9a266d03517de33073c2d5aeb862339b9e1e21e5a3bf2e88bd8db"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20131128IRN_17",
+    "path": "data/oddrin/Test/EQ20131128IRN_17",
+    "bytes": 38416,
+    "sha256": "47a361152c5469792e92357e30698a5cc96461ab15198a06c97c4071dbb05cc5",
+    "role": "runtime event input",
+    "source_sha256": "47a361152c5469792e92357e30698a5cc96461ab15198a06c97c4071dbb05cc5"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140126GRC_18",
+    "path": "data/oddrin/Test/EQ20140126GRC_18",
+    "bytes": 12464,
+    "sha256": "a13c28309d34e32742fa36b5adc1df9a336be8234fe1c774a848864f342edb10",
+    "role": "runtime event input",
+    "source_sha256": "a13c28309d34e32742fa36b5adc1df9a336be8234fe1c774a848864f342edb10"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140410NIC_20",
+    "path": "data/oddrin/Test/EQ20140410NIC_20",
+    "bytes": 40592,
+    "sha256": "5a4689c3fc23b22ae315db3d8a061af69210def4b36f71cad09e08b055c47d45",
+    "role": "runtime event input",
+    "source_sha256": "5a4689c3fc23b22ae315db3d8a061af69210def4b36f71cad09e08b055c47d45"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140707GTM_23",
+    "path": "data/oddrin/Test/EQ20140707GTM_23",
+    "bytes": 109848,
+    "sha256": "2f3c115d724455582449e0b00d8a31f3c7204f58eb2dbc3a878a7dbad2a4ef21",
+    "role": "runtime event input",
+    "source_sha256": "2f3c115d724455582449e0b00d8a31f3c7204f58eb2dbc3a878a7dbad2a4ef21"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140801DZA_24",
+    "path": "data/oddrin/Test/EQ20140801DZA_24",
+    "bytes": 10352,
+    "sha256": "9b6c2670c13b050f63710e58cf3c2c898d0f80e34c28d253dc7b8624cea720cc",
+    "role": "runtime event input",
+    "source_sha256": "9b6c2670c13b050f63710e58cf3c2c898d0f80e34c28d253dc7b8624cea720cc"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140803CHN_25",
+    "path": "data/oddrin/Test/EQ20140803CHN_25",
+    "bytes": 72152,
+    "sha256": "89afea8e38dcf517e95bec6f576095fa6f2a03afdb73a38418dca246b33376a7",
+    "role": "runtime event input",
+    "source_sha256": "89afea8e38dcf517e95bec6f576095fa6f2a03afdb73a38418dca246b33376a7"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20140818IRN_26",
+    "path": "data/oddrin/Test/EQ20140818IRN_26",
+    "bytes": 103880,
+    "sha256": "ca20b60e726f875764ecdfcf34d1329841d2984fcac80a0277a4009a192419d4",
+    "role": "runtime event input",
+    "source_sha256": "ca20b60e726f875764ecdfcf34d1329841d2984fcac80a0277a4009a192419d4"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20151104TLS_34",
+    "path": "data/oddrin/Test/EQ20151104TLS_34",
+    "bytes": 26496,
+    "sha256": "e7a2886497b1d463f829cbc16c67d96f9e34d37d6e9d0ea4717495c8a0bac85e",
+    "role": "runtime event input",
+    "source_sha256": "e7a2886497b1d463f829cbc16c67d96f9e34d37d6e9d0ea4717495c8a0bac85e"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20160518ECU_40",
+    "path": "data/oddrin/Test/EQ20160518ECU_40",
+    "bytes": 120464,
+    "sha256": "9fa20444f3d2cc95fe2489b9803a0a37ef406c2fbfded8df3a5b2516088cc346",
+    "role": "runtime event input",
+    "source_sha256": "9fa20444f3d2cc95fe2489b9803a0a37ef406c2fbfded8df3a5b2516088cc346"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20160814PER_42",
+    "path": "data/oddrin/Test/EQ20160814PER_42",
+    "bytes": 14384,
+    "sha256": "c9f3f2470a4b99956c5de9a92435bab0e0fd0d8e2796a0691f932a3c875da42a",
+    "role": "runtime event input",
+    "source_sha256": "c9f3f2470a4b99956c5de9a92435bab0e0fd0d8e2796a0691f932a3c875da42a"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20161017CHN_46",
+    "path": "data/oddrin/Test/EQ20161017CHN_46",
+    "bytes": 31248,
+    "sha256": "6c5404a76c175c34e395df94506e510bbfb02ffe470629317ae08980583971a1",
+    "role": "runtime event input",
+    "source_sha256": "6c5404a76c175c34e395df94506e510bbfb02ffe470629317ae08980583971a1"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20161021JPN_47",
+    "path": "data/oddrin/Test/EQ20161021JPN_47",
+    "bytes": 43696,
+    "sha256": "3a0c043a9b226bdf8488e39789b1a9c4a6699b87f8c1e4b9e0b9a06374de04e2",
+    "role": "runtime event input",
+    "source_sha256": "3a0c043a9b226bdf8488e39789b1a9c4a6699b87f8c1e4b9e0b9a06374de04e2"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20161201PER_50",
+    "path": "data/oddrin/Test/EQ20161201PER_50",
+    "bytes": 39952,
+    "sha256": "ecad18c60e30e4dc8c1f61268537dace3007aae8fa2bb6a999368a8f5105b199",
+    "role": "runtime event input",
+    "source_sha256": "ecad18c60e30e4dc8c1f61268537dace3007aae8fa2bb6a999368a8f5105b199"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20161207IDN_51",
+    "path": "data/oddrin/Test/EQ20161207IDN_51",
+    "bytes": 59152,
+    "sha256": "b1c5fb86dabbdc5697a631920995fbeba499ff0aedf3c92b09acc3bde7a64e66",
+    "role": "runtime event input",
+    "source_sha256": "b1c5fb86dabbdc5697a631920995fbeba499ff0aedf3c92b09acc3bde7a64e66"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20161219ECU_53",
+    "path": "data/oddrin/Test/EQ20161219ECU_53",
+    "bytes": 8768,
+    "sha256": "0e5dde7836810870d70f80e28f457df578b1bb53b41efe392d14cc53916163cb",
+    "role": "runtime event input",
+    "source_sha256": "0e5dde7836810870d70f80e28f457df578b1bb53b41efe392d14cc53916163cb"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20170408PHL_58",
+    "path": "data/oddrin/Test/EQ20170408PHL_58",
+    "bytes": 18920,
+    "sha256": "8ee19e509b5503a5f0cc9d3eada75d168f9d08371554b47da251b362e62c15ea",
+    "role": "runtime event input",
+    "source_sha256": "8ee19e509b5503a5f0cc9d3eada75d168f9d08371554b47da251b362e62c15ea"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20170706PHL_65",
+    "path": "data/oddrin/Test/EQ20170706PHL_65",
+    "bytes": 41240,
+    "sha256": "ebd4c4e7e85e6f47e0b10a74c3d7316c725460ced0adfc32d4ffb192385159c5",
+    "role": "runtime event input",
+    "source_sha256": "ebd4c4e7e85e6f47e0b10a74c3d7316c725460ced0adfc32d4ffb192385159c5"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20170919MEX_68",
+    "path": "data/oddrin/Test/EQ20170919MEX_68",
+    "bytes": 755088,
+    "sha256": "83260a890b0fc81d084c255e4dd3005c400b5f83f0ff3cbb55c8fdeaf4e184fe",
+    "role": "runtime event input",
+    "source_sha256": "83260a890b0fc81d084c255e4dd3005c400b5f83f0ff3cbb55c8fdeaf4e184fe"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20170924PHL_69",
+    "path": "data/oddrin/Test/EQ20170924PHL_69",
+    "bytes": 25472,
+    "sha256": "c420fccd26cf36a611844b51cf8c559da8597278beac8c78af31abc3bdcc69be",
+    "role": "runtime event input",
+    "source_sha256": "c420fccd26cf36a611844b51cf8c559da8597278beac8c78af31abc3bdcc69be"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20171112IRN_70",
+    "path": "data/oddrin/Test/EQ20171112IRN_70",
+    "bytes": 1147816,
+    "sha256": "c9eeb9e698a7e01ea30bf1319a9e63775b00cc9e0e737c9496a61f27eeb29e4e",
+    "role": "runtime event input",
+    "source_sha256": "c9eeb9e698a7e01ea30bf1319a9e63775b00cc9e0e737c9496a61f27eeb29e4e"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20171201IRN_74",
+    "path": "data/oddrin/Test/EQ20171201IRN_74",
+    "bytes": 64344,
+    "sha256": "c1d54b4076a321dd93dd50393b8f5028858f2a9be1a44b406a6304fac4285828",
+    "role": "runtime event input",
+    "source_sha256": "c1d54b4076a321dd93dd50393b8f5028858f2a9be1a44b406a6304fac4285828"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180114PER_78",
+    "path": "data/oddrin/Test/EQ20180114PER_78",
+    "bytes": 204304,
+    "sha256": "91f74e4280fc65910248366b36611aa019a416dd1a3ff6b53a5d8bb521d315b8",
+    "role": "runtime event input",
+    "source_sha256": "91f74e4280fc65910248366b36611aa019a416dd1a3ff6b53a5d8bb521d315b8"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180308MWI_82",
+    "path": "data/oddrin/Test/EQ20180308MWI_82",
+    "bytes": 23400,
+    "sha256": "229b5662575b2cb379d14c39f2cecb659daa3860cca7fb366f1c21b6774388af",
+    "role": "runtime event input",
+    "source_sha256": "229b5662575b2cb379d14c39f2cecb659daa3860cca7fb366f1c21b6774388af"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180418IDN_84",
+    "path": "data/oddrin/Test/EQ20180418IDN_84",
+    "bytes": 1280,
+    "sha256": "4cc8a505ad2aa4b4d6d9fb09450eae6f50e585c84787da3a4e7c688043ba1be0",
+    "role": "runtime event input",
+    "source_sha256": "4cc8a505ad2aa4b4d6d9fb09450eae6f50e585c84787da3a4e7c688043ba1be0"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180506SLV_86",
+    "path": "data/oddrin/Test/EQ20180506SLV_86",
+    "bytes": 5888,
+    "sha256": "137e9ef67ff9b08937eadc2449000b37e22ef42d72e55c7fc378171ee26bbf6e",
+    "role": "runtime event input",
+    "source_sha256": "137e9ef67ff9b08937eadc2449000b37e22ef42d72e55c7fc378171ee26bbf6e"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180618JPN_88",
+    "path": "data/oddrin/Test/EQ20180618JPN_88",
+    "bytes": 32384,
+    "sha256": "0b45bae5b8a4b7d8c37bee4e17a0dab4c03bd03ad98b498e266bceda2cef9dec",
+    "role": "runtime event input",
+    "source_sha256": "0b45bae5b8a4b7d8c37bee4e17a0dab4c03bd03ad98b498e266bceda2cef9dec"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20180822VUT_91",
+    "path": "data/oddrin/Test/EQ20180822VUT_91",
+    "bytes": 17552,
+    "sha256": "3799c6b5d8c7f1de147e465f939be26bca77c54d871bdd1378ca68f6a4da74bb",
+    "role": "runtime event input",
+    "source_sha256": "3799c6b5d8c7f1de147e465f939be26bca77c54d871bdd1378ca68f6a4da74bb"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20181006HTI_97",
+    "path": "data/oddrin/Test/EQ20181006HTI_97",
+    "bytes": 14424,
+    "sha256": "5448ada4538252b690f37427c5d0f00adfebd2835b6e16b0986ef21012a139dc",
+    "role": "runtime event input",
+    "source_sha256": "5448ada4538252b690f37427c5d0f00adfebd2835b6e16b0986ef21012a139dc"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20181125IRN_98",
+    "path": "data/oddrin/Test/EQ20181125IRN_98",
+    "bytes": 40160,
+    "sha256": "9ecb607a3de4ece12a27b18a509d4694d93942b32030094da3b07e777b4ccb2d",
+    "role": "runtime event input",
+    "source_sha256": "9ecb607a3de4ece12a27b18a509d4694d93942b32030094da3b07e777b4ccb2d"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20181130USA_99",
+    "path": "data/oddrin/Test/EQ20181130USA_99",
+    "bytes": 806368,
+    "sha256": "f838dd893a713f4424c4b67fbe158d2cc70089495c1de89741ea8353e57ef4c8",
+    "role": "runtime event input",
+    "source_sha256": "f838dd893a713f4424c4b67fbe158d2cc70089495c1de89741ea8353e57ef4c8"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190205AZE_103",
+    "path": "data/oddrin/Test/EQ20190205AZE_103",
+    "bytes": 5392,
+    "sha256": "c1978de779e4f34559ddeaf2b5df24a0139b958337d607cc4187db4d59254fe5",
+    "role": "runtime event input",
+    "source_sha256": "c1978de779e4f34559ddeaf2b5df24a0139b958337d607cc4187db4d59254fe5"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190514PAN_108",
+    "path": "data/oddrin/Test/EQ20190514PAN_108",
+    "bytes": 79520,
+    "sha256": "f9d6917801644f0f720d92d0fd89cb017020413ce0869406b23e9f23ee28dda7",
+    "role": "runtime event input",
+    "source_sha256": "f9d6917801644f0f720d92d0fd89cb017020413ce0869406b23e9f23ee28dda7"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190617CHN_111",
+    "path": "data/oddrin/Test/EQ20190617CHN_111",
+    "bytes": 59616,
+    "sha256": "197c4cb3c6483ce42b729602918148418be85a5da550b7c3ad967ba6f68d530a",
+    "role": "runtime event input",
+    "source_sha256": "197c4cb3c6483ce42b729602918148418be85a5da550b7c3ad967ba6f68d530a"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190618JPN_112",
+    "path": "data/oddrin/Test/EQ20190618JPN_112",
+    "bytes": 78224,
+    "sha256": "5af669147284ddfefecd04d57c1a0d2c496be83443764cbaaf960d5a398c9d96",
+    "role": "runtime event input",
+    "source_sha256": "5af669147284ddfefecd04d57c1a0d2c496be83443764cbaaf960d5a398c9d96"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190709PHL_116",
+    "path": "data/oddrin/Test/EQ20190709PHL_116",
+    "bytes": 13744,
+    "sha256": "f9b0a66919b415beaf06014fc72268765ea49495f1db5c001cd1e416b850bbda",
+    "role": "runtime event input",
+    "source_sha256": "f9b0a66919b415beaf06014fc72268765ea49495f1db5c001cd1e416b850bbda"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190713PHL_117",
+    "path": "data/oddrin/Test/EQ20190713PHL_117",
+    "bytes": 16688,
+    "sha256": "201bcfa2c8f221b1c8610e99ee858978e58d80cbda4f910224d385b3dfeb3462",
+    "role": "runtime event input",
+    "source_sha256": "201bcfa2c8f221b1c8610e99ee858978e58d80cbda4f910224d385b3dfeb3462"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20190926IDN_123",
+    "path": "data/oddrin/Test/EQ20190926IDN_123",
+    "bytes": 36296,
+    "sha256": "9de52469e33522459761c680dc79f857c36f703c526c4d122cb44d856b22e17a",
+    "role": "runtime event input",
+    "source_sha256": "9de52469e33522459761c680dc79f857c36f703c526c4d122cb44d856b22e17a"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20191016PHL_124",
+    "path": "data/oddrin/Test/EQ20191016PHL_124",
+    "bytes": 131680,
+    "sha256": "fb3d2c5d60f7bf4af5b85a3c1132e63f0558fa24c7830e2ab3c547acec56f473",
+    "role": "runtime event input",
+    "source_sha256": "fb3d2c5d60f7bf4af5b85a3c1132e63f0558fa24c7830e2ab3c547acec56f473"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20191111FRA_128",
+    "path": "data/oddrin/Test/EQ20191111FRA_128",
+    "bytes": 30880,
+    "sha256": "c25665eefd70c686a4ae86c7b65a9b13f58543c03b070ba25671bee304a8f630",
+    "role": "runtime event input",
+    "source_sha256": "c25665eefd70c686a4ae86c7b65a9b13f58543c03b070ba25671bee304a8f630"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20191121LAO_131",
+    "path": "data/oddrin/Test/EQ20191121LAO_131",
+    "bytes": 77056,
+    "sha256": "4cef773fcea82d4091dfcf9186d41b42c5dac55eb406cbf6635f114f68a2fb5c",
+    "role": "runtime event input",
+    "source_sha256": "4cef773fcea82d4091dfcf9186d41b42c5dac55eb406cbf6635f114f68a2fb5c"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20191126ALB_133",
+    "path": "data/oddrin/Test/EQ20191126ALB_133",
+    "bytes": 196328,
+    "sha256": "19279643e204053b8519927aee1d499ee5fcd8c8a14a8c2b32a30f536dbe94ba",
+    "role": "runtime event input",
+    "source_sha256": "19279643e204053b8519927aee1d499ee5fcd8c8a14a8c2b32a30f536dbe94ba"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20200119CHN_138",
+    "path": "data/oddrin/Test/EQ20200119CHN_138",
+    "bytes": 71960,
+    "sha256": "b78eebb9ede1683e0a41c658844aad72e6f098c62fa949b4418a498e888f9071",
+    "role": "runtime event input",
+    "source_sha256": "b78eebb9ede1683e0a41c658844aad72e6f098c62fa949b4418a498e888f9071"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20200124TUR_139",
+    "path": "data/oddrin/Test/EQ20200124TUR_139",
+    "bytes": 496368,
+    "sha256": "8e8b389c092afbfccce3c19f6258fe51555f792a6086a80ac370b94a2a06790f",
+    "role": "runtime event input",
+    "source_sha256": "8e8b389c092afbfccce3c19f6258fe51555f792a6086a80ac370b94a2a06790f"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20200128CUB_140",
+    "path": "data/oddrin/Test/EQ20200128CUB_140",
+    "bytes": 101872,
+    "sha256": "aaa4cc8e0df856400cbb4d2b939a1e1d6a68386cc409b60bbe2516c59cbfa591",
+    "role": "runtime event input",
+    "source_sha256": "aaa4cc8e0df856400cbb4d2b939a1e1d6a68386cc409b60bbe2516c59cbfa591"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20200807DZA_146",
+    "path": "data/oddrin/Test/EQ20200807DZA_146",
+    "bytes": 12448,
+    "sha256": "cdaa815d44ba1faa42bdf481adbc4488d27fb53d80ff9aebff4c3afa705974d1",
+    "role": "runtime event input",
+    "source_sha256": "cdaa815d44ba1faa42bdf481adbc4488d27fb53d80ff9aebff4c3afa705974d1"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20201030TUR_150",
+    "path": "data/oddrin/Test/EQ20201030TUR_150",
+    "bytes": 226200,
+    "sha256": "d5f26ec5d196d76aa793b323cf3597a29aa5763e29381c0910dc59f53c7c17b5",
+    "role": "runtime event input",
+    "source_sha256": "d5f26ec5d196d76aa793b323cf3597a29aa5763e29381c0910dc59f53c7c17b5"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20210118ARG_153",
+    "path": "data/oddrin/Test/EQ20210118ARG_153",
+    "bytes": 116440,
+    "sha256": "db99522f5b4321a4b05c87b13a0bebd5552d6992571ce6baa0d92b16a403d3dd",
+    "role": "runtime event input",
+    "source_sha256": "db99522f5b4321a4b05c87b13a0bebd5552d6992571ce6baa0d92b16a403d3dd"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20210217IRN_156",
+    "path": "data/oddrin/Test/EQ20210217IRN_156",
+    "bytes": 12760,
+    "sha256": "da130dfb7ae2695e8f8164f4d96530e907aef80c08fd8ae25cff15631d68ec83",
+    "role": "runtime event input",
+    "source_sha256": "da130dfb7ae2695e8f8164f4d96530e907aef80c08fd8ae25cff15631d68ec83"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20210418IRN_160",
+    "path": "data/oddrin/Test/EQ20210418IRN_160",
+    "bytes": 42328,
+    "sha256": "5532e71e27ce0b6631d64dba6c151e6e6f62b28c436edaf2c6fb6b2c3699cfa9",
+    "role": "runtime event input",
+    "source_sha256": "5532e71e27ce0b6631d64dba6c151e6e6f62b28c436edaf2c6fb6b2c3699cfa9"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20210814HTI_164",
+    "path": "data/oddrin/Test/EQ20210814HTI_164",
+    "bytes": 124968,
+    "sha256": "d9041268f51c3477c8250caf664d55f44e580d165033a3b9651c4e4b2cdf8c7d",
+    "role": "runtime event input",
+    "source_sha256": "d9041268f51c3477c8250caf664d55f44e580d165033a3b9651c4e4b2cdf8c7d"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20220727PHL_167",
+    "path": "data/oddrin/Test/EQ20220727PHL_167",
+    "bytes": 142552,
+    "sha256": "7bb996312f73bf4c766e2bef9e1b77997e5534fcfbe0fa8b1de86d71a117130a",
+    "role": "runtime event input",
+    "source_sha256": "7bb996312f73bf4c766e2bef9e1b77997e5534fcfbe0fa8b1de86d71a117130a"
+  },
+  {
+    "source": "data/processed/oddrin/Test/EQ20230206TUR_169",
+    "path": "data/oddrin/Test/EQ20230206TUR_169",
+    "bytes": 5480760,
+    "sha256": "cfe892d255edb5030f5378f0a524008c1a5710b8f7b5a15ba30f329cb57bc611",
+    "role": "runtime event input",
+    "source_sha256": "cfe892d255edb5030f5378f0a524008c1a5710b8f7b5a15ba30f329cb57bc611"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20080203COD_1",
+    "path": "data/oddrin/hazinfo/Test/EQ20080203COD_1",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20110720UZB_3",
+    "path": "data/oddrin/hazinfo/Test/EQ20110720UZB_3",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20130209COL_5",
+    "path": "data/oddrin/hazinfo/Test/EQ20130209COL_5",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20130420CHN_8",
+    "path": "data/oddrin/hazinfo/Test/EQ20130420CHN_8",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20130501IND_9",
+    "path": "data/oddrin/hazinfo/Test/EQ20130501IND_9",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20131128IRN_17",
+    "path": "data/oddrin/hazinfo/Test/EQ20131128IRN_17",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140126GRC_18",
+    "path": "data/oddrin/hazinfo/Test/EQ20140126GRC_18",
+    "bytes": 520,
+    "sha256": "ce847c41becbf23fac20f339ee463363f19fbb42eb838e6fd4194eee3db313eb",
+    "role": "runtime event input",
+    "source_sha256": "ce847c41becbf23fac20f339ee463363f19fbb42eb838e6fd4194eee3db313eb"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140410NIC_20",
+    "path": "data/oddrin/hazinfo/Test/EQ20140410NIC_20",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140707GTM_23",
+    "path": "data/oddrin/hazinfo/Test/EQ20140707GTM_23",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140801DZA_24",
+    "path": "data/oddrin/hazinfo/Test/EQ20140801DZA_24",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140803CHN_25",
+    "path": "data/oddrin/hazinfo/Test/EQ20140803CHN_25",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20140818IRN_26",
+    "path": "data/oddrin/hazinfo/Test/EQ20140818IRN_26",
+    "bytes": 488,
+    "sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5",
+    "role": "runtime event input",
+    "source_sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20151104TLS_34",
+    "path": "data/oddrin/hazinfo/Test/EQ20151104TLS_34",
+    "bytes": 488,
+    "sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000",
+    "role": "runtime event input",
+    "source_sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20160518ECU_40",
+    "path": "data/oddrin/hazinfo/Test/EQ20160518ECU_40",
+    "bytes": 488,
+    "sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000",
+    "role": "runtime event input",
+    "source_sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20160814PER_42",
+    "path": "data/oddrin/hazinfo/Test/EQ20160814PER_42",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20161017CHN_46",
+    "path": "data/oddrin/hazinfo/Test/EQ20161017CHN_46",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20161021JPN_47",
+    "path": "data/oddrin/hazinfo/Test/EQ20161021JPN_47",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20161201PER_50",
+    "path": "data/oddrin/hazinfo/Test/EQ20161201PER_50",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20161207IDN_51",
+    "path": "data/oddrin/hazinfo/Test/EQ20161207IDN_51",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20161219ECU_53",
+    "path": "data/oddrin/hazinfo/Test/EQ20161219ECU_53",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20170408PHL_58",
+    "path": "data/oddrin/hazinfo/Test/EQ20170408PHL_58",
+    "bytes": 488,
+    "sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d",
+    "role": "runtime event input",
+    "source_sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20170706PHL_65",
+    "path": "data/oddrin/hazinfo/Test/EQ20170706PHL_65",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20170919MEX_68",
+    "path": "data/oddrin/hazinfo/Test/EQ20170919MEX_68",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20170924PHL_69",
+    "path": "data/oddrin/hazinfo/Test/EQ20170924PHL_69",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20171112IRN_70",
+    "path": "data/oddrin/hazinfo/Test/EQ20171112IRN_70",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20171201IRN_74",
+    "path": "data/oddrin/hazinfo/Test/EQ20171201IRN_74",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180114PER_78",
+    "path": "data/oddrin/hazinfo/Test/EQ20180114PER_78",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180308MWI_82",
+    "path": "data/oddrin/hazinfo/Test/EQ20180308MWI_82",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180418IDN_84",
+    "path": "data/oddrin/hazinfo/Test/EQ20180418IDN_84",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180506SLV_86",
+    "path": "data/oddrin/hazinfo/Test/EQ20180506SLV_86",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180618JPN_88",
+    "path": "data/oddrin/hazinfo/Test/EQ20180618JPN_88",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20180822VUT_91",
+    "path": "data/oddrin/hazinfo/Test/EQ20180822VUT_91",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20181006HTI_97",
+    "path": "data/oddrin/hazinfo/Test/EQ20181006HTI_97",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20181125IRN_98",
+    "path": "data/oddrin/hazinfo/Test/EQ20181125IRN_98",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20181130USA_99",
+    "path": "data/oddrin/hazinfo/Test/EQ20181130USA_99",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190205AZE_103",
+    "path": "data/oddrin/hazinfo/Test/EQ20190205AZE_103",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190514PAN_108",
+    "path": "data/oddrin/hazinfo/Test/EQ20190514PAN_108",
+    "bytes": 520,
+    "sha256": "20ca03fb3206f7a1626738747790898031da2afed70e8470839e9c1addea3072",
+    "role": "runtime event input",
+    "source_sha256": "20ca03fb3206f7a1626738747790898031da2afed70e8470839e9c1addea3072"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190617CHN_111",
+    "path": "data/oddrin/hazinfo/Test/EQ20190617CHN_111",
+    "bytes": 520,
+    "sha256": "fab8447e1a0dcc9ea561dc4ca9f7808c78aff4cefc70e3b86b4e223f9a089113",
+    "role": "runtime event input",
+    "source_sha256": "fab8447e1a0dcc9ea561dc4ca9f7808c78aff4cefc70e3b86b4e223f9a089113"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190618JPN_112",
+    "path": "data/oddrin/hazinfo/Test/EQ20190618JPN_112",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190709PHL_116",
+    "path": "data/oddrin/hazinfo/Test/EQ20190709PHL_116",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190713PHL_117",
+    "path": "data/oddrin/hazinfo/Test/EQ20190713PHL_117",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20190926IDN_123",
+    "path": "data/oddrin/hazinfo/Test/EQ20190926IDN_123",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20191016PHL_124",
+    "path": "data/oddrin/hazinfo/Test/EQ20191016PHL_124",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20191111FRA_128",
+    "path": "data/oddrin/hazinfo/Test/EQ20191111FRA_128",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20191121LAO_131",
+    "path": "data/oddrin/hazinfo/Test/EQ20191121LAO_131",
+    "bytes": 488,
+    "sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000",
+    "role": "runtime event input",
+    "source_sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20191126ALB_133",
+    "path": "data/oddrin/hazinfo/Test/EQ20191126ALB_133",
+    "bytes": 488,
+    "sha256": "8989584a139b4b51beb28e9021f0ed911c8812a89192d5ba0d343a9e00e6d9df",
+    "role": "runtime event input",
+    "source_sha256": "8989584a139b4b51beb28e9021f0ed911c8812a89192d5ba0d343a9e00e6d9df"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20200119CHN_138",
+    "path": "data/oddrin/hazinfo/Test/EQ20200119CHN_138",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20200124TUR_139",
+    "path": "data/oddrin/hazinfo/Test/EQ20200124TUR_139",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20200128CUB_140",
+    "path": "data/oddrin/hazinfo/Test/EQ20200128CUB_140",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20200807DZA_146",
+    "path": "data/oddrin/hazinfo/Test/EQ20200807DZA_146",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20201030TUR_150",
+    "path": "data/oddrin/hazinfo/Test/EQ20201030TUR_150",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20210118ARG_153",
+    "path": "data/oddrin/hazinfo/Test/EQ20210118ARG_153",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20210217IRN_156",
+    "path": "data/oddrin/hazinfo/Test/EQ20210217IRN_156",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20210418IRN_160",
+    "path": "data/oddrin/hazinfo/Test/EQ20210418IRN_160",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20210814HTI_164",
+    "path": "data/oddrin/hazinfo/Test/EQ20210814HTI_164",
+    "bytes": 488,
+    "sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5",
+    "role": "runtime event input",
+    "source_sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20220727PHL_167",
+    "path": "data/oddrin/hazinfo/Test/EQ20220727PHL_167",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Test/EQ20230206TUR_169",
+    "path": "data/oddrin/hazinfo/Test/EQ20230206TUR_169",
+    "bytes": 912,
+    "sha256": "7382eff69aa22aa87737751c03ffee500dd2605090fa7da0206d5a2fed88a578",
+    "role": "runtime event input",
+    "source_sha256": "7382eff69aa22aa87737751c03ffee500dd2605090fa7da0206d5a2fed88a578"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20110222NZL_2",
+    "path": "data/oddrin/hazinfo/Train/EQ20110222NZL_2",
+    "bytes": 520,
+    "sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d",
+    "role": "runtime event input",
+    "source_sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20120522BGR_4",
+    "path": "data/oddrin/hazinfo/Train/EQ20120522BGR_4",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130409IRN_6",
+    "path": "data/oddrin/hazinfo/Train/EQ20130409IRN_6",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130416IRN_7",
+    "path": "data/oddrin/hazinfo/Train/EQ20130416IRN_7",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130621ITA_10",
+    "path": "data/oddrin/hazinfo/Train/EQ20130621ITA_10",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130702IDN_11",
+    "path": "data/oddrin/hazinfo/Train/EQ20130702IDN_11",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130722CHN_12",
+    "path": "data/oddrin/hazinfo/Train/EQ20130722CHN_12",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130828CHN_13",
+    "path": "data/oddrin/hazinfo/Train/EQ20130828CHN_13",
+    "bytes": 488,
+    "sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000",
+    "role": "runtime event input",
+    "source_sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130924PAK_14",
+    "path": "data/oddrin/hazinfo/Train/EQ20130924PAK_14",
+    "bytes": 520,
+    "sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d",
+    "role": "runtime event input",
+    "source_sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20130925PER_15",
+    "path": "data/oddrin/hazinfo/Train/EQ20130925PER_15",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20131015PHL_16",
+    "path": "data/oddrin/hazinfo/Train/EQ20131015PHL_16",
+    "bytes": 520,
+    "sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d",
+    "role": "runtime event input",
+    "source_sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20140212CHN_19",
+    "path": "data/oddrin/hazinfo/Train/EQ20140212CHN_19",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20140524CHN_21",
+    "path": "data/oddrin/hazinfo/Train/EQ20140524CHN_21",
+    "bytes": 488,
+    "sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000",
+    "role": "runtime event input",
+    "source_sha256": "709ab7ae2fb9af9ea3cfcc3ebd7dad2182eb2bbcf25f57a5cfaa0849d82c8000"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20140524TUR_22",
+    "path": "data/oddrin/hazinfo/Train/EQ20140524TUR_22",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20141007CHN_27",
+    "path": "data/oddrin/hazinfo/Train/EQ20141007CHN_27",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20141122CHN_28",
+    "path": "data/oddrin/hazinfo/Train/EQ20141122CHN_28",
+    "bytes": 488,
+    "sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5",
+    "role": "runtime event input",
+    "source_sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20141122JPN_29",
+    "path": "data/oddrin/hazinfo/Train/EQ20141122JPN_29",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20150415CYP_30",
+    "path": "data/oddrin/hazinfo/Train/EQ20150415CYP_30",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20150425NPL_31",
+    "path": "data/oddrin/hazinfo/Train/EQ20150425NPL_31",
+    "bytes": 744,
+    "sha256": "4eaf75dc7addce04bd630c88c70ce7d836692ff7c607f2961388c0ff21db899d",
+    "role": "runtime event input",
+    "source_sha256": "4eaf75dc7addce04bd630c88c70ce7d836692ff7c607f2961388c0ff21db899d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20150703CHN_32",
+    "path": "data/oddrin/hazinfo/Train/EQ20150703CHN_32",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20151017ARG_33",
+    "path": "data/oddrin/hazinfo/Train/EQ20151017ARG_33",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20151026AFG_170",
+    "path": "data/oddrin/hazinfo/Train/EQ20151026AFG_170",
+    "bytes": 464,
+    "sha256": "8139367d6518623faf353ae33fbc4c291ffb77cd46bc638ddc9ebdbe43be32b1",
+    "role": "runtime event input",
+    "source_sha256": "8139367d6518623faf353ae33fbc4c291ffb77cd46bc638ddc9ebdbe43be32b1"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20151207TJK_35",
+    "path": "data/oddrin/hazinfo/Train/EQ20151207TJK_35",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160104IND_36",
+    "path": "data/oddrin/hazinfo/Train/EQ20160104IND_36",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160206TWN_37",
+    "path": "data/oddrin/hazinfo/Train/EQ20160206TWN_37",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160414JPN_38",
+    "path": "data/oddrin/hazinfo/Train/EQ20160414JPN_38",
+    "bytes": 576,
+    "sha256": "113da43dafb93d898dffa03cd0fd77df69049185f68a160907e44e8e4216f830",
+    "role": "runtime event input",
+    "source_sha256": "113da43dafb93d898dffa03cd0fd77df69049185f68a160907e44e8e4216f830"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160416ECU_39",
+    "path": "data/oddrin/hazinfo/Train/EQ20160416ECU_39",
+    "bytes": 688,
+    "sha256": "f763a81dbd68f30765c4486976a2c4139abad058d4d7fed284ad329802e4028d",
+    "role": "runtime event input",
+    "source_sha256": "f763a81dbd68f30765c4486976a2c4139abad058d4d7fed284ad329802e4028d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160609NIC_41",
+    "path": "data/oddrin/hazinfo/Train/EQ20160609NIC_41",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160824ITA_43",
+    "path": "data/oddrin/hazinfo/Train/EQ20160824ITA_43",
+    "bytes": 488,
+    "sha256": "149347c8451fe8b0ecf474f16122e4203716fbc42f1a33704d84267d7759bf68",
+    "role": "runtime event input",
+    "source_sha256": "149347c8451fe8b0ecf474f16122e4203716fbc42f1a33704d84267d7759bf68"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160910TZA_44",
+    "path": "data/oddrin/hazinfo/Train/EQ20160910TZA_44",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20160911MKD_45",
+    "path": "data/oddrin/hazinfo/Train/EQ20160911MKD_45",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20161026ITA_48",
+    "path": "data/oddrin/hazinfo/Train/EQ20161026ITA_48",
+    "bytes": 488,
+    "sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d",
+    "role": "runtime event input",
+    "source_sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20161125CHN_49",
+    "path": "data/oddrin/hazinfo/Train/EQ20161125CHN_49",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20161209SLB_52",
+    "path": "data/oddrin/hazinfo/Train/EQ20161209SLB_52",
+    "bytes": 656,
+    "sha256": "378b342b58e3c0ec6d5b51b018ee7c2f6e96839882a1330ffd5796be2c1bd951",
+    "role": "runtime event input",
+    "source_sha256": "378b342b58e3c0ec6d5b51b018ee7c2f6e96839882a1330ffd5796be2c1bd951"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20161225CHL_54",
+    "path": "data/oddrin/hazinfo/Train/EQ20161225CHL_54",
+    "bytes": 520,
+    "sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d",
+    "role": "runtime event input",
+    "source_sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170103BGD_55",
+    "path": "data/oddrin/hazinfo/Train/EQ20170103BGD_55",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170210PHL_56",
+    "path": "data/oddrin/hazinfo/Train/EQ20170210PHL_56",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170224ZMB_57",
+    "path": "data/oddrin/hazinfo/Train/EQ20170224ZMB_57",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170503KGZ_59",
+    "path": "data/oddrin/hazinfo/Train/EQ20170503KGZ_59",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170511CHN_60",
+    "path": "data/oddrin/hazinfo/Train/EQ20170511CHN_60",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170513IRN_61",
+    "path": "data/oddrin/hazinfo/Train/EQ20170513IRN_61",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170529IDN_62",
+    "path": "data/oddrin/hazinfo/Train/EQ20170529IDN_62",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170612GRC_63",
+    "path": "data/oddrin/hazinfo/Train/EQ20170612GRC_63",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170614GTM_64",
+    "path": "data/oddrin/hazinfo/Train/EQ20170614GTM_64",
+    "bytes": 488,
+    "sha256": "4ebe7d535592c407590eab70821bee2c2d3c14ce183645b45253554963dca2d4",
+    "role": "runtime event input",
+    "source_sha256": "4ebe7d535592c407590eab70821bee2c2d3c14ce183645b45253554963dca2d4"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170808CHN_66",
+    "path": "data/oddrin/hazinfo/Train/EQ20170808CHN_66",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20170907MEX_67",
+    "path": "data/oddrin/hazinfo/Train/EQ20170907MEX_67",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20171112CRI_71",
+    "path": "data/oddrin/hazinfo/Train/EQ20171112CRI_71",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20171115KOR_72",
+    "path": "data/oddrin/hazinfo/Train/EQ20171115KOR_72",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20171118CHN_73",
+    "path": "data/oddrin/hazinfo/Train/EQ20171118CHN_73",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20171215IDN_75",
+    "path": "data/oddrin/hazinfo/Train/EQ20171215IDN_75",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20171220IRN_76",
+    "path": "data/oddrin/hazinfo/Train/EQ20171220IRN_76",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180112MMR_77",
+    "path": "data/oddrin/hazinfo/Train/EQ20180112MMR_77",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180204TWN_79",
+    "path": "data/oddrin/hazinfo/Train/EQ20180204TWN_79",
+    "bytes": 544,
+    "sha256": "bf1ded314929a95e64425a04e95d412624c75c431a7cb3c5755309f49fe23b82",
+    "role": "runtime event input",
+    "source_sha256": "bf1ded314929a95e64425a04e95d412624c75c431a7cb3c5755309f49fe23b82"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180216MEX_80",
+    "path": "data/oddrin/hazinfo/Train/EQ20180216MEX_80",
+    "bytes": 520,
+    "sha256": "ce847c41becbf23fac20f339ee463363f19fbb42eb838e6fd4194eee3db313eb",
+    "role": "runtime event input",
+    "source_sha256": "ce847c41becbf23fac20f339ee463363f19fbb42eb838e6fd4194eee3db313eb"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180226PNG_81",
+    "path": "data/oddrin/hazinfo/Train/EQ20180226PNG_81",
+    "bytes": 744,
+    "sha256": "4694fbc809b41d57e8c24c0bec758883e38106028532c3a687714988f85c6083",
+    "role": "runtime event input",
+    "source_sha256": "4694fbc809b41d57e8c24c0bec758883e38106028532c3a687714988f85c6083"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180409JPN_83",
+    "path": "data/oddrin/hazinfo/Train/EQ20180409JPN_83",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180502IRN_85",
+    "path": "data/oddrin/hazinfo/Train/EQ20180502IRN_85",
+    "bytes": 488,
+    "sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5",
+    "role": "runtime event input",
+    "source_sha256": "ad74aa70b0faaeae96dbe03abc5daf751e99ecefd144aff4beb7e664aa8540b5"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180528CHN_87",
+    "path": "data/oddrin/hazinfo/Train/EQ20180528CHN_87",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180729IDN_89",
+    "path": "data/oddrin/hazinfo/Train/EQ20180729IDN_89",
+    "bytes": 712,
+    "sha256": "96b138d16e2d0849dab6bf31f72b3e7b30fef70f155b8c0276fe1f3620f50b38",
+    "role": "runtime event input",
+    "source_sha256": "96b138d16e2d0849dab6bf31f72b3e7b30fef70f155b8c0276fe1f3620f50b38"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180817CRI_90",
+    "path": "data/oddrin/hazinfo/Train/EQ20180817CRI_90",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180821VEN_92",
+    "path": "data/oddrin/hazinfo/Train/EQ20180821VEN_92",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180826IRN_93",
+    "path": "data/oddrin/hazinfo/Train/EQ20180826IRN_93",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180906ECU_95",
+    "path": "data/oddrin/hazinfo/Train/EQ20180906ECU_95",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180906JPN_94",
+    "path": "data/oddrin/hazinfo/Train/EQ20180906JPN_94",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20180908CHN_96",
+    "path": "data/oddrin/hazinfo/Train/EQ20180908CHN_96",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20181216CHN_100",
+    "path": "data/oddrin/hazinfo/Train/EQ20181216CHN_100",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20181222MOZ_101",
+    "path": "data/oddrin/hazinfo/Train/EQ20181222MOZ_101",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20181226ITA_102",
+    "path": "data/oddrin/hazinfo/Train/EQ20181226ITA_102",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190228IDN_104",
+    "path": "data/oddrin/hazinfo/Train/EQ20190228IDN_104",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190317IDN_105",
+    "path": "data/oddrin/hazinfo/Train/EQ20190317IDN_105",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190422PHL_106",
+    "path": "data/oddrin/hazinfo/Train/EQ20190422PHL_106",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190507PNG_107",
+    "path": "data/oddrin/hazinfo/Train/EQ20190507PNG_107",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190514PNG_109",
+    "path": "data/oddrin/hazinfo/Train/EQ20190514PNG_109",
+    "bytes": 520,
+    "sha256": "20ca03fb3206f7a1626738747790898031da2afed70e8470839e9c1addea3072",
+    "role": "runtime event input",
+    "source_sha256": "20ca03fb3206f7a1626738747790898031da2afed70e8470839e9c1addea3072"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190601ALB_110",
+    "path": "data/oddrin/hazinfo/Train/EQ20190601ALB_110",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190620IDN_113",
+    "path": "data/oddrin/hazinfo/Train/EQ20190620IDN_113",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190704USA_114",
+    "path": "data/oddrin/hazinfo/Train/EQ20190704USA_114",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190708IRN_115",
+    "path": "data/oddrin/hazinfo/Train/EQ20190708IRN_115",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190714IDN_118",
+    "path": "data/oddrin/hazinfo/Train/EQ20190714IDN_118",
+    "bytes": 520,
+    "sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d",
+    "role": "runtime event input",
+    "source_sha256": "e517ef82d51edd9e1ad82089fb80e581b3a88e72750f9d999a2197690be96c7d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190808TUR_119",
+    "path": "data/oddrin/hazinfo/Train/EQ20190808TUR_119",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190908CHN_120",
+    "path": "data/oddrin/hazinfo/Train/EQ20190908CHN_120",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190921ALB_121",
+    "path": "data/oddrin/hazinfo/Train/EQ20190921ALB_121",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20190924PAK_122",
+    "path": "data/oddrin/hazinfo/Train/EQ20190924PAK_122",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191029PHL_125",
+    "path": "data/oddrin/hazinfo/Train/EQ20191029PHL_125",
+    "bytes": 544,
+    "sha256": "df08aaa62cafccdd04426f5bdd29992c07e0e52ac01f161448123d98765b4ac8",
+    "role": "runtime event input",
+    "source_sha256": "df08aaa62cafccdd04426f5bdd29992c07e0e52ac01f161448123d98765b4ac8"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191108IRN_127",
+    "path": "data/oddrin/hazinfo/Train/EQ20191108IRN_127",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191117MAR_129",
+    "path": "data/oddrin/hazinfo/Train/EQ20191117MAR_129",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191118PHL_130",
+    "path": "data/oddrin/hazinfo/Train/EQ20191118PHL_130",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191125CHN_132",
+    "path": "data/oddrin/hazinfo/Train/EQ20191125CHN_132",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191126BIH_136",
+    "path": "data/oddrin/hazinfo/Train/EQ20191126BIH_136",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191209ITA_134",
+    "path": "data/oddrin/hazinfo/Train/EQ20191209ITA_134",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20191215PHL_135",
+    "path": "data/oddrin/hazinfo/Train/EQ20191215PHL_135",
+    "bytes": 520,
+    "sha256": "9842a27e559e58d5a3e98c5c784241deb41adcfc4e4a8a608ed67ea12adef5ee",
+    "role": "runtime event input",
+    "source_sha256": "9842a27e559e58d5a3e98c5c784241deb41adcfc4e4a8a608ed67ea12adef5ee"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200106PRI_137",
+    "path": "data/oddrin/hazinfo/Train/EQ20200106PRI_137",
+    "bytes": 712,
+    "sha256": "96056a8bca577518824c0ebbc5da84020dee324a9340f63f34ebd43a82ebd803",
+    "role": "runtime event input",
+    "source_sha256": "96056a8bca577518824c0ebbc5da84020dee324a9340f63f34ebd43a82ebd803"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200223IRN_141",
+    "path": "data/oddrin/hazinfo/Train/EQ20200223IRN_141",
+    "bytes": 488,
+    "sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d",
+    "role": "runtime event input",
+    "source_sha256": "887e4090ba0448f91d4a77c3478d570fbcf4f02c8bdd0d54c9d11ce1fa7af84d"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200318USA_142",
+    "path": "data/oddrin/hazinfo/Train/EQ20200318USA_142",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200322HRV_143",
+    "path": "data/oddrin/hazinfo/Train/EQ20200322HRV_143",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200502PRI_144",
+    "path": "data/oddrin/hazinfo/Train/EQ20200502PRI_144",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200623MEX_145",
+    "path": "data/oddrin/hazinfo/Train/EQ20200623MEX_145",
+    "bytes": 488,
+    "sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90",
+    "role": "runtime event input",
+    "source_sha256": "8264691311a67aaafb98ae30c70733beb3242203652e83cd6bef5318b5281f90"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200809USA_147",
+    "path": "data/oddrin/hazinfo/Train/EQ20200809USA_147",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200813PAK_148",
+    "path": "data/oddrin/hazinfo/Train/EQ20200813PAK_148",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20200818PHL_149",
+    "path": "data/oddrin/hazinfo/Train/EQ20200818PHL_149",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20201229HRV_151",
+    "path": "data/oddrin/hazinfo/Train/EQ20201229HRV_151",
+    "bytes": 464,
+    "sha256": "8139367d6518623faf353ae33fbc4c291ffb77cd46bc638ddc9ebdbe43be32b1",
+    "role": "runtime event input",
+    "source_sha256": "8139367d6518623faf353ae33fbc4c291ffb77cd46bc638ddc9ebdbe43be32b1"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210114IDN_152",
+    "path": "data/oddrin/hazinfo/Train/EQ20210114IDN_152",
+    "bytes": 488,
+    "sha256": "d4d3f8a96b644e345f9dd7db59d8dbe7762c26042d20c2a72227540e20a79246",
+    "role": "runtime event input",
+    "source_sha256": "d4d3f8a96b644e345f9dd7db59d8dbe7762c26042d20c2a72227540e20a79246"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210207PHL_154",
+    "path": "data/oddrin/hazinfo/Train/EQ20210207PHL_154",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210213JPN_155",
+    "path": "data/oddrin/hazinfo/Train/EQ20210213JPN_155",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210303GRC_157",
+    "path": "data/oddrin/hazinfo/Train/EQ20210303GRC_157",
+    "bytes": 544,
+    "sha256": "df08aaa62cafccdd04426f5bdd29992c07e0e52ac01f161448123d98765b4ac8",
+    "role": "runtime event input",
+    "source_sha256": "df08aaa62cafccdd04426f5bdd29992c07e0e52ac01f161448123d98765b4ac8"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210324CHN_158",
+    "path": "data/oddrin/hazinfo/Train/EQ20210324CHN_158",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210410IDN_159",
+    "path": "data/oddrin/hazinfo/Train/EQ20210410IDN_159",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210517IRN_161",
+    "path": "data/oddrin/hazinfo/Train/EQ20210517IRN_161",
+    "bytes": 488,
+    "sha256": "663dc7adb41063e47bddcdd8b5ae2827ed3e73a417d4d76a3ced310e1c34cf93",
+    "role": "runtime event input",
+    "source_sha256": "663dc7adb41063e47bddcdd8b5ae2827ed3e73a417d4d76a3ced310e1c34cf93"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210521CHN_162",
+    "path": "data/oddrin/hazinfo/Train/EQ20210521CHN_162",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20210710TJK_163",
+    "path": "data/oddrin/hazinfo/Train/EQ20210710TJK_163",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20220622AFG_165",
+    "path": "data/oddrin/hazinfo/Train/EQ20220622AFG_165",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20220702IRN_166",
+    "path": "data/oddrin/hazinfo/Train/EQ20220702IRN_166",
+    "bytes": 520,
+    "sha256": "2df5e3bdf9bfcf1bb290387b3f4fc87373e12e22741a3d54db042bf31d75f7e1",
+    "role": "runtime event input",
+    "source_sha256": "2df5e3bdf9bfcf1bb290387b3f4fc87373e12e22741a3d54db042bf31d75f7e1"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20221121IDN_168",
+    "path": "data/oddrin/hazinfo/Train/EQ20221121IDN_168",
+    "bytes": 464,
+    "sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a",
+    "role": "runtime event input",
+    "source_sha256": "fa2828a716e31f06473cb78814d37abc07fc8231c10d31b0317ca91f4d37f39a"
+  },
+  {
+    "source": "data/processed/oddrin/hazinfo/Train/EQ20230908MAR_171",
+    "path": "data/oddrin/hazinfo/Train/EQ20230908MAR_171",
+    "bytes": 464,
+    "sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336",
+    "role": "runtime event input",
+    "source_sha256": "18bc6eb35d29e3fedddac4652138acd96c839b7cfcbdbf36d8f48cfeb3878336"
+  },
+  {
+    "source": "data/processed/oddrin/subnatImpacts.json",
+    "path": "data/oddrin/subnatImpacts.json",
+    "bytes": 2216766,
+    "sha256": "9181ea490b162ba8dd31014ebea72e0c82198ad7fb5223be440bc91fb7a2860d",
+    "role": "runtime event input",
+    "source_sha256": "9181ea490b162ba8dd31014ebea72e0c82198ad7fb5223be440bc91fb7a2860d"
+  },
+  {
+    "source": "data/processed/oddrin/exposed_cells.json",
+    "path": "data/oddrin/exposed_cells.json",
+    "bytes": 1815969,
+    "sha256": "fbbea9bfe3c09970bc600f70c21cc758ec287f8ddb16ee1c7ce443c686ecbd35",
+    "role": "runtime event input",
+    "source_sha256": "fbbea9bfe3c09970bc600f70c21cc758ec287f8ddb16ee1c7ce443c686ecbd35"
+  },
+  {
+    "source": "data/processed/oddrin/impact_all",
+    "path": "data/oddrin/impact_all",
+    "bytes": 2296,
+    "sha256": "90c5b1b183882c15b54d70ffcefe11603609744ba155cd70e88e729b3e1fb9de",
+    "role": "runtime event input",
+    "source_sha256": "90c5b1b183882c15b54d70ffcefe11603609744ba155cd70e88e729b3e1fb9de"
+  },
+  {
+    "source": "data/processed/oddrin/grid_metadata.feather",
+    "path": "data/oddrin/grid_metadata.feather",
+    "bytes": 18320,
+    "sha256": "f0a5571a3418c293b788cd8fc69b01f3c246b643f40ef8961262aa4e9c714e15",
+    "role": "runtime event input",
+    "source_sha256": "f0a5571a3418c293b788cd8fc69b01f3c246b643f40ef8961262aa4e9c714e15"
+  },
+  {
+    "source": "data/processed/oddrin/impactsMV.json",
+    "path": "data/oddrin/impactsMV.json",
+    "bytes": 6330050,
+    "sha256": "c7b2f3be0308465822027f1e02c89c93c1760dcaca29e11a0ee2fbec84ed042a",
+    "role": "runtime event input",
+    "source_sha256": "c7b2f3be0308465822027f1e02c89c93c1760dcaca29e11a0ee2fbec84ed042a"
+  },
+  {
+    "source": "data/processed/oddrin/nBuildings.feather",
+    "path": "data/oddrin/nBuildings.feather",
+    "bytes": 827200,
+    "sha256": "81e073376b6c4e33503351d73a371f5fbaea068f7a8269d4b4eb2948db17a345",
+    "role": "runtime event input",
+    "source_sha256": "81e073376b6c4e33503351d73a371f5fbaea068f7a8269d4b4eb2948db17a345"
+  },
+  {
+    "source": "data/processed/oddrin/impact_totals_mv.feather",
+    "path": "data/oddrin/impact_totals_mv.feather",
+    "bytes": 21024,
+    "sha256": "0d9f37809fa5be3ca7696ae6874dc71e758e5fcb4a7f06c369234b50a4bd3582",
+    "role": "runtime event input",
+    "source_sha256": "0d9f37809fa5be3ca7696ae6874dc71e758e5fcb4a7f06c369234b50a4bd3582"
+  },
+  {
+    "source": "data/reference/abc_smc_reference.rds",
+    "path": "data/reference/abc_smc_reference.rds",
+    "bytes": 62743406,
+    "sha256": "f38d78857d025f6838f77e74550f362bbd54ad9ffd055e4b2f4e37fad2e6d5fb",
+    "role": "ABC-SMC reference posterior",
+    "source_sha256": "f38d78857d025f6838f77e74550f362bbd54ad9ffd055e4b2f4e37fad2e6d5fb"
+  },
+  {
+    "source": "artifacts/cache/local/fig_event/cells.csv",
+    "path": "data/event_anatomy/cells.csv",
+    "bytes": 494425,
+    "sha256": "3b494c2f4dc5afe839624b4888d7d8399fbaaf419ea7a5e31b48400c44c061f1",
+    "role": "event anatomy figure input",
+    "source_sha256": "3b494c2f4dc5afe839624b4888d7d8399fbaaf419ea7a5e31b48400c44c061f1"
+  },
+  {
+    "source": "artifacts/cache/local/fig_event/impact.json",
+    "path": "data/event_anatomy/impact.json",
+    "bytes": 23260,
+    "sha256": "90e5e26cbb51b149768f6a91b5a348bc67cf91bb51900eebfd6904ee3539a73d",
+    "role": "event anatomy figure input",
+    "source_sha256": "90e5e26cbb51b149768f6a91b5a348bc67cf91bb51900eebfd6904ee3539a73d"
+  },
+  {
+    "source": "artifacts/cache/local/fig_event/meta.json",
+    "path": "data/event_anatomy/meta.json",
+    "bytes": 327,
+    "sha256": "69b6bdb271f1fa44eb780a2e38c9fd628a473b46344d886a6943eefbc78ab852",
+    "role": "event anatomy figure input",
+    "source_sha256": "69b6bdb271f1fa44eb780a2e38c9fd628a473b46344d886a6943eefbc78ab852"
+  },
+  {
+    "source": "artifacts/cache/local/fig_event/polygons.json",
+    "path": "data/event_anatomy/polygons.json",
+    "bytes": 55430,
+    "sha256": "a6a11096f8278b26114c5e9b3514abfc7f724ee7b5d30fa5fa947b6a66ab2c33",
+    "role": "event anatomy figure input",
+    "source_sha256": "a6a11096f8278b26114c5e9b3514abfc7f724ee7b5d30fa5fa947b6a66ab2c33"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/posterior.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/posterior.pt",
+    "bytes": 154615,
+    "sha256": "a9a65aa97992563ef301d083b1f78c744b5fac63b0cf70d5b7b3b100d80abc9a",
+    "role": "core posterior samples",
+    "source_sha256": "a9a65aa97992563ef301d083b1f78c744b5fac63b0cf70d5b7b3b100d80abc9a"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "621219e35345a6cc14e73f410540da4b416713adcb07dd62140aaa2682e42d61",
+    "role": "core predictive samples",
+    "source_sha256": "621219e35345a6cc14e73f410540da4b416713adcb07dd62140aaa2682e42d61"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n245760__seed0.pt",
+    "bytes": 2530485,
+    "sha256": "0fa5fcb4dec63d8eab561933783495b8dcb0c3d95db19fcc02a088e31f8868fe",
+    "role": "core model checkpoint",
+    "source_sha256": "0fa5fcb4dec63d8eab561933783495b8dcb0c3d95db19fcc02a088e31f8868fe"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/training_history.json",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/training_history.json",
+    "bytes": 17263,
+    "sha256": "4484f4c4a33ea8655489c93378873e9091ebeecc7d374695287f01f55a14f9bc",
+    "role": "core fit metadata",
+    "source_sha256": "4484f4c4a33ea8655489c93378873e9091ebeecc7d374695287f01f55a14f9bc"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/metrics.json",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/metrics.json",
+    "bytes": 2400,
+    "sha256": "13f15f93c7c9647c0c3f094d0b1e051ee122fc680dded478799adc8eb1388b4f",
+    "role": "core fit metadata",
+    "source_sha256": "13f15f93c7c9647c0c3f094d0b1e051ee122fc680dded478799adc8eb1388b4f"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/posterior.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/posterior.pt",
+    "bytes": 162615,
+    "sha256": "878fd802966d305c90fcde5ec51c145bf400fb37318478474e19e52a65950c58",
+    "role": "core posterior samples",
+    "source_sha256": "878fd802966d305c90fcde5ec51c145bf400fb37318478474e19e52a65950c58"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "01044635394c6cb2b749f63e99df3de7709c61eddddf797ab663f5b761a4e5ce",
+    "role": "core predictive samples",
+    "source_sha256": "01044635394c6cb2b749f63e99df3de7709c61eddddf797ab663f5b761a4e5ce"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n524288__seed0.pt",
+    "bytes": 2584053,
+    "sha256": "0137018cdcf01826513cdde13e79fc185283ba592e9fc9cf262dd8e71331bb4e",
+    "role": "core model checkpoint",
+    "source_sha256": "0137018cdcf01826513cdde13e79fc185283ba592e9fc9cf262dd8e71331bb4e"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/training_history.json",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/training_history.json",
+    "bytes": 17091,
+    "sha256": "1702b70d8fbbbf18ba63b3e0e1c83edcff6a38cc53a43131959d853a294a8a8d",
+    "role": "core fit metadata",
+    "source_sha256": "1702b70d8fbbbf18ba63b3e0e1c83edcff6a38cc53a43131959d853a294a8a8d"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/metrics.json",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n524288__seed0/metrics.json",
+    "bytes": 2406,
+    "sha256": "178c885f334e89cddfd104444368cdd9cbb8fc878c42ea4cde348e8a7dedf1b9",
+    "role": "core fit metadata",
+    "source_sha256": "178c885f334e89cddfd104444368cdd9cbb8fc878c42ea4cde348e8a7dedf1b9"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "bytes": 98615,
+    "sha256": "c34d9f7be3664cfbf611db12676664403923e3c49d69388903f518f573c6ccfb",
+    "role": "core posterior samples",
+    "source_sha256": "c34d9f7be3664cfbf611db12676664403923e3c49d69388903f518f573c6ccfb"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "bytes": 5582845,
+    "sha256": "a834ceaa0145ed36fc51015b316fd6050f245300dcdac650bee6209aafaef789",
+    "role": "core predictive samples",
+    "source_sha256": "a834ceaa0145ed36fc51015b316fd6050f245300dcdac650bee6209aafaef789"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/univariate_gaussian__hierarchical_mortality__n61440__seed0.pt",
+    "bytes": 2072053,
+    "sha256": "b8aaf898e33e7e543af3669e44617a85b7178f48e5706f4d26a804388a123c08",
+    "role": "core model checkpoint",
+    "source_sha256": "b8aaf898e33e7e543af3669e44617a85b7178f48e5706f4d26a804388a123c08"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/training_history.json",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/training_history.json",
+    "bytes": 10055,
+    "sha256": "06d8d8a12888094d92a91c61554241345135f87e54224a06cb5e90a8dac817f0",
+    "role": "core fit metadata",
+    "source_sha256": "06d8d8a12888094d92a91c61554241345135f87e54224a06cb5e90a8dac817f0"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/metrics.json",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_gaussian__hierarchical_mortality__n61440__seed0/metrics.json",
+    "bytes": 1580,
+    "sha256": "7297a85b12b475d769622180c737ba396284657737218dbe20f4afc57a24a874",
+    "role": "core fit metadata",
+    "source_sha256": "7297a85b12b475d769622180c737ba396284657737218dbe20f4afc57a24a874"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "bytes": 106551,
+    "sha256": "9d67cccd2e4c9a05750f2990cf64400fae1dfce721b04c5ef593c9e348a018f5",
+    "role": "core posterior samples",
+    "source_sha256": "9d67cccd2e4c9a05750f2990cf64400fae1dfce721b04c5ef593c9e348a018f5"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "bytes": 5582845,
+    "sha256": "aa1de5105eed74eeb0598cb1cf43e78f8a61bb0417becfa1517003e278f5ffb1",
+    "role": "core predictive samples",
+    "source_sha256": "aa1de5105eed74eeb0598cb1cf43e78f8a61bb0417becfa1517003e278f5ffb1"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/univariate_student_t__hierarchical_mortality__n61440__seed0.pt",
+    "bytes": 2125557,
+    "sha256": "c20ed44a54d6fee5615825f6827d8d129a403391b56d021b651c394bf93e75a2",
+    "role": "core model checkpoint",
+    "source_sha256": "c20ed44a54d6fee5615825f6827d8d129a403391b56d021b651c394bf93e75a2"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/training_history.json",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/training_history.json",
+    "bytes": 9381,
+    "sha256": "a1c3f3e76bdbd902a1bdb0b9f736bb67ea59d76902d6eb1478b8793da58e0bbd",
+    "role": "core fit metadata",
+    "source_sha256": "a1c3f3e76bdbd902a1bdb0b9f736bb67ea59d76902d6eb1478b8793da58e0bbd"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/metrics.json",
+    "path": "results/benchmarks/core_models_seed0/runs/univariate_student_t__hierarchical_mortality__n61440__seed0/metrics.json",
+    "bytes": 1565,
+    "sha256": "c65bd10aee77b0e2c790c6831cd03a60fa96353e70c41833478df4330b49d186",
+    "role": "core fit metadata",
+    "source_sha256": "c65bd10aee77b0e2c790c6831cd03a60fa96353e70c41833478df4330b49d186"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed1/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed1/posterior.pt",
+    "path": "results/benchmarks/core_models_seed1/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed1/posterior.pt",
+    "bytes": 154615,
+    "sha256": "585c29ae012d8e46a76ad1cf3dee29c2a165a7dce46d290f4a7a58003f8b2a8b",
+    "role": "core posterior samples",
+    "source_sha256": "585c29ae012d8e46a76ad1cf3dee29c2a165a7dce46d290f4a7a58003f8b2a8b"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed1/runs/multivariate_student_t__pooled_across_impacts__n524288__seed1/posterior.pt",
+    "path": "results/benchmarks/core_models_seed1/runs/multivariate_student_t__pooled_across_impacts__n524288__seed1/posterior.pt",
+    "bytes": 162615,
+    "sha256": "9e8af018bbaccc3bad41d88246d86a15b5b74d1dff5e77e10f183188c9c94f04",
+    "role": "core posterior samples",
+    "source_sha256": "9e8af018bbaccc3bad41d88246d86a15b5b74d1dff5e77e10f183188c9c94f04"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed1/runs/univariate_gaussian__hierarchical_mortality__n61440__seed1/posterior.pt",
+    "path": "results/benchmarks/core_models_seed1/runs/univariate_gaussian__hierarchical_mortality__n61440__seed1/posterior.pt",
+    "bytes": 98615,
+    "sha256": "87a75406883f2e9ea46b9a1e4123dc254751322bbb071b1fe6b6fdb644457939",
+    "role": "core posterior samples",
+    "source_sha256": "87a75406883f2e9ea46b9a1e4123dc254751322bbb071b1fe6b6fdb644457939"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed1/runs/univariate_student_t__hierarchical_mortality__n61440__seed1/posterior.pt",
+    "path": "results/benchmarks/core_models_seed1/runs/univariate_student_t__hierarchical_mortality__n61440__seed1/posterior.pt",
+    "bytes": 106551,
+    "sha256": "41a18cd3fc02442b841cf9290d5ba8f2a169bc3d589292dfe684b6e58b7a70b1",
+    "role": "core posterior samples",
+    "source_sha256": "41a18cd3fc02442b841cf9290d5ba8f2a169bc3d589292dfe684b6e58b7a70b1"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed2/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed2/posterior.pt",
+    "path": "results/benchmarks/core_models_seed2/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed2/posterior.pt",
+    "bytes": 154615,
+    "sha256": "8060b8d00dfe85c78d5efb58d6ac118e9146fcca88e20e7edd29033c1ab164f0",
+    "role": "core posterior samples",
+    "source_sha256": "8060b8d00dfe85c78d5efb58d6ac118e9146fcca88e20e7edd29033c1ab164f0"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed2/runs/multivariate_student_t__pooled_across_impacts__n524288__seed2/posterior.pt",
+    "path": "results/benchmarks/core_models_seed2/runs/multivariate_student_t__pooled_across_impacts__n524288__seed2/posterior.pt",
+    "bytes": 162615,
+    "sha256": "14e8d5ca99e286cdad60566754f85e13cb21a0636a1d375ceb7021ef41006d99",
+    "role": "core posterior samples",
+    "source_sha256": "14e8d5ca99e286cdad60566754f85e13cb21a0636a1d375ceb7021ef41006d99"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed2/runs/univariate_gaussian__hierarchical_mortality__n61440__seed2/posterior.pt",
+    "path": "results/benchmarks/core_models_seed2/runs/univariate_gaussian__hierarchical_mortality__n61440__seed2/posterior.pt",
+    "bytes": 98615,
+    "sha256": "bf288bf67bc81de1f9fdcf134a33426f56a1920c6df48c69b8df5cd4d6c27e2f",
+    "role": "core posterior samples",
+    "source_sha256": "bf288bf67bc81de1f9fdcf134a33426f56a1920c6df48c69b8df5cd4d6c27e2f"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed2/runs/univariate_student_t__hierarchical_mortality__n61440__seed2/posterior.pt",
+    "path": "results/benchmarks/core_models_seed2/runs/univariate_student_t__hierarchical_mortality__n61440__seed2/posterior.pt",
+    "bytes": 106551,
+    "sha256": "684ec6afe074cd5650fe69d65a24bf7e0fc90e1d84edd4b5355657227e8cb926",
+    "role": "core posterior samples",
+    "source_sha256": "684ec6afe074cd5650fe69d65a24bf7e0fc90e1d84edd4b5355657227e8cb926"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/abc_smc__joint_reference/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/abc_smc__joint_reference/predictive.pt",
+    "bytes": 13866685,
+    "sha256": "42690c656206979812692eefc1a7fbac478c85b880a4120892053897f3c15911",
+    "role": "ABC-SMC comparison samples",
+    "source_sha256": "42690c656206979812692eefc1a7fbac478c85b880a4120892053897f3c15911"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/abc_smc__joint_reference/posterior.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/abc_smc__joint_reference/posterior.pt",
+    "bytes": 78391,
+    "sha256": "2d656b36dd22251b895065d3543bfae8cdbc00258d2de27dc389f5d5f3338063",
+    "role": "ABC-SMC comparison samples",
+    "source_sha256": "2d656b36dd22251b895065d3543bfae8cdbc00258d2de27dc389f5d5f3338063"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n245760__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n245760__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "3afb2f516d09be2d2a4ba0886bce4de642e2081ed69caf3386c404b3ef15fd33",
+    "role": "architecture or simulation budget comparison",
+    "source_sha256": "3afb2f516d09be2d2a4ba0886bce4de642e2081ed69caf3386c404b3ef15fd33"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n245760__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_gaussian__per_impact__n245760__seed0.pt",
+    "bytes": 2617461,
+    "sha256": "ccae876727e415d8b7e39172614e14c944c2059531e1c6f3203f8d2730756d0e",
+    "role": "architecture or simulation budget checkpoint",
+    "source_sha256": "ccae876727e415d8b7e39172614e14c944c2059531e1c6f3203f8d2730756d0e"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n61440__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "ac294dadc0ed689565e9c5d1b33d7c8811ee7c6253aea1a68d5522d8e60ebd75",
+    "role": "architecture or simulation budget comparison",
+    "source_sha256": "ac294dadc0ed689565e9c5d1b33d7c8811ee7c6253aea1a68d5522d8e60ebd75"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__per_impact__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_gaussian__per_impact__n61440__seed0.pt",
+    "bytes": 2617461,
+    "sha256": "560e40c91484f4dd8e3f28178afb439e40643f9bf2ee075bcaf721a1f2f2f3c6",
+    "role": "architecture or simulation budget checkpoint",
+    "source_sha256": "560e40c91484f4dd8e3f28178afb439e40643f9bf2ee075bcaf721a1f2f2f3c6"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n61440__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "67f88d68b3717447359df9bfad14c47f8c51cf128848be8501696ba855e1d6db",
+    "role": "architecture or simulation budget comparison",
+    "source_sha256": "67f88d68b3717447359df9bfad14c47f8c51cf128848be8501696ba855e1d6db"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_gaussian__pooled_across_impacts__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n61440__seed0.pt",
+    "bytes": 2530485,
+    "sha256": "cb50434ee55cc5b038856d657a35d0ca89d8a303c11bd7b463e9eaf76e1272fa",
+    "role": "architecture or simulation budget checkpoint",
+    "source_sha256": "cb50434ee55cc5b038856d657a35d0ca89d8a303c11bd7b463e9eaf76e1272fa"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n245760__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n245760__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "2c1a0bfdcee3d2543a4125b0ba9d875f58e350ef80197a23ea6bb97233358ce9",
+    "role": "architecture or simulation budget comparison",
+    "source_sha256": "2c1a0bfdcee3d2543a4125b0ba9d875f58e350ef80197a23ea6bb97233358ce9"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n245760__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n245760__seed0.pt",
+    "bytes": 2584053,
+    "sha256": "08cc6d05d7f22c19284b79d35476c3a877fe87afd5f5a8285b6c4f0e2ea518f2",
+    "role": "architecture or simulation budget checkpoint",
+    "source_sha256": "08cc6d05d7f22c19284b79d35476c3a877fe87afd5f5a8285b6c4f0e2ea518f2"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_multiseed/ensembles/multivariate_gaussian__pooled_across_impacts__n245760__seed_ensemble/predictive.pt",
+    "path": "results/benchmarks/core_models_multiseed/ensembles/multivariate_gaussian__pooled_across_impacts__n245760__seed_ensemble/predictive.pt",
+    "bytes": 41594301,
+    "sha256": "e58372b498d456547e551075b8f0195db0d78f1422cf50d806041630bd21ba29",
+    "role": "three-fit Gaussian predictive ensemble in report",
+    "source_sha256": "e58372b498d456547e551075b8f0195db0d78f1422cf50d806041630bd21ba29"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/predictive.pt",
+    "bytes": 5583037,
+    "sha256": "7c347b1a044c7d97f1a8f10a44ea1588a75046a01b3043927e28f28d6d1c379f",
+    "role": "local Student-t report comparison",
+    "source_sha256": "7c347b1a044c7d97f1a8f10a44ea1588a75046a01b3043927e28f28d6d1c379f"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "path": "results/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/posterior.pt",
+    "bytes": 106743,
+    "sha256": "9016602236446f16b4936eed93bae9cf073d93b8a850ad77abf4941e280c164e",
+    "role": "local Student-t report comparison",
+    "source_sha256": "9016602236446f16b4936eed93bae9cf073d93b8a850ad77abf4941e280c164e"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/training_history.json",
+    "path": "results/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/training_history.json",
+    "bytes": 8991,
+    "sha256": "48628097fecb293649317aee7cd6cfc23d4cf65b5e2b8e205033c1ffaf09de95",
+    "role": "local Student-t report comparison",
+    "source_sha256": "48628097fecb293649317aee7cd6cfc23d4cf65b5e2b8e205033c1ffaf09de95"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/metrics.json",
+    "path": "results/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/metrics.json",
+    "bytes": 2560,
+    "sha256": "bb6868a1d083bd2fa7b7c92b3ebb5bd60554b6897c5b7e42e02e5510c1c090a0",
+    "role": "local Student-t report comparison",
+    "source_sha256": "bb6868a1d083bd2fa7b7c92b3ebb5bd60554b6897c5b7e42e02e5510c1c090a0"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/synthetic_validation.json",
+    "path": "results/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/synthetic_validation.json",
+    "bytes": 3150,
+    "sha256": "f7be519836814cea244223d93debfb2ac27275e0ba80cf05de1943a99540caf9",
+    "role": "local Student-t report comparison",
+    "source_sha256": "f7be519836814cea244223d93debfb2ac27275e0ba80cf05de1943a99540caf9"
+  },
+  {
+    "source": "outputs/benchmarks/local_student_t_seed0/runs/univariate_local_student_t__hierarchical_mortality__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/univariate_local_student_t__hierarchical_mortality__n61440__seed0.pt",
+    "bytes": 2125749,
+    "sha256": "e29ee6dffe8f9abf7a074e683b804c279727bedc68adceb27492c870d72b2159",
+    "role": "local Student-t checkpoint",
+    "source_sha256": "e29ee6dffe8f9abf7a074e683b804c279727bedc68adceb27492c870d72b2159"
+  },
+  {
+    "source": "outputs/comparison/npe_245k_pooled_simulated_predictive_vs_true.csv",
+    "path": "results/comparison/npe_245k_pooled_simulated_predictive_vs_true.csv",
+    "bytes": 12814,
+    "sha256": "fddf3aae61edb2bd190ba5c669e9756b20b684fd2ccf37c61d554ad3de7723ee",
+    "role": "report figure or table input",
+    "source_sha256": "fddf3aae61edb2bd190ba5c669e9756b20b684fd2ccf37c61d554ad3de7723ee"
+  },
+  {
+    "source": "outputs/comparison/npe_245k_pooled_simulated_predictive_vs_true_samples.pt",
+    "path": "results/comparison/npe_245k_pooled_simulated_predictive_vs_true_samples.pt",
+    "bytes": 300977,
+    "sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6",
+    "role": "report figure or table input",
+    "source_sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6"
+  },
+  {
+    "source": "outputs/comparison/core_model_benchmark_seed0.csv",
+    "path": "results/comparison/core_model_benchmark_seed0.csv",
+    "bytes": 20842,
+    "sha256": "66c905b8769e71ed0f69ab84837fb50473ea10be786abf4cd759d88b8e814316",
+    "role": "report figure or table input",
+    "source_sha256": "66c905b8769e71ed0f69ab84837fb50473ea10be786abf4cd759d88b8e814316"
+  },
+  {
+    "source": "outputs/comparison/core_model_benchmark_paired_bootstrap_seed0.csv",
+    "path": "results/comparison/core_model_benchmark_paired_bootstrap_seed0.csv",
+    "bytes": 3918,
+    "sha256": "b6575ced88aae6409aecbc39e0c39548768db51a76018778147bd6351430469a",
+    "role": "report figure or table input",
+    "source_sha256": "b6575ced88aae6409aecbc39e0c39548768db51a76018778147bd6351430469a"
+  },
+  {
+    "source": "outputs/comparison/core_model_benchmark_metric_definitions.csv",
+    "path": "results/comparison/core_model_benchmark_metric_definitions.csv",
+    "bytes": 5996,
+    "sha256": "c69c2e980f2f982bdce48359cc6726b7b587a9cbc9312941a6d2f721e86c62d9",
+    "role": "report figure or table input",
+    "source_sha256": "c69c2e980f2f982bdce48359cc6726b7b587a9cbc9312941a6d2f721e86c62d9"
+  },
+  {
+    "source": "outputs/comparison/sbc_multivariate_gaussian/multivariate_gaussian_sbc_compact.pt",
+    "path": "results/comparison/sbc_multivariate_gaussian/multivariate_gaussian_sbc_compact.pt",
+    "bytes": 4135581,
+    "sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9",
+    "role": "simulation-based calibration compact results",
+    "source_sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9"
+  },
+  {
+    "source": "outputs/legacy/phase6_rnpe_direct_v7_l48_evidence_event_micro_main_failed_traces.pt",
+    "path": "results/robustness/rnpe_latent_traces.pt",
+    "bytes": 9186445,
+    "sha256": "30f5fac40cd7ef7e09e78a622c9b9043be39a570cf816fff996571286ddff9ba",
+    "role": "report robustness or appendix result",
+    "source_sha256": "30f5fac40cd7ef7e09e78a622c9b9043be39a570cf816fff996571286ddff9ba"
+  },
+  {
+    "source": "outputs/legacy/phase6_rnpe_direct_v7_l48_evidence_event_micro_diagnostics.json",
+    "path": "results/robustness/rnpe_diagnostics.json",
+    "bytes": 1116697,
+    "sha256": "a3fb2a9fc165740bfd46e06bb4343d7cde6fea6796cf8c658fa024d64b9c9534",
+    "role": "report robustness or appendix result",
+    "source_sha256": "a3fb2a9fc165740bfd46e06bb4343d7cde6fea6796cf8c658fa024d64b9c9534"
+  },
+  {
+    "source": "outputs/legacy/phase31_results_audit.json",
+    "path": "results/model_alterations/spatial_kernel_comparison.json",
+    "bytes": 30367,
+    "sha256": "8d22390458f8685de0ac8bd7271b2ccf8d7836cc1662b78ea811524c20cc8180",
+    "role": "report robustness or appendix result",
+    "transformation": "Retain only the three spatial kernels reported in Appendix A.2.",
+    "source_sha256": "bfed7a7cd799df91434b8f50382afc42ad84d17da1bd330ff743781a09c39c78"
+  },
+  {
+    "source": "outputs/legacy/phase11_zerohurdle_summary_remote_audit.csv",
+    "path": "results/model_alterations/zero_deflation_seed17.csv",
+    "bytes": 15912,
+    "sha256": "0c0cccfd0d7c80cad9010c61e2f6997547a6bede3f363e02ecc42375474829a1",
+    "role": "report robustness or appendix result",
+    "source_sha256": "0c0cccfd0d7c80cad9010c61e2f6997547a6bede3f363e02ecc42375474829a1"
+  },
+  {
+    "source": "outputs/legacy/phase11_zerohurdle_summary_s18_remote_audit.csv",
+    "path": "results/model_alterations/zero_deflation_seed18.csv",
+    "bytes": 15584,
+    "sha256": "8949c40706d7d85d46bc7bd7393f5d8136324582c435502601fa5906c6b44584",
+    "role": "report robustness or appendix result",
+    "source_sha256": "8949c40706d7d85d46bc7bd7393f5d8136324582c435502601fa5906c6b44584"
+  },
+  {
+    "source": "outputs/legacy/phase11_zerohurdle_summary_s19_remote_audit.csv",
+    "path": "results/model_alterations/zero_deflation_seed19.csv",
+    "bytes": 15562,
+    "sha256": "ec29fa5275fe204732df24c2682c79f51fb85fbcdeda128cf209fcd10a4aa75f",
+    "role": "report robustness or appendix result",
+    "source_sha256": "ec29fa5275fe204732df24c2682c79f51fb85fbcdeda128cf209fcd10a4aa75f"
+  },
+  {
+    "source": "../figures/_expressivity_cache.pt",
+    "path": "checkpoints/rosenbrock/flows.pt",
+    "bytes": 1954843,
+    "sha256": "c20bcfb18c7d8561c72774283493326852f87f47fc8983724d98ad21ccaadc0f",
+    "role": "Rosenbrock normalizing flow illustration",
+    "source_sha256": "c20bcfb18c7d8561c72774283493326852f87f47fc8983724d98ad21ccaadc0f"
+  },
+  {
+    "source": "artifacts/cache/local/npe_multi_v2.pt",
+    "path": "checkpoints/sbc/multivariate_gaussian_per_impact_61k.pt",
+    "bytes": 2616699,
+    "sha256": "e8961c588f62198226a4229951849ea1db3590351982c06e991b2dec3848aa1d",
+    "role": "checkpoint used for report simulation-based calibration",
+    "source_sha256": "e8961c588f62198226a4229951849ea1db3590351982c06e991b2dec3848aa1d"
+  },
+  {
+    "source": "artifacts/cache/local/npe_multi_245k.pt",
+    "path": "checkpoints/sbc/multivariate_gaussian_per_impact_245k.pt",
+    "bytes": 2616897,
+    "sha256": "e206412ac37dc5311f02110203588ad93818f2d4a19f7f7984e50be899837bfd",
+    "role": "checkpoint used for report simulation-based calibration",
+    "source_sha256": "e206412ac37dc5311f02110203588ad93818f2d4a19f7f7984e50be899837bfd"
+  },
+  {
+    "source": "artifacts/cache/local/phase32_npe_gaussian_clean_245k_s31.pt",
+    "path": "checkpoints/sbc/mortality_gaussian_245k.pt",
+    "bytes": 2077308,
+    "sha256": "79c9b5405ea9b51733b5b74b54faa2e308281325eba8d2676e31c51aca4c6382",
+    "role": "checkpoint used for report simulation-based calibration",
+    "source_sha256": "79c9b5405ea9b51733b5b74b54faa2e308281325eba8d2676e31c51aca4c6382"
+  },
+  {
+    "source": "outputs/comparison/spatial_section_table/individual_seed_scores.csv",
+    "path": "results/model_alterations/spatial_individual_scores.csv",
+    "bytes": 2398,
+    "sha256": "833afdc2b6129efeb5c4d6d4ba0145f67e4bfe61b274298e119555a1e5f712e1",
+    "role": "Table 6.2 individually evaluated seed scores",
+    "source_sha256": "833afdc2b6129efeb5c4d6d4ba0145f67e4bfe61b274298e119555a1e5f712e1"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/predictive_total_3000_standard_seed.parquet",
+    "path": "results/robustness/gbi/predictive_total_3000_standard_seed.parquet",
+    "bytes": 765073,
+    "sha256": "53bebe187dd0394c78b38338775335024f1d33f52e4b3227539db5e57e21eef8",
+    "role": "Table 5.2 GBI posterior predictive comparison",
+    "source_sha256": "53bebe187dd0394c78b38338775335024f1d33f52e4b3227539db5e57e21eef8"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/predictive_poly_3000_standard_seed.parquet",
+    "path": "results/robustness/gbi/predictive_poly_3000_standard_seed.parquet",
+    "bytes": 2556674,
+    "sha256": "2f821b879b32fed960c6aa3618eeca3d69915fa380a7cfad747d2362993730d6",
+    "role": "Table 5.2 GBI posterior predictive comparison",
+    "source_sha256": "2f821b879b32fed960c6aa3618eeca3d69915fa380a7cfad747d2362993730d6"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/posterior.pt",
+    "path": "results/robustness/gbi/posterior.pt",
+    "bytes": 460685,
+    "sha256": "da73c163566b6d3a903a86e4df593802bb05fed44d9d86f77c8d1d9b3634c88c",
+    "role": "Table 5.2 GBI posterior predictive comparison",
+    "source_sha256": "da73c163566b6d3a903a86e4df593802bb05fed44d9d86f77c8d1d9b3634c88c"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/metrics_3000_standard_seed.json",
+    "path": "results/robustness/gbi/metrics_3000_standard_seed.json",
+    "bytes": 962,
+    "sha256": "ccbdf808f7e5ffecd804faa91bd754eb0d8dc4226934e76571112c1ca16eaa47",
+    "role": "Table 5.2 GBI posterior predictive comparison",
+    "source_sha256": "ccbdf808f7e5ffecd804faa91bd754eb0d8dc4226934e76571112c1ca16eaa47"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/gbi_vs_multivariate_npe_and_abc_paired_bootstrap.csv",
+    "path": "results/robustness/gbi/gbi_vs_multivariate_npe_and_abc_paired_bootstrap.csv",
+    "bytes": 1925,
+    "sha256": "3369dae04782f6bb5b16363a7caea017b53d971174e7e0fac5eaf7f74fab5f7d",
+    "role": "Table 5.2 GBI posterior predictive comparison",
+    "source_sha256": "3369dae04782f6bb5b16363a7caea017b53d971174e7e0fac5eaf7f74fab5f7d"
+  },
+  {
+    "source": "outputs/models/gaussian_mf_ace/runs/gaussian_mf_ace_s113_prod/multifidelity_cost_checkpoint.pt",
+    "path": "checkpoints/gbi/multifidelity_cost.pt",
+    "bytes": 1785328,
+    "sha256": "e72acb236588839323a84109982ede787f3fc3dd52261faa9c607d33537326f4",
+    "role": "reported GBI fitted cost network",
+    "source_sha256": "e72acb236588839323a84109982ede787f3fc3dd52261faa9c607d33537326f4"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n245760__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n245760__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "820078848b66006fcacfe1ffa3cb870addc2445d61dc5df94ac1fc7cc81c4fee",
+    "role": "Table 4.3 encoding comparison",
+    "source_sha256": "820078848b66006fcacfe1ffa3cb870addc2445d61dc5df94ac1fc7cc81c4fee"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n245760__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_student_t__per_impact__n245760__seed0.pt",
+    "bytes": 2671029,
+    "sha256": "5e86c5a12c28b75cbd59dacb3141eabaf06e6967c8c39ba4baf20c1794dee3e9",
+    "role": "Table 4.3 encoding comparison checkpoint",
+    "source_sha256": "5e86c5a12c28b75cbd59dacb3141eabaf06e6967c8c39ba4baf20c1794dee3e9"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n61440__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "31f34ae932af67ee917e6743dfea8e078a63c34dd21f5befe76488e697a24c36",
+    "role": "Table 4.3 encoding comparison",
+    "source_sha256": "31f34ae932af67ee917e6743dfea8e078a63c34dd21f5befe76488e697a24c36"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__per_impact__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_student_t__per_impact__n61440__seed0.pt",
+    "bytes": 2671029,
+    "sha256": "c76a56a0db3328cd79e2188202fbf946e1fb6928051f8da0228abcfe7bfc9566",
+    "role": "Table 4.3 encoding comparison checkpoint",
+    "source_sha256": "c76a56a0db3328cd79e2188202fbf946e1fb6928051f8da0228abcfe7bfc9566"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n61440__seed0/predictive.pt",
+    "path": "results/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n61440__seed0/predictive.pt",
+    "bytes": 13866877,
+    "sha256": "53fa280b3288015709ff907a5a11f7d0289de145dacd97b4d4e6d1f942af514d",
+    "role": "Table 4.3 encoding comparison",
+    "source_sha256": "53fa280b3288015709ff907a5a11f7d0289de145dacd97b4d4e6d1f942af514d"
+  },
+  {
+    "source": "outputs/benchmarks/core_models_seed0/runs/multivariate_student_t__pooled_across_impacts__n61440__seed0/checkpoint.pt",
+    "path": "checkpoints/core_models/multivariate_student_t__pooled_across_impacts__n61440__seed0.pt",
+    "bytes": 2584053,
+    "sha256": "38a4016cd4e9ab112b9c902b4cb1c713b752c44151a0f72ad0356cfdb0b1dfdc",
+    "role": "Table 4.3 encoding comparison checkpoint",
+    "source_sha256": "38a4016cd4e9ab112b9c902b4cb1c713b752c44151a0f72ad0356cfdb0b1dfdc"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx32__seed0/predictive.pt",
+    "path": "results/embedding_width/context_32/predictive.pt",
+    "bytes": 13867005,
+    "sha256": "3673e3620a1188ad46a93f00e4ae4629ed1ff640a0ee6a2fe7c24d95c356ca56",
+    "role": "Table 4.3 context width comparison",
+    "source_sha256": "3673e3620a1188ad46a93f00e4ae4629ed1ff640a0ee6a2fe7c24d95c356ca56"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx32__seed0/checkpoint.pt",
+    "path": "checkpoints/embedding_width/context_32.pt",
+    "bytes": 2100149,
+    "sha256": "777bde5b9a50f3eb50605d19712ab6d091051fd09c8478a11912eff4fdc21848",
+    "role": "Table 4.3 context width checkpoint",
+    "source_sha256": "777bde5b9a50f3eb50605d19712ab6d091051fd09c8478a11912eff4fdc21848"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx64__seed0/predictive.pt",
+    "path": "results/embedding_width/context_64/predictive.pt",
+    "bytes": 13867005,
+    "sha256": "6678b71718fe909fe47c6aceed7916f7ab096c9fb9b933605aea9d2f0f093fb9",
+    "role": "Table 4.3 context width comparison",
+    "source_sha256": "6678b71718fe909fe47c6aceed7916f7ab096c9fb9b933605aea9d2f0f093fb9"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx64__seed0/checkpoint.pt",
+    "path": "checkpoints/embedding_width/context_64.pt",
+    "bytes": 2243637,
+    "sha256": "06a4f9ef34fd5867631a1d561d97681cb97852b335422dda47563600dbdfe4bd",
+    "role": "Table 4.3 context width checkpoint",
+    "source_sha256": "06a4f9ef34fd5867631a1d561d97681cb97852b335422dda47563600dbdfe4bd"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/predictive.pt",
+    "path": "results/embedding_width/context_128/predictive.pt",
+    "bytes": 13867005,
+    "sha256": "2fd83c6df0545088be7b6f967b51a327859fe728c6c24818c8a2e8754a977ebe",
+    "role": "Table 4.3 context width comparison",
+    "source_sha256": "2fd83c6df0545088be7b6f967b51a327859fe728c6c24818c8a2e8754a977ebe"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_bottleneck_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__seed0/checkpoint.pt",
+    "path": "checkpoints/embedding_width/context_128.pt",
+    "bytes": 2530613,
+    "sha256": "306db4192e8fa9fb281c1f95abb2f50d0c7fa80528fbdac4249aecb2b37afab8",
+    "role": "Table 4.3 context width checkpoint",
+    "source_sha256": "306db4192e8fa9fb281c1f95abb2f50d0c7fa80528fbdac4249aecb2b37afab8"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_wide_ctx192_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx192__seed0/predictive.pt",
+    "path": "results/embedding_width/context_192/predictive.pt",
+    "bytes": 13867005,
+    "sha256": "affc84d6ad1f639d039d9bff84c26870daa2717aeef3808a55e815c71ac76735",
+    "role": "Table 4.3 context width comparison",
+    "source_sha256": "affc84d6ad1f639d039d9bff84c26870daa2717aeef3808a55e815c71ac76735"
+  },
+  {
+    "source": "outputs/benchmarks/gaussian_wide_ctx192_seed0_e350/runs/multivariate_gaussian__pooled_across_impacts__n245760__ctx192__seed0/checkpoint.pt",
+    "path": "checkpoints/embedding_width/context_192.pt",
+    "bytes": 2817653,
+    "sha256": "f329314a3421fd775fe341e0294473fc8cc7a43c96db772f204ec5762c16af35",
+    "role": "Table 4.3 context width checkpoint",
+    "source_sha256": "f329314a3421fd775fe341e0294473fc8cc7a43c96db772f204ec5762c16af35"
+  },
+  {
+    "source": "report metadata (see evidence in file)",
+    "path": "results/robustness/rnpe_representations.json",
+    "bytes": 618,
+    "sha256": "4dcd5684b4e775b1aa65a561b78290100454f9444d60ebc9c5f7d1bf2f64c5d6",
+    "role": "recorded historical evidence, not computed timing"
+  },
+  {
+    "source": "report metadata (see evidence in file)",
+    "path": "results/computational_cost.json",
+    "bytes": 497,
+    "sha256": "ef320eaae6652c6c81e14f35bcc7ee3361bb35984b1431da9c9a8f1f8dd1a1c5",
+    "role": "recorded historical evidence, not computed timing"
+  },
+  {
+    "source": "outputs/legacy/phase21_crosssplit_plan_v3.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/split_assignments.json",
+    "bytes": 5728,
+    "sha256": "077f32af05922d587fa9c53af03b27d596c0097b1f33918af4b2ed8437169518",
+    "source_sha256": "2ff008846a203066103b6a127f955d000446e61f07ef703f8317847e04db4b2b",
+    "role": "Original split assignments for nonlinear MMI repeated comparison",
+    "transformation": "Retain event ordering, the two assignments, fold count, model seeds and planning evidence; remove unrelated covariate model and hardware paths."
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f0_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold0_seed31.json",
+    "bytes": 55268,
+    "sha256": "30cfaddb49002f411f9ec945c84181eb796d69c3c51f0162fd0927adf5be7edf",
+    "source_sha256": "30cfaddb49002f411f9ec945c84181eb796d69c3c51f0162fd0927adf5be7edf",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f0_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold0_seed32.json",
+    "bytes": 55270,
+    "sha256": "b12f8ef89caddb98fe822b5c80e9365a0a03200eb90f97528100a1b318d636f6",
+    "source_sha256": "b12f8ef89caddb98fe822b5c80e9365a0a03200eb90f97528100a1b318d636f6",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f0_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold0_seed33.json",
+    "bytes": 55500,
+    "sha256": "c9cc38ee0412d4df090c40dcd2e6bdd2f9930ec9ec7a6c1e5fb13333de7946f2",
+    "source_sha256": "c9cc38ee0412d4df090c40dcd2e6bdd2f9930ec9ec7a6c1e5fb13333de7946f2",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f1_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold1_seed31.json",
+    "bytes": 55382,
+    "sha256": "f2109b759478732ca68028880fb3a38ea3e98b28efc8ab37d86afa27d40e296f",
+    "source_sha256": "f2109b759478732ca68028880fb3a38ea3e98b28efc8ab37d86afa27d40e296f",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f1_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold1_seed32.json",
+    "bytes": 55450,
+    "sha256": "96c06734ac4c0fae1380532da4913ba1a7f7a52ade8aff5db164676d6c095e47",
+    "source_sha256": "96c06734ac4c0fae1380532da4913ba1a7f7a52ade8aff5db164676d6c095e47",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f1_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold1_seed33.json",
+    "bytes": 55432,
+    "sha256": "c630f41bfffdc20bcf20b2c4539d666ca63e2d3365cd21b7e5d396c185c0ee82",
+    "source_sha256": "c630f41bfffdc20bcf20b2c4539d666ca63e2d3365cd21b7e5d396c185c0ee82",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f2_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold2_seed31.json",
+    "bytes": 54258,
+    "sha256": "22840290d66638f137f6595d2fe005e5a943e3f2ab990a93f105d0652ae071e6",
+    "source_sha256": "22840290d66638f137f6595d2fe005e5a943e3f2ab990a93f105d0652ae071e6",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f2_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold2_seed32.json",
+    "bytes": 54323,
+    "sha256": "6cc7abffb2378af3e8e8ee567fee52614f74e33f82ed95d0ee1ede60b58bf4b7",
+    "source_sha256": "6cc7abffb2378af3e8e8ee567fee52614f74e33f82ed95d0ee1ede60b58bf4b7",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r0_f2_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat0_fold2_seed33.json",
+    "bytes": 54260,
+    "sha256": "156b890a8399bd385ba4f74ab5e7b8da4a0f8fdbf7051e2485c125461f2676fc",
+    "source_sha256": "156b890a8399bd385ba4f74ab5e7b8da4a0f8fdbf7051e2485c125461f2676fc",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f0_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold0_seed31.json",
+    "bytes": 55203,
+    "sha256": "68938c94a6cbf73e82153fcee43ae27d8ee8449035ccf0cbd9c6006e65114c7e",
+    "source_sha256": "68938c94a6cbf73e82153fcee43ae27d8ee8449035ccf0cbd9c6006e65114c7e",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f0_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold0_seed32.json",
+    "bytes": 55474,
+    "sha256": "a0a7e3c6156fc195135fcb61067eed138fe79a610205e3114955acbbe720677e",
+    "source_sha256": "a0a7e3c6156fc195135fcb61067eed138fe79a610205e3114955acbbe720677e",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f0_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold0_seed33.json",
+    "bytes": 55313,
+    "sha256": "339386e51097a6678d6aef8fc2045ec24c82713d6ac9323e9f5207d708171fad",
+    "source_sha256": "339386e51097a6678d6aef8fc2045ec24c82713d6ac9323e9f5207d708171fad",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f1_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold1_seed31.json",
+    "bytes": 55260,
+    "sha256": "fbd8cecac7caedc395dfe10c035feef988c0cdb69af033814caf728e380173ed",
+    "source_sha256": "fbd8cecac7caedc395dfe10c035feef988c0cdb69af033814caf728e380173ed",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f1_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold1_seed32.json",
+    "bytes": 55339,
+    "sha256": "dd51284c6e8918b70ad3b13339726fb54e83877a91e41e6850e8665db3059147",
+    "source_sha256": "dd51284c6e8918b70ad3b13339726fb54e83877a91e41e6850e8665db3059147",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f1_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold1_seed33.json",
+    "bytes": 55449,
+    "sha256": "b5ea718e3256292bb7f2691cc8e3a221da55f0660e6c275c5cf51bbc93cbed68",
+    "source_sha256": "b5ea718e3256292bb7f2691cc8e3a221da55f0660e6c275c5cf51bbc93cbed68",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f2_s31_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold2_seed31.json",
+    "bytes": 54327,
+    "sha256": "df71b683e95d213a025564c5e265240d83743159f6371b9ae904cf4d4790fc58",
+    "source_sha256": "df71b683e95d213a025564c5e265240d83743159f6371b9ae904cf4d4790fc58",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f2_s32_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold2_seed32.json",
+    "bytes": 54472,
+    "sha256": "3c44ed5f26de9294514c534f1d34589a376efc85627252a53b8e2697fc83b3ac",
+    "source_sha256": "3c44ed5f26de9294514c534f1d34589a376efc85627252a53b8e2697fc83b3ac",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  },
+  {
+    "source": "outputs/legacy/phase30x_nonlinear_r1_f2_s33_score.json",
+    "path": "results/model_alterations/nonlinear_repeated_splits/scores/repeat1_fold2_seed33.json",
+    "bytes": 54517,
+    "sha256": "dc050c63785f87ac0681aae29e7a0b8e4141fcaa49bb3b7fde65d9dee12c56cc",
+    "source_sha256": "dc050c63785f87ac0681aae29e7a0b8e4141fcaa49bb3b7fde65d9dee12c56cc",
+    "role": "Original individual fold and model-seed nonlinear-MMI score report"
+  }
+]
