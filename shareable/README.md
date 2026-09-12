@@ -34,9 +34,15 @@ python -m plots.reproduce
 ```
 
 The two architecture diagrams need `pdflatex`, TikZ and the `standalone` package.
-On Ubuntu: `sudo apt-get install texlive-latex-extra texlive-pictures
-texlive-fonts-recommended`. MacTeX also supplies these. To redraw the statistical
-figures without TeX, use `python -m plots.reproduce --skip-diagrams`.
+On Ubuntu, install the diagram and Matplotlib typesetting dependencies:
+
+```bash
+sudo apt-get install texlive-latex-extra texlive-pictures \
+  texlive-fonts-recommended lmodern cm-super dvipng
+```
+
+MacTeX also supplies the TeX packages. To redraw the statistical figures without
+TeX, use `python -m plots.reproduce --skip-diagrams`.
 
 ## Find your way around
 
