@@ -12,8 +12,16 @@ original research workspace or private release downloads is required.
 
 ## Get started
 
-Run these commands from this directory (`cd shareable` after cloning the parent
-repository). Python 3.11–3.13 is recommended. `requirements-tested.txt` records the fresh
+Clone the public thesis companion:
+
+```bash
+git clone https://github.com/bertie-castello/oddrin-npe-thesis.git
+cd oddrin-npe-thesis
+```
+
+If you already have this standalone directory, run the commands below from it
+(`cd shareable` inside the private research repository).
+Python 3.11–3.13 is recommended. `requirements-tested.txt` records the fresh
 Python 3.13/macOS environment used for verification; the package requirements
 allow compatible versions on other platforms.
 
@@ -108,6 +116,9 @@ Please cite the thesis and the underlying ODDRIN work when using these materials
 see [`CITATION.cff`](CITATION.cff) and [`docs/DATA.md`](docs/DATA.md).
 
 ## Share this project
+
+The public repository is [bertie-castello/oddrin-npe-thesis](https://github.com/bertie-castello/oddrin-npe-thesis).
+For a fixed version to reference in the thesis, use [v1.0.0](https://github.com/bertie-castello/oddrin-npe-thesis/releases/tag/v1.0.0).
 
 Copy this entire directory, or produce an archive containing only its release
 files:

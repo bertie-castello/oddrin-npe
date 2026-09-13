@@ -3186,10 +3186,12 @@
   {
     "source": "outputs/comparison/npe_245k_pooled_simulated_predictive_vs_true_samples.pt",
     "path": "results/comparison/npe_245k_pooled_simulated_predictive_vs_true_samples.pt",
-    "bytes": 300977,
-    "sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6",
+    "bytes": 300401,
+    "sha256": "77bced17d544dfc30e863ab1329ddb83969720483889343a8cfadfc91f1a03a5",
     "role": "report figure or table input",
-    "source_sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6"
+    "source_sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6",
+    "original_packaged_sha256": "579734a8fca6778b9d82f53c7e46623f62945b04a7325978f9ba2658c04334e6",
+    "transformation": "Remove the historical absolute machine/project prefix from provenance path strings; retain the original project-relative paths as provenance, not current runtime dependencies. All numerical tensor data and non-path metadata are unchanged."
   },
   {
     "source": "outputs/comparison/core_model_benchmark_seed0.csv",
@@ -3218,10 +3220,12 @@
   {
     "source": "outputs/comparison/sbc_multivariate_gaussian/multivariate_gaussian_sbc_compact.pt",
     "path": "results/comparison/sbc_multivariate_gaussian/multivariate_gaussian_sbc_compact.pt",
-    "bytes": 4135581,
-    "sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9",
+    "bytes": 4135325,
+    "sha256": "2d871633066d57854183b1dc7a031a9a52dccdb97bbfa3adb6f647f1d3d5a124",
     "role": "simulation-based calibration compact results",
-    "source_sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9"
+    "source_sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9",
+    "original_packaged_sha256": "52abf8de0c15cc7b70bd1a5e75be897d0f7e2f5262a4cff6851e9993b285a0e9",
+    "transformation": "Remove the historical absolute machine/project prefix from provenance path strings; retain the original project-relative paths as provenance, not current runtime dependencies. All numerical tensor data and non-path metadata are unchanged."
   },
   {
     "source": "outputs/legacy/phase6_rnpe_direct_v7_l48_evidence_event_micro_main_failed_traces.pt",

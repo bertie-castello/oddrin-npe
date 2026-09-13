@@ -3,6 +3,7 @@ message: "Please cite the accompanying MSc thesis when using this research softw
 type: software
 title: "ODDRIN NPE: Earthquake Impact Prediction"
 version: 1.0.0
+repository-code: "https://github.com/bertie-castello/oddrin-npe-thesis"
 authors:
   - family-names: Castello
     given-names: Umberto

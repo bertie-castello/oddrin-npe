@@ -19,6 +19,9 @@ dependencies = [
   "rdata>=1,<2",
 ]
 
+[project.urls]
+Repository = "https://github.com/bertie-castello/oddrin-npe-thesis"
+
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
 

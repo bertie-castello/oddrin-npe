@@ -1,6 +1,8 @@
 # ODDRIN NPE thesis companion
 
-The complete standalone project is in **[shareable/](shareable/)**.
+The public thesis companion is **[bertie-castello/oddrin-npe-thesis](https://github.com/bertie-castello/oddrin-npe-thesis)**,
+with the fixed thesis snapshot at [v1.0.0](https://github.com/bertie-castello/oddrin-npe-thesis/releases/tag/v1.0.0).
+The standalone source in this private workspace is in **[shareable/](shareable/)**.
 It contains the report's source code, data, fitted models, figures, numerical
 results and reproduction instructions.
 
@@ -26,8 +28,8 @@ the archived legacy tests.
 The non-report research workspace is preserved locally under `legacy/` and
 is excluded from the current Git tree. This existing repository remains
 private; its historical commits and old releases still contain research
-material. For public sharing, publish the contents of `shareable/` as a fresh
-repository, or use its clean export command:
+material. Share the public companion repository linked above or use the clean
+export command:
 
 ```bash
 cd shareable
