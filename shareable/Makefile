@@ -14,7 +14,10 @@ tables:
 	$(PYTHON) -m evaluation.report_tables
 
 smoke:
-	$(PYTHON) -m models.train univariate_gaussian --smoke
-	$(PYTHON) -m models.train univariate_student_t --smoke
-	$(PYTHON) -m models.train multivariate_gaussian --smoke
-	$(PYTHON) -m models.train multivariate_student_t --smoke
+	@set -eu; \
+	smoke_dir=$$(mktemp -d); \
+	trap 'rm -rf "$$smoke_dir"' EXIT; \
+	models=$$($(PYTHON) -c 'from oddrin_npe.workflows.training import MODEL_IDS; print(" ".join(MODEL_IDS))'); \
+	for model in $$models; do \
+		$(PYTHON) -m models.train "$$model" --smoke --output "$$smoke_dir/$$model"; \
+	done

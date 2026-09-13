@@ -6,7 +6,30 @@ The original source, data and caches had already been moved into the local
 legacy archive. The copy rebuilt its own event cache and imported the package
 from its own source tree.
 
-## Executed checks
+## Follow-up verification: 13 September 2026
+
+A fresh extraction of the sharing archive passed all 23 original execution
+checks, including all 12 model fits and reconstruction of the 22 report PDFs
+and 10 numerical tables after removing the bundled outputs. The tested Python
+dependency environment was reused; the extracted project rebuilt its own cache
+and imported only its own source files.
+
+The additional audit found and fixed calibration of checkpoints trained on a
+reduced event design, and restoration of the polygon conditioning cohort for
+multivariate checkpoints trained on a different split. Two regression tests
+cover these cases. The updated suite passed **43 tests** both in the standalone
+project and from the parent repository, whose configuration now excludes the
+legacy test tree. Actual univariate and multivariate calibration commands also
+completed on newly fitted, five-event checkpoints.
+
+`make smoke` passed for all **12 model variants** after the changes and uses
+temporary output directories so it can be repeated. CI now runs this command
+and removes the declared report outputs before reconstructing them. The Linux
+TeX installation includes `lmodern`, `cm-super` and `dvipng`.
+
+Commands and results are recorded in [recheck-2026-09-13.json](recheck-2026-09-13.json).
+
+## Executed checks: 12 September 2026
 
 - All **455** input/result/checkpoint assets matched their recorded sizes and SHA-256 hashes.
 - **41 tests passed**, including actual fitting, posterior sampling and scoring for all four core models; RNPE marginal-density fitting and HMC; simulator invariants; and repeated-split aggregation.

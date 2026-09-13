@@ -77,3 +77,51 @@ def test_forecast_only_run_defers_heldout_evaluation(tmp_path,monkeypatch):
     assert result['evaluation_skipped'] is True
     assert 'mortality_event_crps' not in result
     assert (tmp_path/'predictive.pt').is_file()
+
+
+@pytest.mark.parametrize('model_id', ['univariate_gaussian', 'multivariate_gaussian'])
+def test_calibrate_restores_reduced_checkpoint_cohort(model_id,tmp_path,monkeypatch):
+    import copy
+    import sys
+    from models import calibrate
+    from oddrin_npe.workflows import prediction
+
+    torch.set_num_threads(2)
+    all_events,all_multi=design()
+    selected_ids={1,2,4,5,6}
+    training_ids={1,2,5}
+    events=[copy.deepcopy(e) for e in all_events if e.event_id in selected_ids]
+    multi=[copy.deepcopy(m) for m in all_multi if m.event_id in selected_ids]
+    for item in [*events,*multi]:
+        item.flag='Train' if item.event_id in training_ids else 'Test'
+    fit_dir=tmp_path/'fit'
+    fit_model(model_id,events,multi,fit_dir,simulations=20,epochs=1,
+              batch_size=16,posterior_draws=4,predictive_draws=2,
+              context_dim=8,smoke=True)
+
+    # The dataset loader supplies the full, original split. Calibration must
+    # reconstruct the saved reduced design and its different training cohort.
+    monkeypatch.setattr(prediction,'load_events_cached',lambda:copy.deepcopy(all_events))
+    monkeypatch.setattr(prediction,'load_multi_impacts_cached',lambda _:copy.deepcopy(all_multi))
+    _,_,restored,restored_multi=prediction.load_checkpoint(fit_dir/'checkpoint.pt',model_id)
+    assert [e.event_id for e in restored if e.flag=='Train']==[1,2,5]
+    if restored_multi is not None:
+        from oddrin_npe.core.data import multi_observed_vectors
+        observation=multi_observed_vectors(restored_multi)
+        polygon_events=observation['event_index'][observation['train']].unique()
+        assert {restored[i].event_id for i in polygon_events.tolist()}==training_ids
+    monkeypatch.setattr(calibrate,'plot_rank_ecdfs',lambda *args,**kwargs:None)
+    output=tmp_path/'calibration'
+    monkeypatch.setattr(sys,'argv',['calibrate',model_id,'--checkpoint',
+        str(fit_dir/'checkpoint.pt'),'--output',str(output),
+        '--observations','2','--posterior-draws','4'])
+    calibrate.main()
+
+    result=torch.load(output/'calibration.pt',weights_only=True)
+    assert result['event_ids']==[1,2,4,5,6]
+    assert result['train_event_ids']==[1,2,5]
+    assert result['simulation']['total'].shape[:2]==(2,5)
+    assert result['posterior'].shape==(2,4,len(CORE_MODELS[model_id].parameter_names))
+    assert torch.isfinite(result['posterior']).all()
+    assert torch.isfinite(result['ranks']).all()
+    assert (output/'diagnostics.json').is_file()

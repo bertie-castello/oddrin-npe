@@ -42,6 +42,11 @@ def load_checkpoint(path,model_id=None):
             raise ValueError('Checkpoint training events are absent from the loaded event design')
         for event in events:
             event.flag = 'Train' if event.event_id in training_ids else 'Test'
+        if multi is not None:
+            # Polygon conditioning reads these flags, while event-total
+            # conditioning reads Event.flag. Both must use the saved fold.
+            for impact in multi:
+                impact.flag = 'Train' if impact.event_id in training_ids else 'Test'
     model=(load_zero_hurdle_model(events,path=path) if model_id=='zero_deflation'
            else load_model(events,path=path,multi=multi))
     return model_id,model,events,multi

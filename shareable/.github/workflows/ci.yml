@@ -36,6 +36,20 @@ jobs:
       - name: Train, sample and score synthetic test models
         working-directory: ${{ env.PROJECT_DIR }}
         run: python -m pytest -q
+      - name: Smoke-test every report model
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: make smoke
+      - name: Remove bundled report outputs before rebuilding
+        working-directory: ${{ env.PROJECT_DIR }}
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('report_manifest.json').read_text())
+          outputs = [name for figure in report['figures'] for name in figure['files']]
+          for name in outputs + report['table_files']:
+              Path(name).unlink(missing_ok=True)
+          PY
       - name: Recompute numerical report tables
         working-directory: ${{ env.PROJECT_DIR }}
         run: python -m evaluation.report_tables

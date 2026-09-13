@@ -19,6 +19,10 @@ See the [project guide](shareable/README.md),
 [report map](shareable/docs/REPORT_GUIDE.md) and
 [validation record](shareable/docs/VALIDATION.md).
 
+After installing the project, `python -m pytest -q` also works from this parent
+directory. Its test configuration selects the shareable suite and excludes
+the archived legacy tests.
+
 The non-report research workspace is preserved locally under `legacy/` and
 is excluded from the current Git tree. This existing repository remains
 private; its historical commits and old releases still contain research

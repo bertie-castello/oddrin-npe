@@ -1,0 +1,349 @@
+{
+  "date": "2026-09-13",
+  "initial_archive_commit": "f28a17231931a33be21fa667170e945622ff1527",
+  "isolation": "Fresh archive extraction with empty caches; existing tested Python dependency environment; imports explicitly verified inside the extracted source tree.",
+  "initial_archive_checks": [
+    {
+      "step": "isolation",
+      "command": [
+        "python",
+        "-c",
+        "from pathlib import Path; import oddrin_npe; assert Path(oddrin_npe.__file__).resolve().is_relative_to(Path.cwd()); print(oddrin_npe.__file__)"
+      ],
+      "returncode": 0,
+      "seconds": 0.021
+    },
+    {
+      "step": "assets",
+      "command": [
+        "python",
+        "-m",
+        "tools.verify_assets"
+      ],
+      "returncode": 0,
+      "seconds": 0.414
+    },
+    {
+      "step": "tests",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 5.659
+    },
+    {
+      "step": "train_univariate_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_gaussian",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.904
+    },
+    {
+      "step": "train_univariate_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.569
+    },
+    {
+      "step": "train_multivariate_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "multivariate_gaussian",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.585
+    },
+    {
+      "step": "train_multivariate_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "multivariate_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.54
+    },
+    {
+      "step": "train_univariate_local_student_t",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "univariate_local_student_t",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.437
+    },
+    {
+      "step": "train_spatial_exponential_km",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_exponential_km",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.355
+    },
+    {
+      "step": "train_spatial_matern32_km",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_matern32_km",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.378
+    },
+    {
+      "step": "train_spatial_matern32_nugget",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_matern32_nugget",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.358
+    },
+    {
+      "step": "train_spatial_range_mixture",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "spatial_range_mixture",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.344
+    },
+    {
+      "step": "train_smooth_mmi",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "smooth_mmi",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.354
+    },
+    {
+      "step": "train_zero_deflation",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "zero_deflation",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.383
+    },
+    {
+      "step": "train_nonlinear_mmi",
+      "command": [
+        "python",
+        "-m",
+        "models.train",
+        "nonlinear_mmi",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.35
+    },
+    {
+      "step": "repeated_splits",
+      "command": [
+        "python",
+        "-m",
+        "models.repeated_splits",
+        "run",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.723
+    },
+    {
+      "step": "rosenbrock_training",
+      "command": [
+        "python",
+        "-m",
+        "models.train_rosenbrock",
+        "--smoke"
+      ],
+      "returncode": 0,
+      "seconds": 1.388
+    },
+    {
+      "step": "predict_gaussian",
+      "command": [
+        "python",
+        "-m",
+        "models.predict",
+        "--checkpoint",
+        "checkpoints/core_models/multivariate_gaussian__pooled_across_impacts__n245760__seed0.pt",
+        "--draws",
+        "4",
+        "--output",
+        "results/predictions/gaussian.pt"
+      ],
+      "returncode": 0,
+      "seconds": 2.897
+    },
+    {
+      "step": "predict_gbi",
+      "command": [
+        "python",
+        "-m",
+        "models.predict_gbi",
+        "--candidates",
+        "256",
+        "--draws",
+        "4",
+        "--output",
+        "results/predictions/gbi.pt"
+      ],
+      "returncode": 0,
+      "seconds": 2.033
+    },
+    {
+      "step": "fresh_simulated_studies",
+      "command": [
+        "python",
+        "-m",
+        "evaluation.simulated_studies",
+        "--observations",
+        "2",
+        "--posterior-draws",
+        "4",
+        "--predictive-draws",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 5.547
+    },
+    {
+      "step": "tables",
+      "command": [
+        "python",
+        "-m",
+        "evaluation.report_tables"
+      ],
+      "returncode": 0,
+      "seconds": 1.993
+    },
+    {
+      "step": "figures",
+      "command": [
+        "python",
+        "-m",
+        "plots.reproduce"
+      ],
+      "returncode": 0,
+      "seconds": 76.096
+    },
+    {
+      "step": "final_assets",
+      "command": [
+        "python",
+        "-m",
+        "tools.verify_assets"
+      ],
+      "returncode": 0,
+      "seconds": 0.421
+    }
+  ],
+  "post_fix_tests_passed": 43,
+  "post_fix_model_smoke_runs": 12,
+  "root_pytest_passed": true,
+  "post_fix_checks": [
+    {
+      "step": "tests",
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 4.503
+    },
+    {
+      "step": "calibrate_univariate",
+      "command": [
+        "python",
+        "-m",
+        "models.calibrate",
+        "univariate_gaussian",
+        "--checkpoint",
+        "results/runs/univariate_gaussian_smoke_seed0/checkpoint.pt",
+        "--output",
+        "results/calibration/recheck_univariate",
+        "--observations",
+        "2",
+        "--posterior-draws",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 2.731
+    },
+    {
+      "step": "calibrate_multivariate",
+      "command": [
+        "python",
+        "-m",
+        "models.calibrate",
+        "multivariate_gaussian",
+        "--checkpoint",
+        "results/runs/multivariate_gaussian_smoke_seed0/checkpoint.pt",
+        "--output",
+        "results/calibration/recheck_multivariate",
+        "--observations",
+        "2",
+        "--posterior-draws",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 3.185
+    },
+    {
+      "step": "assets_after_changes",
+      "command": [
+        "python",
+        "-m",
+        "tools.verify_assets"
+      ],
+      "returncode": 0,
+      "seconds": 0.394
+    }
+  ],
+  "post_fix_smoke_command": "make smoke",
+  "full_budget_retraining_performed": false
+}

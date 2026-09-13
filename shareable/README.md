@@ -82,6 +82,9 @@ python -m models.train multivariate_gaussian \
 python -m models.train --help
 ```
 
+Run `make smoke` to check all 12 supported model variants using small real-data
+fits, posterior sampling and predictive scoring.
+
 New fits write separately from the retained report evidence. Seeds are
 configurable; retraining and predictive Monte Carlo need not reproduce the
 printed numbers exactly. A short smoke run checks execution, not convergence or
